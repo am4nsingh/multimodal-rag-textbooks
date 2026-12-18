@@ -199,3 +199,25 @@ class TestPageAwareChunking:
         assert pages_from_metadata(meta) == [3, 4]
         assert pages_from_metadata({"page_number": 5}) == [5]
         assert pages_from_metadata({"data_type": "text"}) == []
+
+
+class TestNaiveBaseline:
+    def test_pages_are_cut_naively_and_keep_their_page(self):
+        from src.evaluation.baseline import split_pages
+
+        docs = split_pages({3: "word " * 500, 4: "short page"}, "book.pdf")
+        assert all(len(d.page_content) <= 1000 for d in docs)
+        assert {d.metadata["page_number"] for d in docs} == {3, 4}
+        assert docs[0].metadata == {"data_type": "text", "source": "book.pdf", "page_number": 3}
+
+    def test_parsed_pages_use_checked_latex_and_tables(self):
+        from src.evaluation.baseline import parsed_pages
+        from src.retriever.parsing import Block, ParsedDocument, ParsedTable
+
+        doc = ParsedDocument(
+            blocks=[Block("text", "Pressure grows with depth.", 2),
+                    Block("equation", "p = γh (2.7)", 2, number="2.7", latex="p=\\gamma h"),
+                    Block("text", "front matter", 1, role="skip")],
+            tables=[ParsedTable(html="| a | b |", text="a b", page=2)])
+        assert parsed_pages(doc) == {2: "Pressure grows with depth.\n"
+                                        "$$p=\\gamma h \\tag{2.7}$$\n| a | b |"}

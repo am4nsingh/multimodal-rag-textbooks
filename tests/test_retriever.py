@@ -277,6 +277,23 @@ class TestHybridPipeline:
         assert first["Solve problem 1.12"].metadata["role"] == "problem"
         assert all(d.metadata["exact_match"] for d in first.values())
 
+    def test_ladder_switches_skip_word_search_and_reranker(self, built):
+        import copy
+
+        _, _, pipe, _ = built
+        saved = pipe.config
+        pipe.config = copy.deepcopy(saved)
+        pipe.config["retrieval"].update(use_bm25=False, use_reranker=False)
+        try:
+            with patch.object(pipe, "_sparse_rankings") as sparse, \
+                    patch.object(type(pipe), "reranker", new_callable=MagicMock) as rr:
+                docs = pipe.retrieve("What is a Bingham plastic like toothpaste?")
+            sparse.assert_not_called()
+            rr.rerank.assert_not_called()
+            assert docs and len(docs) <= pipe.config["retrieval"]["rerank_top_k"]
+        finally:
+            pipe.config = saved
+
     def test_image_retrieved_by_description(self, built):
         _, _, pipe, _ = built
         docs = pipe.retrieve("plot of shear stress versus strain rate")

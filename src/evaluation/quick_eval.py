@@ -9,8 +9,13 @@ putting the answer and the fact into the same plain notation (so ``\\gamma h``, 
   correct   share of answerable questions with *all* facts present
   declined  share of unanswerable questions where the system says it cannot find it
   wrongly declined   share of answerable questions it gave up on
-  page hit  a correct page is among the retrieved sources
+  page hit  a page where a required fact is printed (``evidence_pages``; older sets:
+            ``relevant_pages``) is among the sources the model is given
   seconds   retrieval + answer time
+
+``--baseline naive`` / ``naive_parsed`` runs the same questions through the naive RAG
+baselines in ``baseline.py`` instead of this pipeline. ``--repeat 3`` runs everything three
+times (``<name>_r1.json`` ...): retrieval is deterministic, the answer model is not.
 
 Usage (from the project folder, Ollama running):
     python -m src.evaluation.quick_eval --pdf sample.pdf --questions eval/questions_book.json \\
@@ -94,11 +99,17 @@ def apply_settings(config: Dict[str, Any], settings: List[str]) -> Dict[str, Any
     return config
 
 
+def gold_pages(q: Dict[str, Any]) -> List[int]:
+    """Pages where the answer is printed; older question sets only list related pages."""
+    return q.get("evidence_pages") or q.get("relevant_pages") or []
+
+
 def evaluate(chain, questions: List[Dict[str, Any]], show=print) -> Dict[str, Any]:
     from src.retriever.parsing import pages_from_metadata
 
     rows = []
     for q in questions:
+        gold = set(gold_pages(q))
         t0 = time.perf_counter()
         docs = chain.retrieve(q["question"])
         t1 = time.perf_counter()
@@ -111,10 +122,8 @@ def evaluate(chain, questions: List[Dict[str, Any]], show=print) -> Dict[str, An
         row = {
             "type": q.get("type", ""), "question": q["question"], "answer": answer,
             "facts": facts, "declined": gave_up, "pages": pages,
-            "page_hit": (bool(set(pages) & set(q["relevant_pages"]))
-                         if q["relevant_pages"] else None),
-            "first_hit": bool(docs) and bool(
-                set(pages_from_metadata(docs[0].metadata)) & set(q["relevant_pages"])),
+            "page_hit": bool(set(pages) & gold) if gold else None,
+            "first_hit": bool(docs) and bool(set(pages_from_metadata(docs[0].metadata)) & gold),
             "context_chars": len(prep.context), "images": len(prep.images),
             "retrieval_s": round(t1 - t0, 2), "answer_s": round(t2 - t1, 2),
             "ok": gave_up if q.get("unanswerable") else bool(facts) and all(facts),
@@ -150,7 +159,7 @@ def summarise(rows, questions) -> Dict[str, Any]:
     }
 
 
-def build_chain(config: Dict[str, Any], pdf: str, pipeline=None):
+def build_chain(config: Dict[str, Any], pdf: str, pipeline=None, baseline: str = ""):
     from src.generation.qa import MultimodalQAChain
     from src.llm import make_llm
     from src.retriever.hybrid_retriever import HybridRetrieverPipeline
@@ -160,7 +169,12 @@ def build_chain(config: Dict[str, Any], pdf: str, pipeline=None):
     pipeline.config = config
     pipeline._reranker = None  # limits such as rerank_top_k are read when it is created
     stats = pipeline.build_index(pdf, text, vision)
-    return MultimodalQAChain(pipeline, text, vision, source_ids=[stats["source_id"]]), pipeline
+    retriever = pipeline
+    if baseline:
+        from src.evaluation.baseline import NaiveRetriever
+
+        retriever = NaiveRetriever(pipeline, pdf, stats["source_id"], baseline, text, vision)
+    return MultimodalQAChain(retriever, text, vision, source_ids=[stats["source_id"]]), pipeline
 
 
 def main() -> None:
@@ -172,6 +186,9 @@ def main() -> None:
     parser.add_argument("--name", default="default")
     parser.add_argument("--types", help="Only these question types, comma separated")
     parser.add_argument("--out-dir", default="eval/runs")
+    parser.add_argument("--baseline", choices=["naive", "naive_parsed"],
+                        help="run a naive RAG baseline instead of this pipeline")
+    parser.add_argument("--repeat", type=int, default=1, help="runs, saved as <name>_r<i>")
     args = parser.parse_args()
     logging.basicConfig(level=logging.WARNING)
 
@@ -180,15 +197,19 @@ def main() -> None:
         wanted = set(args.types.split(","))
         questions = [q for q in questions if q.get("type") in wanted]
     config = apply_settings(load_config(), args.set)
-    chain, _ = build_chain(config, args.pdf)
+    chain, _ = build_chain(config, args.pdf, baseline=args.baseline or "")
     chain.retrieve("warm up")
-    out = evaluate(chain, questions, show=lambda s: print(s, flush=True))
-    out["settings"] = args.set
     path = Path(args.out_dir)
     path.mkdir(parents=True, exist_ok=True)
-    (path / f"{args.name}.json").write_text(
-        json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(json.dumps(out["summary"], indent=1))
+    for i in range(1, args.repeat + 1):
+        name = f"{args.name}_r{i}" if args.repeat > 1 else args.name
+        if args.repeat > 1 and (path / f"{name}.json").exists():
+            continue  # already done; delete the file to redo it
+        out = evaluate(chain, questions, show=lambda s: print(s, flush=True))
+        out["settings"] = args.set + ([f"baseline={args.baseline}"] if args.baseline else [])
+        (path / f"{name}.json").write_text(
+            json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+        print(name, json.dumps(out["summary"], indent=1))
 
 
 if __name__ == "__main__":

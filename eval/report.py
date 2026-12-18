@@ -1,0 +1,126 @@
+"""Summarise the evaluation ladder with honest statistics.
+
+For each step of the ladder (eval/run_ladder.sh) and each question set it prints:
+
+  correct      answerable questions fully right: mean over the repeated runs, and the range
+  95% CI       Wilson interval for the majority result (right in at least 2 of 3 runs);
+               with 40 questions it is about +-11 points, with 101 about +-6
+  declined     unanswerable questions declined (mean over runs)
+  seconds      per question, search + answer
+  vs previous  exact McNemar test against the step before, on the same questions (majority
+               results). p < 0.05 means the difference is unlikely to be chance.
+
+Answers are scored with the current answer keys, so a key fix applies to every run.
+
+    python eval/report.py            # development and held-out sets
+    python eval/report.py --sets dev
+"""
+
+import argparse
+import json
+import math
+import sys
+from pathlib import Path
+from typing import Dict, List, Optional
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+from src.evaluation.quick_eval import declined, has_fact  # noqa: E402
+
+RUNGS = [
+    ("L0_naive", "Naive RAG: pypdf text, 1000/200 chunks, top-5 meaning search"),
+    ("L1_naive_parsed", "+ exact reader (same naive chunks and search)"),
+    ("L2_structured", "+ structured index (sections, tables, figures), meaning search only"),
+    ("L3_words", "+ word search (hybrid)"),
+    ("L4_reranker", "+ reranker and exact look-ups"),
+    ("L5_full", "+ table rows and whole examples (full pipeline)"),
+]
+SETS = {"dev": ["book", "book_hard"], "heldout": ["heldout"]}
+QUESTIONS = {"book": "eval/questions_book.json", "book_hard": "eval/questions_book_hard.json",
+             "heldout": "eval/heldout/questions_heldout.json"}
+
+
+def wilson(k: int, n: int, z: float = 1.96) -> tuple:
+    if n == 0:
+        return (0.0, 0.0)
+    p = k / n
+    centre = (p + z * z / (2 * n)) / (1 + z * z / n)
+    half = z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / (1 + z * z / n)
+    return (max(0.0, centre - half), min(1.0, centre + half))
+
+
+def mcnemar(a: List[bool], b: List[bool]) -> Optional[float]:
+    """Exact two-sided McNemar test (binomial test on the questions where the two differ)."""
+    only_a = sum(x and not y for x, y in zip(a, b))
+    only_b = sum(y and not x for x, y in zip(a, b))
+    n = only_a + only_b
+    if n == 0:
+        return None
+    k = min(only_a, only_b)
+    p = sum(math.comb(n, i) for i in range(k + 1)) / 2 ** n * 2
+    return min(1.0, p)
+
+
+def load(set_names: List[str], rung: str) -> Optional[List[Dict]]:
+    """One list of scored rows per repeat, the set files concatenated in a fixed order."""
+    repeats = []
+    for i in range(1, 10):
+        rows = []
+        for s in set_names:
+            path = Path(f"eval/runs/{s}_{rung}_r{i}.json")
+            if not path.exists():
+                rows = None
+                break
+            qs = json.loads(Path(QUESTIONS[s]).read_text(encoding="utf-8"))
+            for q, r in zip(qs, json.loads(path.read_text(encoding="utf-8"))["rows"]):
+                gave_up = declined(r["answer"])
+                ok = gave_up if q.get("unanswerable") else (
+                    bool(q["key_facts"]) and all(has_fact(r["answer"], a) for a in q["key_facts"]))
+                rows.append({"ok": ok, "unanswerable": bool(q.get("unanswerable")),
+                             "seconds": r["retrieval_s"] + r["answer_s"]})
+        if rows is None:
+            break
+        repeats.append(rows)
+    return repeats or None
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description=__doc__,
+                                 formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--sets", nargs="*", default=list(SETS))
+    args = ap.parse_args()
+    sys.stdout.reconfigure(encoding="utf-8")
+    for set_key in args.sets:
+        print(f"\n### {set_key}\n")
+        print("| Step | Correct (mean, range) | 95% CI | Declined | Seconds | vs previous |")
+        print("|---|---|---|---|---|---|")
+        previous = None
+        for rung, label in RUNGS:
+            repeats = load(SETS[set_key], rung)
+            if not repeats:
+                continue
+            answerable = [i for i, r in enumerate(repeats[0]) if not r["unanswerable"]]
+            unanswerable = [i for i, r in enumerate(repeats[0]) if r["unanswerable"]]
+            n = len(answerable)
+            counts = [sum(rows[i]["ok"] for i in answerable) for rows in repeats]
+            majority = [sum(rows[i]["ok"] for rows in repeats) * 2 > len(repeats)
+                        for i in answerable]
+            low, high = wilson(sum(majority), n)
+            declines = sum(sum(rows[i]["ok"] for i in unanswerable) for rows in repeats) \
+                / len(repeats)
+            seconds = sum(r["seconds"] for rows in repeats for r in rows) \
+                / sum(len(rows) for rows in repeats)
+            mean = sum(counts) / len(counts)
+            spread = f"{min(counts)}–{max(counts)}" if len(counts) > 1 else "1 run"
+            versus = ""
+            if previous is not None:
+                p = mcnemar(previous, majority)
+                versus = "no difference" if p is None else f"p = {p:.3f}"
+            print(f"| {label} | {mean:.1f}/{n} ({mean / n:.0%}), {spread} | "
+                  f"{low:.0%}–{high:.0%} | {declines:.1f}/{len(unanswerable)} | "
+                  f"{seconds:.1f} | {versus} |")
+            previous = majority
+
+
+if __name__ == "__main__":
+    main()

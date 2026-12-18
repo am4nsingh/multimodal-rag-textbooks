@@ -833,11 +833,14 @@ class HybridRetrieverPipeline:
         queries = self.multi_query_gen.generate_queries(question) if self.multi_query_gen \
             else [question]
 
+        # use_bm25 / use_reranker exist to measure what each step adds (the evaluation
+        # ladder); normal use keeps both on.
         rankings: List[Tuple[List[str], float]] = []
         for r in self._dense_rankings(queries, sources, k, with_problems):
             rankings.append((r, rcfg.get("vector_weight", 0.7)))
-        for r in self._sparse_rankings(queries, sources, k, with_problems):
-            rankings.append((r, rcfg.get("bm25_weight", 0.3)))
+        if rcfg.get("use_bm25", True):
+            for r in self._sparse_rankings(queries, sources, k, with_problems):
+                rankings.append((r, rcfg.get("bm25_weight", 0.3)))
         fused = weighted_rrf(rankings)[: rcfg.get("candidate_k", 20)]
 
         exact = self._lookup(question, sources) if rcfg.get("exact_references", True) else []
@@ -846,6 +849,9 @@ class HybridRetrieverPipeline:
             d.metadata.update(rerank_score=1.0, exact_match=True)
         docs = [d for d in self.docstore.mget([f for f in fused if f not in exact])
                 if d is not None]
+        if not rcfg.get("use_reranker", True):
+            out = (pinned + docs)[: max(rcfg["rerank_top_k"], len(pinned))]
+            return _within_budget(out, int(rcfg.get("max_context_chars", 12000)))
         ranked = self.reranker.rerank(question, docs)
         if pinned and ranked and ranked[0].metadata["rerank_score"] \
                 < max(0.05, rcfg.get("min_rerank_score", 0.0)):
