@@ -67,9 +67,17 @@ def _glyph_names(spec: Dict) -> Dict[int, str]:
     return names
 
 
-def read_chars(pdf_path: str, visible_only: bool = True
+DRAWN_GLYPH_MAX = 14.0  # points; a filled shape smaller than this is a drawn letter/symbol
+
+
+def read_chars(pdf_path: str, visible_only: bool = True, drawn: Optional[list] = None
                ) -> List[Tuple[Tuple[float, float], List[Char]]]:
-    """``[((page_width, page_height), chars), ...]`` for every page of the PDF."""
+    """``[((page_width, page_height), chars), ...]`` for every page of the PDF.
+
+    With a list as ``drawn``, the boxes (top-down, in points) of small filled shapes are
+    appended to it, one list per page. Some books draw their mathematics as such shapes
+    instead of characters; ``layout_parser`` uses them to find text with drawn maths.
+    """
     from pdfminer.converter import PDFLayoutAnalyzer
     from pdfminer.pdfinterp import PDFPageInterpreter, PDFResourceManager
     from pdfminer.pdfpage import PDFPage
@@ -90,9 +98,21 @@ def read_chars(pdf_path: str, visible_only: bool = True
             x0, y0, x1, y1 = self.cur_item.bbox
             self.page_size = (x1 - x0, y1 - y0)
             self.chars: List[Char] = []
+            self.shapes: List[Tuple[float, float, float, float]] = []
 
         def end_page(self, page):
             self._stack.clear()
+
+        def paint_path(self, gstate, stroke, fill, evenodd, path):
+            before = len(self.cur_item._objs)
+            super().paint_path(gstate, stroke, fill, evenodd, path)
+            new = self.cur_item._objs[before:]
+            del self.cur_item._objs[before:]  # only their boxes are needed
+            if drawn is not None and fill:
+                h = self.page_size[1]
+                self.shapes.extend(
+                    (o.x0, h - o.y1, o.x1, h - o.y0) for o in new
+                    if o.width < DRAWN_GLYPH_MAX and o.height < DRAWN_GLYPH_MAX)
 
         def render_char(self, matrix, font, fontsize, scaling, rise, cid, ncs, graphicstate):
             width = super().render_char(matrix, font, fontsize, scaling, rise, cid, ncs,
@@ -122,6 +142,8 @@ def read_chars(pdf_path: str, visible_only: bool = True
             visible = [c for c in device.chars if not visible_only
                        or 0 <= c.anchor[0] <= w and 0 <= c.anchor[1] <= h]
             pages.append(((w, h), visible))
+            if drawn is not None:
+                drawn.append(device.shapes)
     return pages
 
 

@@ -24,6 +24,8 @@ import shutil
 import threading
 import time
 import uuid
+from dataclasses import asdict
+from functools import partial
 from pathlib import Path
 from typing import Callable, Dict, Iterable, List, Optional, Sequence, Tuple
 
@@ -31,6 +33,7 @@ from langchain_core.documents import Document
 
 from src.retriever.chunking import EXAMPLE_TITLE, build_chunks, is_letter_banner
 from src.retriever.enrichment import Enricher, EnrichmentStats, model_name
+from src.retriever.book_profile import BookProfile, load_profile
 from src.retriever.parsing import (
     DEFAULT_MIN_IMAGE_SIDE,
     PARSE_VERSION,
@@ -48,7 +51,7 @@ from src.retriever.parsing import (
 
 logger = logging.getLogger(__name__)
 
-INDEX_VERSION = 6  # bump when parsing/indexing changes so stale indexes are rebuilt
+INDEX_VERSION = 7  # bump when parsing/indexing changes so stale indexes are rebuilt
 DENSE_OVERFETCH = 4  # children fetched per wanted parent in the meaning search
 _SAFE_KEY = re.compile(r"^[A-Za-z0-9_\-]+$")
 
@@ -419,8 +422,9 @@ class HybridRetrieverPipeline:
 
     # ---------------- index lifecycle ----------------
 
-    def _fingerprint(self, text_llm, vision_llm) -> Dict:
+    def _fingerprint(self, text_llm, vision_llm, profile: BookProfile = BookProfile()) -> Dict:
         return {
+            "book": asdict(profile),
             "version": INDEX_VERSION,
             "parser": PARSE_VERSION,
             "embedding": self.config["models"]["embedding"],
@@ -437,11 +441,13 @@ class HybridRetrieverPipeline:
             "pages_per_chunk": int(pcfg.get("pages_per_chunk", 40)),
         }
 
-    def _parse_work_dir(self, source_id: str) -> Path:
+    def _parse_work_dir(self, source_id: str, profile: BookProfile = BookProfile()) -> Path:
         """Per-PDF, per-settings folder for parse results (other settings never mix in)."""
         s = self._parse_settings()
+        book = f"_b{profile.key()}" if profile.key() else ""  # defaults keep the old name
         return self.parse_dir / (
             f"{source_id}_v{PARSE_VERSION}_min{s['min_image_side']}_p{s['pages_per_chunk']}"
+            f"{book}"
         )
 
     def _manifest_path(self, source_id: str) -> Path:
@@ -504,7 +510,8 @@ class HybridRetrieverPipeline:
         name = Path(pdf_path).name
         if text_llm is not None:
             self.set_llm(text_llm)
-        fingerprint = self._fingerprint(text_llm, vision_llm)
+        profile = load_profile(pdf_path, self.config)
+        fingerprint = self._fingerprint(text_llm, vision_llm, profile)
 
         manifest = self._read_manifest(source_id)
         complete = bool(manifest) and not manifest["stats"].get("failures")
@@ -523,10 +530,11 @@ class HybridRetrieverPipeline:
         self._check_llms(text_llm, vision_llm)
 
         doc, enrichment = self.parse_and_enrich(pdf_path, text_llm, vision_llm,
-                                                progress=progress, source_id=source_id)
+                                                progress=progress, source_id=source_id,
+                                                profile=profile)
         # Clear any stale/partial entries for THIS document only.
         self.delete_source(source_id)
-        stats = self._write_index(source_id, name, doc, enrichment)
+        stats = self._write_index(source_id, name, doc, enrichment, profile)
 
         (self.quality_dir / f"{source_id}.json").write_text(
             json.dumps({k: v for k, v in vars(enrichment).items()}, ensure_ascii=False, indent=1),
@@ -549,6 +557,7 @@ class HybridRetrieverPipeline:
         page_limit: Optional[int] = None,
         progress: Optional[Callable[[Dict], None]] = None,
         source_id: Optional[str] = None,
+        profile: Optional[BookProfile] = None,
     ) -> Tuple[ParsedDocument, EnrichmentStats]:
         """Parse the PDF part by part and run the vision model over each part.
 
@@ -561,9 +570,11 @@ class HybridRetrieverPipeline:
         ``small_images_skipped`` and ``failures``.
         """
         source_id = source_id or file_sha256(pdf_path)[:16]
+        profile = profile or load_profile(pdf_path, self.config)
         settings = self._parse_settings()
         enricher = Enricher(self.cache, text_llm, vision_llm,
-                            workers=self.config["retrieval"].get("max_summarization_workers", 2))
+                            workers=self.config["retrieval"].get("max_summarization_workers", 2),
+                            profile=profile)
         total = EnrichmentStats()
 
         def on_chunk(cp: ChunkProgress):
@@ -593,14 +604,15 @@ class HybridRetrieverPipeline:
 
         doc = partition_in_chunks(
             pdf_path,
-            str(self._parse_work_dir(source_id)),
+            str(self._parse_work_dir(source_id, profile)),
             pages_per_chunk=settings["pages_per_chunk"],
             min_image_side=settings["min_image_side"],
             page_limit=page_limit,
             on_chunk=on_chunk,
             total_pages=pdf_page_count(pdf_path),
-            partition_fn=partition,
+            partition_fn=partial(partition, drawn_math=profile.drawn_math),
             outline=read_outline(pdf_path),
+            profile=profile,
         )
         return doc, total
 
@@ -615,10 +627,10 @@ class HybridRetrieverPipeline:
         )
 
     def _write_index(self, source_id, name, doc: ParsedDocument,
-                     enrichment: EnrichmentStats) -> Dict:
+                     enrichment: EnrichmentStats, profile: BookProfile = BookProfile()) -> Dict:
         cfg = self.config["chunking"]
         chunks = build_chunks(doc.blocks, cfg["parent_chunk_size"], cfg["child_chunk_size"],
-                              cfg["child_chunk_overlap"])
+                              cfg["child_chunk_overlap"], profile)
 
         def new_key() -> str:
             return f"{source_id}-{uuid.uuid4().hex}"
@@ -639,7 +651,8 @@ class HybridRetrieverPipeline:
             store_items.append((key, Document(
                 page_content=c.content,
                 metadata={**base, "data_type": "text", "chunk_type": "parent",
-                          "section": c.section, "role": c.role, "title": c.title, **pmeta},
+                          "section": c.section, "role": c.role, "title": c.title,
+                          "example": c.example, **pmeta},
             )))
             for ref in (*c.refs, _section_ref(c.section)):
                 add_ref(ref, key)
@@ -723,6 +736,9 @@ class HybridRetrieverPipeline:
             "child_chunks": sum(len(c.children) for c in chunks),
             "equations": enrichment.equations,
             "equations_verified": enrichment.equations_verified,
+            "equations_unchecked": enrichment.equations_unchecked,
+            "texts_transcribed": enrichment.texts_transcribed,
+            "texts_rejected": enrichment.texts_rejected,
             "tables": n_tables,
             "tables_verified": enrichment.tables_verified,
             "images": n_images,
@@ -921,6 +937,8 @@ _EXAMPLE_FIGURE = re.compile(r"^\W*FIGURE\s+E((?:[A-Z]|\d{1,2})\.\d{1,3})", re.I
 
 def _example_of(doc: Document) -> Optional[str]:
     """Number of the worked example a source belongs to (``"5.24"``, ``"a.1"``), or None."""
+    if doc.metadata.get("example"):
+        return doc.metadata["example"]
     if m := EXAMPLE_TITLE.match(doc.metadata.get("title") or ""):
         return m.group(1).lower()
     if doc.metadata.get("data_type") == "image":

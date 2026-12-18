@@ -17,14 +17,14 @@ from typing import Callable, List, Sequence, Tuple
 
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 
+from src.retriever.book_profile import BookProfile
 from src.retriever.parsing import Block
 
 INLINE_TABLE_CHARS = 900  # larger tables are indexed on their own, not inside the text
-# "EXAMPLE 5.24" in the chapters, "EXAMPLE A.1" in the appendices.
-EXAMPLE_TITLE = re.compile(r"^EXAMPLE\s+((?:[A-Z]|\d{1,2})\.\d{1,3})\b")
-_EXAMPLE = EXAMPLE_TITLE
+# How a worked example starts and ends depends on the book (book_profile.py). The default
+# fits "EXAMPLE 5.24" / "EXAMPLE A.1" ... "(Ans)" / "COMMENT".
+EXAMPLE_TITLE = re.compile(BookProfile().example_title)
 _EXPLAINS = re.compile(r"^(?:where|in which|with)\b")  # "where V is the velocity ..."
-_ANSWER = re.compile(r"\(\s*Ans\s*\)|^COMMENTS?\b")
 MIN_PARENT_CHARS = 250
 _PROBLEM = re.compile(r"^\W*(\d{1,2}\.\d{1,3})\W*\s")
 
@@ -38,12 +38,27 @@ class TextChunk:
     refs: List[str]                        # equations/examples/problems defined here
     children: List[Tuple[str, List[int]]]  # (text to index, pages)
     title: str = ""                        # "EXAMPLE 5.24 Energy ..." on every part of it
+    example: str = ""                      # "5.24" on every part of a worked example
 
 
-def _block_refs(b: Block) -> List[str]:
+def _search_text(b: Block) -> str:
+    """What search sees: the checked transcription of a paragraph with drawn maths."""
+    return b.latex if b.kind == "text" and b.latex else b.text
+
+
+def _example_title(unit: List[Block]) -> str:
+    """ "EXAMPLE 9.6" with its name, also when the name is printed on the next line."""
+    first = unit[0].text.split("\n")[0][:120]
+    if len(first) < 16 and len(unit) > 1 and unit[1].kind == "heading" \
+            and len(unit[1].text) < 80:
+        first = f"{first} {unit[1].text}"
+    return first
+
+
+def _block_refs(b: Block, example=EXAMPLE_TITLE) -> List[str]:
     if b.kind == "equation":
         return [f"eq:{b.number.lower()}"] if "." in b.number else []
-    if m := _EXAMPLE.match(b.text):
+    if m := example.match(b.text):
         return [f"example:{m.group(1).lower()}"]
     if b.role == "problem" and (m := _PROBLEM.match(b.text)):
         return [f"problem:{m.group(1)}"]
@@ -93,8 +108,11 @@ def _splitter(size: int, overlap: int) -> RecursiveCharacterTextSplitter:
 
 
 def build_chunks(blocks: Sequence[Block], parent_size: int = 2000, child_size: int = 400,
-                 child_overlap: int = 50) -> List[TextChunk]:
+                 child_overlap: int = 50, profile: BookProfile = BookProfile()
+                 ) -> List[TextChunk]:
     parent_split, child_split = _splitter(parent_size, 0), _splitter(child_size, child_overlap)
+    example_re = re.compile(profile.example_title)
+    answer_re = re.compile(profile.example_end)
 
     flow: List[Block] = []
     for b in blocks:
@@ -114,7 +132,7 @@ def build_chunks(blocks: Sequence[Block], parent_size: int = 2000, child_size: i
     for b in flow:
         prev = units[-1][-1] if units else None
         if prev is None or (b.section, b.role) != (prev.section, prev.role) \
-                or (b.kind != "equation" and _EXAMPLE.match(b.text)):
+                or (b.kind != "equation" and example_re.match(b.text)):
             units.append([])
         units[-1].append(b)
 
@@ -126,17 +144,18 @@ def build_chunks(blocks: Sequence[Block], parent_size: int = 2000, child_size: i
         for i in range(len(groups) - 1, 0, -1):
             if sum(len(b.text) for b in groups[i]) < MIN_PARENT_CHARS:
                 groups[i - 1].extend(groups.pop(i))
-        example = _EXAMPLE.match(unit[0].text)
-        # An example ends at its last "(Ans)" or COMMENT; what follows is ordinary text.
+        example = example_re.match(unit[0].text)
+        # An example ends at its last "(Ans)" or COMMENT (book profile: example_end); what
+        # follows is ordinary text.
         last_part = max([i for i, g in enumerate(groups)
-                         if any(_ANSWER.search(b.text) for b in g)] or [1]) if example else -1
+                         if any(answer_re.search(b.text) for b in g)] or [1]) if example else -1
         for i, group in enumerate(groups):
             if all(b.kind == "heading" for b in group):
                 continue  # a title alone says nothing; it is kept in ``section``
             in_example = example is not None and i <= last_part
             children: List[Tuple[str, List[int]]] = []
-            for sub in _pack(group, child_size, lambda b: b.text):
-                text = "\n".join(b.text for b in sub)
+            for sub in _pack(group, child_size, _search_text):
+                text = "\n".join(_search_text(b) for b in sub)
                 pages = _pages(sub)
                 if len(text) > child_size * 1.35:
                     children.extend((t, pages) for t in child_split.split_text(text))
@@ -147,9 +166,10 @@ def build_chunks(blocks: Sequence[Block], parent_size: int = 2000, child_size: i
                 section=group[0].section, role=group[0].role, pages=_pages(group),
                 refs=list(dict.fromkeys(
                     ([f"example:{example.group(1).lower()}"] if in_example else [])
-                    + [r for b in group for r in _block_refs(b)])),
+                    + [r for b in group for r in _block_refs(b, example_re)])),
                 children=children,
-                title=unit[0].text.split("\n")[0][:120] if in_example else "",
+                title=_example_title(unit) if in_example else "",
+                example=example.group(1).lower() if in_example else "",
             ))
     return out
 

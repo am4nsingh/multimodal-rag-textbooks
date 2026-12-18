@@ -7,6 +7,12 @@ be *checked*: if the symbols or numbers do not match the page, the answer is ret
 and then discarded in favour of the plain characters. Nothing unverified gets through
 silently: every item's score is kept and summarised in the quality report.
 
+Some books draw their mathematics as shapes, so there are no characters to check against.
+A book profile (``book_profile.py``) can then allow two things, both counted separately:
+the LaTeX of an equation with nothing printed is kept as *unchecked*, and a paragraph whose
+maths is drawn is transcribed by the model and kept only if it contains the printed words
+of the paragraph in the same order (the words can be checked even when the maths cannot).
+
 Every result is cached on disk under a key made of the picture, the prompt and the model,
 so a rerun only does missing work and a changed prompt never reuses old answers.
 """
@@ -32,6 +38,13 @@ EQUATION_PROMPT = (
     "Transcribe the equation in this image as LaTeX. If an equation number such as (1.9) "
     "is printed, add it as \\tag{1.9}. Output only the LaTeX."
 )
+TEXT_PROMPT = (
+    "Transcribe the text in this image exactly, in reading order, as one paragraph. Write "
+    "every mathematical expression, symbol, number with a unit and equation in LaTeX "
+    "between $ signs, e.g. $7.86\\,\\mathrm{g/cm^3}$. Do not add, explain or summarise "
+    "anything. Output only the transcription."
+)
+TEXT_MIN_WORDS = 0.90   # share of printed words that must appear, in order
 TABLE_PROMPT = (
     "Transcribe this table exactly as one Markdown table. Keep every row and every number. "
     "Write powers as ^ (e.g. 10^-3, LT^-2). If a header spans two lines, join it into one "
@@ -202,6 +215,32 @@ def clean_table(raw: str) -> str:
     return text.replace("$", "").replace("^{°}", "°").replace("^°", "°")
 
 
+def _words(text: str) -> List[str]:
+    return re.findall(r"[a-z]{2,}", text.lower())
+
+
+def check_transcription(transcript: str, printed: str) -> float:
+    """Share of the printed words that the transcription contains in the same order."""
+    want = _words(printed)
+    if not want:
+        return 0.0
+    from difflib import SequenceMatcher
+
+    got = _words(re.sub(r"\$[^$]*\$", " ", transcript))  # words outside the maths
+    matched = sum(m.size for m in SequenceMatcher(None, want, got, autojunk=False)
+                  .get_matching_blocks())
+    extra = max(0, len(got) - len(want)) / len(want)  # added sentences are not allowed
+    return max(0.0, matched / len(want) - extra)
+
+
+def nothing_printed(block: Block) -> bool:
+    """The equation's characters are not in the PDF (drawn as shapes): nothing to check."""
+    printed = block.text
+    if block.number:
+        printed = re.sub(rf"\(?\s*{re.escape(block.number)}\s*\)?", " ", printed)
+    return sum(c.isalnum() for c in printed) < 3
+
+
 def looks_runaway(text: str) -> bool:
     """Small models sometimes repeat themselves until cut off."""
     tail = text[-600:]
@@ -217,6 +256,9 @@ class EnrichmentStats:
     equations: int = 0
     equations_verified: int = 0
     equations_fallback: int = 0
+    equations_unchecked: int = 0       # nothing printed to check against (book profile)
+    texts_transcribed: int = 0         # paragraphs with drawn maths, transcription checked
+    texts_rejected: int = 0            # transcription did not match the printed words
     tables: int = 0
     tables_verified: int = 0
     tables_fallback: int = 0
@@ -225,7 +267,8 @@ class EnrichmentStats:
     low_scores: List[Dict[str, Any]] = field(default_factory=list)
 
     def add(self, other: "EnrichmentStats") -> None:
-        for k in ("equations", "equations_verified", "equations_fallback", "tables",
+        for k in ("equations", "equations_verified", "equations_fallback",
+                  "equations_unchecked", "texts_transcribed", "texts_rejected", "tables",
                   "tables_verified", "tables_fallback", "images", "failures"):
             setattr(self, k, getattr(self, k) + getattr(other, k))
         self.low_scores.extend(other.low_scores)
@@ -240,7 +283,10 @@ class Enricher:
     """Fills ``latex``, table Markdown and ``summary`` fields of a parsed document."""
 
     def __init__(self, cache, text_llm, vision_llm, workers: int = 2,
-                 retry_wait: float = 8.0):
+                 retry_wait: float = 8.0, profile=None):
+        from src.retriever.book_profile import BookProfile
+
+        self.profile = profile or BookProfile()
         self.cache = cache
         self.text_llm = text_llm
         self.vision_llm = vision_llm
@@ -284,7 +330,7 @@ class Enricher:
     # -- items --
 
     def equation(self, b: Block, stats: EnrichmentStats) -> None:
-        best, best_score, failed = "", 0.0, False
+        best, best_score, failed, first = "", 0.0, False, ""
         prompts = [EQUATION_PROMPT,
                    EQUATION_PROMPT + f" The printed characters, in no particular order, "
                                      f"are: {b.text}"]
@@ -294,6 +340,8 @@ class Enricher:
                 failed = True
                 break
             latex = restore_accents(clean_latex(raw, b.number), b.text)
+            if not first and not looks_runaway(raw) and latex.count("{") == latex.count("}"):
+                first = latex
             score = 0.0 if looks_runaway(raw) else check_equation(latex, b)
             if score > best_score:
                 best, best_score = latex, score
@@ -306,11 +354,32 @@ class Enricher:
                 stats.equations_verified += 1
             elif failed:
                 stats.failures += 1
+            elif first and self.profile.unchecked_equations and nothing_printed(b):
+                b.latex = first
+                stats.equations_unchecked += 1
             else:
                 stats.equations_fallback += 1
                 stats.low_scores.append({"kind": "equation", "page": b.page,
                                          "number": b.number, "score": round(best_score, 2),
                                          "printed": b.text, "model": best})
+
+    def transcribe(self, b: Block, stats: EnrichmentStats) -> None:
+        """A paragraph whose maths is drawn: transcribe it, keep it if the words match."""
+        raw = self._ask("text", TEXT_PROMPT, b.b64, 1500)
+        with self._lock:
+            if raw is None:
+                stats.failures += 1
+                return
+            text = re.sub(r"^```\w*|```$", "", raw.strip(), flags=re.MULTILINE).strip()
+            score = 0.0 if looks_runaway(raw) else check_transcription(text, b.text)
+            if score >= TEXT_MIN_WORDS:
+                b.latex = text
+                stats.texts_transcribed += 1
+            else:
+                stats.texts_rejected += 1
+                stats.low_scores.append({"kind": "text", "page": b.page, "number": "",
+                                         "score": round(score, 2), "printed": b.text[:300],
+                                         "model": text[:300]})
 
     def table(self, t: ParsedTable, stats: EnrichmentStats) -> None:
         failed = False
@@ -356,6 +425,8 @@ class Enricher:
         stats = EnrichmentStats()
         jobs: List[Tuple[Callable, Any]] = []
         jobs += [(self.equation, b) for b in doc.equations if not b.role and b.b64]
+        jobs += [(self.transcribe, b) for b in doc.blocks
+                 if b.kind == "text" and b.b64 and not b.role and self.profile.drawn_math]
         jobs += [(self.table, t) for t in doc.tables if not t.role]
         jobs += [(self.image, i) for i in doc.images if not i.role]
         with ThreadPoolExecutor(max_workers=max(1, self.workers)) as pool:
