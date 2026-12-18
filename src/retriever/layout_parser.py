@@ -59,6 +59,7 @@ class Region:
     text: str = ""
     number: str = ""
     ocr: bool = False
+    drawn: int = 0          # drawn maths glyphs inside a text box (see DRAWN_MIN)
 
 
 # -- geometry ---------------------------------------------------------------
@@ -534,13 +535,25 @@ class PageLayout:
     regions: List[Region]    # in reading order, noise removed
 
 
+DRAWN_MIN = 3  # a text box with this many drawn glyphs has maths that its characters miss
+
+
+def count_drawn(regions: List[Region], shapes: Sequence[BBox]) -> None:
+    """Mark text boxes that contain mathematics drawn as shapes instead of characters."""
+    for r in regions:
+        if r.kind == "text":
+            r.drawn = sum(1 for s in shapes if r.bbox[0] <= (s[0] + s[2]) / 2 <= r.bbox[2]
+                          and r.bbox[1] <= (s[1] + s[3]) / 2 <= r.bbox[3])
+
+
 def parse_layout(pdf_path: str, renderer: Optional[PageRenderer] = None,
-                 detector=None) -> List[PageLayout]:
+                 detector=None, drawn_math: bool = False) -> List[PageLayout]:
     """Detect, fill and order the regions of every page."""
     detector = detector or detect_regions
     own = renderer is None
     renderer = renderer or PageRenderer(pdf_path)
-    pages = read_chars(pdf_path)
+    drawn: Optional[list] = [] if drawn_math else None
+    pages = read_chars(pdf_path, drawn=drawn)
     vocab = vocabulary(ln.text for _, chars in pages for ln in build_lines(chars))
     out: List[PageLayout] = []
     try:
@@ -559,6 +572,8 @@ def parse_layout(pdf_path: str, renderer: Optional[PageRenderer] = None,
                         box = char_box([c for c in r.chars if c.text.strip()] or r.chars)
                         r.bbox = union(r.bbox, box) if r.kind != "text" else box
                     _finish_region(r, vocab)
+                if drawn is not None:
+                    count_drawn(regions, drawn[i])
             regions = _fix_captions(regions)
             regions = [r for r in regions if r.kind in ("figure", "table", "equation")
                        or (r.kind != "noise" and len(r.text) >= 3)]

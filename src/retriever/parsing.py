@@ -20,6 +20,8 @@ from dataclasses import asdict, dataclass, field
 from pathlib import Path
 from typing import Callable, Dict, List, Optional, Sequence, Tuple
 
+from src.retriever.book_profile import BookProfile
+
 logger = logging.getLogger(__name__)
 
 PARSE_VERSION = 8  # bump when parsing output changes; saved page chunks are then redone
@@ -47,8 +49,9 @@ class Block:
     text: str                     # exact characters from the PDF (or OCR for scans)
     page: Optional[int]
     number: str = ""              # equation number, e.g. "2.8"
-    b64: str = ""                 # picture of the equation, for the vision model
-    latex: str = ""               # filled in during enrichment
+    b64: str = ""                 # picture for the vision model (equation, or text whose
+                                  # maths is drawn as shapes)
+    latex: str = ""               # filled in during enrichment (for text: a transcription)
     section: str = ""             # "2 Fluid Statics > 2.3 Pressure Variation ..."
     role: str = ""                # "" | "problem" | "skip"
     bbox: Tuple[float, ...] = ()
@@ -59,6 +62,8 @@ class Block:
         if self.kind == "equation" and self.latex:
             tag = f" \\tag{{{self.number}}}" if self.number else ""
             return f"$${self.latex}{tag}$$"
+        if self.kind == "text" and self.latex:
+            return self.latex  # checked transcription of text with drawn maths
         return self.text
 
 
@@ -231,7 +236,12 @@ def _mentions(number: str, texts: Sequence[str]) -> str:
 
 def regions_to_document(pages, renderer, min_image_side: int = 0) -> ParsedDocument:
     """Convert ordered page regions into blocks, tables and figures."""
-    from src.retriever.layout_parser import EQUATION_DPI, encode, region_table_markdown
+    from src.retriever.layout_parser import (
+        DRAWN_MIN,
+        EQUATION_DPI,
+        encode,
+        region_table_markdown,
+    )
 
     doc = ParsedDocument()
     texts = [r.text for p in pages for r in p.regions if r.kind == "text"]
@@ -267,6 +277,11 @@ def regions_to_document(pages, renderer, min_image_side: int = 0) -> ParsedDocum
                     "equation", r.text, p.page, number=r.number, bbox=box,
                     b64=encode(renderer.crop(idx, r.bbox, EQUATION_DPI, 5), 1600, "PNG"),
                 ))
+            elif r.kind == "text" and r.drawn >= DRAWN_MIN:
+                doc.blocks.append(Block(
+                    "text", r.text, p.page, bbox=box,
+                    b64=encode(renderer.crop(idx, r.bbox, EQUATION_DPI, 3), 1800, "PNG"),
+                ))
             else:
                 doc.blocks.append(Block(r.kind, r.text, p.page, bbox=box))
     _join_split_paragraphs(doc.blocks)
@@ -278,11 +293,12 @@ def _join_split_paragraphs(blocks: List[Block]) -> None:
     i = 0
     while i < len(blocks):
         a = blocks[i]
-        if a.kind == "text" and len(a.text) > 80 and not re.search(r"[.?!:;”)]$", a.text):
+        if a.kind == "text" and len(a.text) > 80 and not re.search(r"[.?!:;”)]$", a.text) \
+                and not a.b64:
             for j in range(i + 1, min(i + 4, len(blocks))):
                 b = blocks[j]
-                if b.kind in ("equation", "heading"):
-                    break
+                if b.kind in ("equation", "heading") or b.b64:
+                    break  # a block with a picture is transcribed as a whole
                 if b.kind == "text" and re.match(r"[a-z(]", b.text) and len(b.text) > 25:
                     if re.search(r"[A-Za-z]-$", a.text):
                         a.text = a.text[:-1] + b.text
@@ -367,8 +383,12 @@ def _section_starts(blocks: List[Block], outline: Outline) -> List[Tuple[int, in
     return starts
 
 
-def assign_sections(doc: ParsedDocument, outline: Outline) -> None:
+def assign_sections(doc: ParsedDocument, outline: Outline,
+                    profile: Optional[BookProfile] = None) -> None:
     """Label every block, table and figure with its section path and role."""
+    profile = profile or BookProfile()
+    problem_title = profile.compiled("problem_titles", re.IGNORECASE)
+    problem_heading = profile.compiled("problem_headings", re.IGNORECASE)
     blocks = doc.blocks
     at: Dict[int, List[Tuple[int, str]]] = {}
     for pos, level, title in _section_starts(blocks, outline):
@@ -378,7 +398,7 @@ def assign_sections(doc: ParsedDocument, outline: Outline) -> None:
         for level, title in at.get(i, []):
             path = [p for p in path if p[0] < level] + [(level, title)]
         b.section = " > ".join(t for _, t in path)
-        b.role = _role(path)
+        b.role = _role(path, problem_title)
         # "(0.881)" at the end of a calculation is a value, not equation number 0.881.
         chapter = re.match(r"([A-Z]|\d{1,2})(?=[.\s])", path[0][1]) if path else None
         if b.kind == "equation" and chapter:
@@ -387,6 +407,8 @@ def assign_sections(doc: ParsedDocument, outline: Outline) -> None:
                 b.number = numbers[-1]
             elif "." in b.number:
                 b.number = ""
+    if problem_heading is not None:
+        _homework_after_headings(blocks, problem_heading)
     by_page: Dict[Optional[int], List[Block]] = {}
     for b in blocks:
         by_page.setdefault(b.page, []).append(b)
@@ -410,12 +432,26 @@ def _owner(item, near: List[Block]) -> Block:
     return near[len(near) // 2]
 
 
-def _role(path: List[Tuple[int, str]]) -> str:
+def _role(path: List[Tuple[int, str]], problem_title=None) -> str:
     if any(_SKIP_TITLE.match(t) for _, t in path):
         return "skip"
-    if any(_PROBLEM_TITLE.match(t) for _, t in path):
+    if any((problem_title or _PROBLEM_TITLE).match(t) for _, t in path):
         return "problem"
     return ""
+
+
+def _homework_after_headings(blocks: List[Block], heading) -> None:
+    """Homework that starts at a printed heading ("Conceptual Questions") inside a section
+    that also holds other material ("Chapter Review"): from that heading to the section's
+    end."""
+    homework_in = None
+    for b in blocks:
+        if b.section != homework_in:
+            homework_in = None
+        if b.kind in ("heading", "text") and len(b.text) < 60 and heading.match(b.text.strip()):
+            homework_in = b.section
+        if homework_in is not None and b.role == "":
+            b.role = "problem"
 
 
 # --------------------------------------------------------------------------
@@ -479,6 +515,7 @@ def partition(
     min_image_side: int = 0,
     first_page: Optional[int] = None,
     last_page: Optional[int] = None,
+    drawn_math: bool = False,
 ) -> ParsedDocument:
     """Parse a PDF (or a page range of it). Page numbers refer to the original file."""
     from src.retriever.layout_parser import PageRenderer, parse_layout
@@ -495,7 +532,8 @@ def partition(
         if turned:
             logger.info("Rotated sideways pages: %s", [first - 1 + p for p in turned])
         renderer = PageRenderer(tmp)
-        doc = regions_to_document(parse_layout(tmp, renderer), renderer, min_image_side)
+        doc = regions_to_document(parse_layout(tmp, renderer, drawn_math=drawn_math),
+                                  renderer, min_image_side)
     finally:
         if renderer is not None:
             renderer.close()
@@ -536,6 +574,7 @@ def partition_in_chunks(
     total_pages: Optional[int] = None,
     partition_fn: Optional[Callable[..., ParsedDocument]] = None,
     outline: Optional[Outline] = None,
+    profile: Optional[BookProfile] = None,
 ) -> ParsedDocument:
     """Parse ``pages_per_chunk`` pages at a time, saving each part to ``work_dir``.
 
@@ -574,7 +613,7 @@ def partition_in_chunks(
             tmp.replace(chunk_file)  # atomic: a crash never leaves a half-written chunk
         merged.extend(chunk)
         # A section can start in an earlier part, so label the whole document so far.
-        assign_sections(merged, outline or [])
+        assign_sections(merged, outline or [], profile)
         if on_chunk is not None:
             on_chunk(ChunkProgress(idx, len(ranges), first, last, total, target,
                                    resumed, seconds, chunk))
