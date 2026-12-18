@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the difference between a fluid and a solid in terms of response to shear stress?",
+    "ground_truth": "A fluid deforms continuously when acted on by a shearing stress of any magnitude, whereas a common solid such as steel initially deforms (usually very slightly) but does not continuously deform (flow).",
+    "relevant_pages": [1]
+  },
+  {
+    "question": "What is the specific gravity of a fluid and how is it defined?",
+    "ground_truth": "Specific gravity (SG) is the ratio of the density of the fluid to the density of water at a specified temperature, usually 4 C (39.2 F), where water has a density of 1.94 slugs/ft^3 or 1000 kg/m^3.",
+    "relevant_pages": [10]
+  },
+  {
+    "question": "According to the margin illustration comparing water and mercury, what is the specific gravity of mercury?",
+    "ground_truth": "About 13.55 (water is 1).",
+    "relevant_pages": [10]
+  },
+  {
+    "question": "What is a Bingham plastic and what are some common examples?",
+    "ground_truth": "A Bingham plastic is neither a fluid nor a solid: it can withstand a finite nonzero shear stress (the yield stress) without motion, but once the yield stress is exceeded it flows like a fluid. Common examples are toothpaste and mayonnaise.",
+    "relevant_pages": [14, 15]
+  },
+  {
+    "question": "Which types of fluid behavior are shown in the figure plotting shearing stress against rate of shearing strain for non-Newtonian fluids?",
+    "ground_truth": "Bingham plastic, shear thinning, Newtonian, and shear thickening fluids.",
+    "relevant_pages": [14, 15]
+  },
+  {
+    "question": "How does pressure vary with depth in an incompressible fluid at rest?",
+    "ground_truth": "It varies linearly with depth (hydrostatic pressure distribution), p1 = gamma*h + p2; pressure increases with depth to hold up the fluid above it.",
+    "relevant_pages": [20]
+  },
+  {
+    "question": "Explain how a U-tube manometer works and what equation governs it.",
+    "ground_truth": "A U-shaped tube contains a gage fluid; starting at one end and moving through the tube, the pressure changes by gamma*h across each fluid column (adding going down, subtracting going up) and equating the result to the pressure at the other end gives, for the basic case, pA + gamma1*h1 - gamma2*h2 = 0, so pA = gamma2*h2 - gamma1*h1. A differential U-tube between two containers gives pA - pB = gamma2*h2 + gamma3*h3 - gamma1*h1.",
+    "relevant_pages": [28, 29]
+  },
+  {
+    "question": "What does the Blasius boundary layer solution predict for boundary layer thickness?",
+    "ground_truth": "This is not covered in the provided pages; the system should say it could not find it in the document.",
+    "relevant_pages": []
+  }
+]
