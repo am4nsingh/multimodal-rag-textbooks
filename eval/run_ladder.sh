@@ -4,7 +4,9 @@
 # Summarise with: python eval/report.py
 #
 #   bash eval/run_ladder.sh dev       # development set (both files), sample.pdf
-#   bash eval/run_ladder.sh heldout   # frozen held-out set, the open book
+#   bash eval/run_ladder.sh heldout         # frozen held-out set, the open book (the one
+#                                           # out-of-the-box run, before book profiles)
+#   bash eval/run_ladder.sh heldout_setup   # the same questions after the book got its profile
 cd "$(dirname "$0")/.."
 PY=${PY:-rag/Scripts/python.exe}
 REPEAT=${REPEAT:-3}
@@ -13,7 +15,8 @@ OFF="--set retrieval.exact_references=false --set retrieval.whole_examples=false
 case "$1" in
   dev)     PDF=sample.pdf; SETS="book:eval/questions_book.json book_hard:eval/questions_book_hard.json" ;;
   heldout) PDF=books/university-physics-volume-1.pdf; SETS="heldout:eval/heldout/questions_heldout.json" ;;
-  *) echo "usage: run_ladder.sh dev|heldout"; exit 1 ;;
+  heldout_setup) PDF=books/university-physics-volume-1.pdf; SETS="heldout_setup:eval/heldout/questions_heldout.json" ;;
+  *) echo "usage: run_ladder.sh dev|heldout|heldout_setup"; exit 1 ;;
 esac
 mkdir -p logs
 

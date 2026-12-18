@@ -24,6 +24,8 @@ import numpy as np
 from langchain_core.documents import Document
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 
+from src.retriever.book_profile import load_profile
+
 logger = logging.getLogger(__name__)
 
 CHUNK_SIZE, CHUNK_OVERLAP, TOP_K = 1000, 200, 5
@@ -62,7 +64,11 @@ class NaiveRetriever:
         self.pipeline = pipeline  # only its embedding model is used
         folder = Path(pipeline.index_dir) / "naive"
         folder.mkdir(parents=True, exist_ok=True)
-        stem = folder / f"{source_id}_{mode}"
+        name = f"{source_id}_{mode}"
+        if mode != "naive":  # the parsed text depends on the book's profile
+            key = load_profile(pdf_path, pipeline.config).key()
+            name += f"_b{key}" if key else ""
+        stem = folder / name
         if stem.with_suffix(".npy").exists():
             self.docs = [Document(page_content=d["text"], metadata=d["metadata"]) for d in
                          json.loads(stem.with_suffix(".json").read_text(encoding="utf-8"))]

@@ -35,9 +35,13 @@ RUNGS = [
     ("L4_reranker", "+ reranker and exact look-ups"),
     ("L5_full", "+ table rows and whole examples (full pipeline)"),
 ]
-SETS = {"dev": ["book", "book_hard"], "heldout": ["heldout"]}
+# heldout: the one out-of-the-box run (commit a911a96, before book profiles existed).
+# heldout_setup: the same frozen questions after the open book got its profile.
+SETS = {"dev": ["book", "book_hard"], "heldout": ["heldout"],
+        "heldout_setup": ["heldout_setup"]}
 QUESTIONS = {"book": "eval/questions_book.json", "book_hard": "eval/questions_book_hard.json",
-             "heldout": "eval/heldout/questions_heldout.json"}
+             "heldout": "eval/heldout/questions_heldout.json",
+             "heldout_setup": "eval/heldout/questions_heldout.json"}
 
 
 def wilson(k: int, n: int, z: float = 1.96) -> tuple:
