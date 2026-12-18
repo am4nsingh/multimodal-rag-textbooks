@@ -1,0 +1,94 @@
+# Multimodal RAG Pipeline Configuration
+
+paths:
+  chroma_dir: "./data/chromadb"
+  cache_dir: "./data/cache"
+  # Docstore, BM25 corpora and per-document manifests (index is reused across runs)
+  index_dir: "./data/index"
+  # ColPali page embeddings + rendered pages, per model and PDF hash
+  colpali_dir: "./data/colpali"
+  uploads_dir: "./data/uploads"
+
+models:
+  # Multilingual, 8k-token dense embedder (no query prefix needed)
+  embedding: "BAAI/bge-m3"
+  embedding_query_prefix: ""
+  reranker: "BAAI/bge-reranker-v2-m3"
+  # Ollama models. qwen3.5:4b has vision, so the same model can read retrieved
+  # images; it fits an 8 GB GPU alongside the embedder and reranker.
+  text_llm: "qwen3.5:4b"
+  vision_llm: "qwen3.5:4b"
+  grader_llm: "qwen3.5:4b"
+  # ColPali vision retriever
+  # colpali-v1.2 (~3B params, ~6 GB fp16) fits 8 GB VRAM
+  # vidore/colqwen2.5-v0.2 is stronger but needs ~9 GB+
+  colpali: "vidore/colpali-v1.2"
+
+# Overridable with the OLLAMA_BASE_URL environment variable (e.g. in Docker).
+# The ollama client's own default (0.0.0.0) is not connectable on Windows.
+ollama_base_url: "http://localhost:11434"
+
+retrieval:
+  top_k: 20               # passages per search (meaning, words); the two overlap, so 10
+                          # each gave only ~14 different candidates, not candidate_k
+  candidate_k: 40         # candidates the reranker scores: all of both lists. A cut at 20
+                          # dropped good passages that only one search had found
+  rerank_top_k: 5         # documents given to the generator
+  rerank_max_length: 1024  # tokens of each passage the reranker reads
+  # Drop docs scoring below this (0-1); the top doc is always kept. On the labelled
+  # subset relevant docs scored >= 0.066 and noise <= 0.02 (often ~0.0001). 0 disables.
+  min_rerank_score: 0.02
+  max_images: 2           # max images among the final documents
+  bm25_weight: 0.3
+  vector_weight: 0.7
+  # Extra LLM query rewrites. Off by default: on the labelled subset retrieval was
+  # already perfect without it, and each rewrite adds ~6 s on a laptop GPU.
+  num_multi_queries: 0
+  # "Eq. 2.8", "Fig. 1.7", "Table 1.1", "Example 3.2" in a question fetch that item
+  # directly instead of relying on search.
+  exact_references: true
+  # A worked example longer than one chunk is put back together (question + answer).
+  whole_examples: true
+  # Show the reranker and the model the table rows that match the question.
+  table_rows: true
+  # Upper limit for everything the model gets to read, so num_ctx is never overrun.
+  max_context_chars: 12000
+  # Drop paragraphs of a retrieved passage that are unrelated to the question.
+  trim_passages: false
+  max_summarization_workers: 3
+
+chunking:
+  parent_chunk_size: 2000
+  child_chunk_size: 400
+  child_chunk_overlap: 50
+
+agent:
+  max_retries: 2
+  relevance_threshold: 0.5
+  min_relevant_docs: 2
+  # Docs the reranker scores at/above this (0-1) are kept even if the LLM grader
+  # says "not relevant" (small graders give false negatives). >1 disables.
+  trust_rerank_score: 0.8
+
+generation:
+  temperature: 0.1
+  max_tokens: 768
+  num_ctx: 8192
+  timeout: 180
+
+pdf_parsing:
+  # Skip figures whose longest side is under this many pixels (at 150 DPI): icons,
+  # bullets, decorations. In sample.pdf icons are <= 100 px and real photos start at
+  # 150 px. 0 keeps every image.
+  min_image_side: 120
+  # Parse long PDFs this many pages at a time. Each finished chunk is saved under
+  # index_dir/parse/, so an interrupted build resumes at the next unfinished chunk,
+  # and only one chunk is held by the layout parser at a time.
+  pages_per_chunk: 40
+
+colpali:
+  # Page render DPI. Pages are both embedded and shown to the VLM, so keep text legible.
+  dpi: 100
+  batch_size: 1
+  top_k: 3
+  max_image_side: 1400

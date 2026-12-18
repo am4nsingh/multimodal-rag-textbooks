@@ -1,0 +1,86 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv
+rag/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data & Cache
+cache/
+chromadb/
+data/
+*.db
+*.sqlite
+*.pkl
+*.pickle
+ablation_results.json
+eval/results*.json
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+
+# Books and anything derived from them. The development book (sample.pdf) is a
+# copyrighted commercial textbook: it, its 31-page extract and every index, parse
+# cache, page image or log made from it must never be committed. The open book is
+# downloaded by scripts/get_open_book.py, not committed either.
+*.pdf
+books/
+data/
+logs/
+*.ppt
+*.docx
+*.xlsx
+*.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Sensitive Data
+credentials.json
+secrets.json
+private_keys/
+
+# Local only
+.git.broken/
+.claude/settings.local.json

@@ -1,0 +1,79 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multimodal-rag"
+version = "3.0.0"
+description = "Multimodal RAG: hybrid + vision-native (ColPali) retrieval, cited answers, CRAG agent"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Aman Singh", email = "amansingh03245@gmail.com"},
+]
+
+dependencies = [
+    # Only stable LangChain primitives are used (Document, prompts, messages,
+    # text splitters, the Ollama LLM wrapper) plus LangGraph for the agent.
+    # Tested on langchain-core 1.8, langgraph 1.2, langchain-ollama 1.1.
+    "langchain-core>=1.0.0,<2.0.0",
+    "langchain-text-splitters>=1.0.0,<2.0.0",
+    "langchain-ollama>=1.0.0,<2.0.0",
+    "langgraph>=1.0.0,<2.0.0",
+
+    # Vector DB & retrieval
+    "chromadb>=1.0.0",
+    "sentence-transformers>=3.0.0",
+    "rank-bm25>=0.2.2",
+
+    # PDF & document processing
+    # The reader uses these directly: characters and fonts (pdfminer), page boxes and
+    # bookmarks (pypdf), page pictures (pypdfium2), the YOLOX layout model
+    # (unstructured-inference) and Tesseract for scanned pages (unstructured.pytesseract).
+    "pdfminer.six>=20240706",
+    "pypdf>=5.0.0",
+    "pypdfium2>=4.30.0",
+    "unstructured-inference>=1.0.0",
+    "unstructured.pytesseract>=0.3.12",
+    "rapidfuzz>=3.0.0",
+    "pdf2image>=1.17.0",  # ColPali page pictures
+    "Pillow>=10.0.0",
+
+    # Models
+    "torch>=2.1.0",
+    "transformers>=4.45.0",
+
+    # UI & config
+    "streamlit>=1.38.0",
+    "pyyaml>=6.0",
+    "typing_extensions>=4.8.0",
+]
+
+[project.optional-dependencies]
+colpali = [
+    "colpali-engine>=0.3.10",
+]
+eval = [
+    "openai>=1.40.0",
+]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=5.0",
+    "ruff>=0.6.0",
+]
+all = [
+    "multimodal-rag[colpali,eval,dev]",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*", "configs*"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
