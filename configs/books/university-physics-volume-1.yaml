@@ -1,0 +1,14 @@
+# OpenStax "University Physics Volume 1" (scripts/get_open_book.py).
+# Set up from checks of how the pages are read, not from the test questions:
+#  * inspect_fonts / pdfminer: no maths fonts at all; formulas are drawn as filled shapes
+#    (page 31: 309 shapes, 0 maths characters), so equations cannot be checked against
+#    printed characters and inline maths is missing from the text;
+#  * bookmarks: homework sits under "Chapter Review" after printed headings
+#    ("Conceptual Questions", "Problems", ...), next to the chapter summary; answers are in
+#    "Answer Key";
+#  * worked examples are printed "EXAMPLE 9.6" / title / Strategy / Solution / Significance.
+example_end: '^Significance\b'
+problem_titles: '^((review |lab )?problems|exercises|answers|answer key)\b'
+problem_headings: '^(conceptual questions|problems|additional problems|challenge problems)$'
+unchecked_equations: true
+drawn_math: true

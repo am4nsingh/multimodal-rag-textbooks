@@ -64,7 +64,7 @@ logs/
 # cache, page image or log made from it must never be committed. The open book is
 # downloaded by scripts/get_open_book.py, not committed either.
 *.pdf
-books/
+/books/
 data/
 logs/
 *.ppt
