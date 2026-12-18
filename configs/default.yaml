@@ -86,6 +86,12 @@ pdf_parsing:
   # and only one chunk is held by the layout parser at a time.
   pages_per_chunk: 40
 
+# Book profile: how a particular textbook marks worked examples and homework and how it
+# prints maths. The defaults (src/retriever/book_profile.py) fit the development book; a
+# book gets its own file configs/books/<pdf file name>.yaml. Settings here apply to every
+# book; see configs/books/README.md.
+book: {}
+
 colpali:
   # Page render DPI. Pages are both embedded and shown to the VLM, so keep text legible.
   dpi: 100
