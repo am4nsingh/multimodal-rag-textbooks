@@ -194,6 +194,7 @@ def run_hybrid(args, config) -> int:
     print(f"Hybrid index {'reused (already complete)' if stats.get('cached') else 'built'} "
           f"in {fmt_duration(time.perf_counter() - t0)}:")
     for key in ("source_id", "text_chunks", "child_chunks", "equations", "equations_verified",
+                "equations_unchecked", "texts_transcribed", "texts_rejected",
                 "tables", "tables_verified", "images", "references", "small_images_skipped",
                 "failures", "images_unindexed"):
         if key in stats:
