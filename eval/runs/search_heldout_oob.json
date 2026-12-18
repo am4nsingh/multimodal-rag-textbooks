@@ -1,0 +1,654 @@
+{
+ "summary": {
+  "naive": {
+   "recall@5": 0.925,
+   "recall@20": 1.0,
+   "mrr": 0.804,
+   "n": 40
+  },
+  "naive_parsed": {
+   "recall@5": 0.9,
+   "recall@20": 1.0,
+   "mrr": 0.777,
+   "n": 40
+  },
+  "meaning": {
+   "recall@5": 0.975,
+   "recall@20": 1.0,
+   "mrr": 0.872,
+   "n": 40
+  },
+  "words": {
+   "recall@5": 0.95,
+   "recall@20": 1.0,
+   "mrr": 0.829,
+   "n": 40
+  },
+  "combined": {
+   "recall@5": 1.0,
+   "recall@20": 1.0,
+   "mrr": 0.902,
+   "n": 40
+  },
+  "reranked": {
+   "recall@5": 0.975,
+   "recall@20": 1.0,
+   "mrr": 0.91,
+   "n": 40
+  },
+  "final": {
+   "recall@5": 0.975,
+   "recall@20": 0.975,
+   "mrr": 0.906,
+   "n": 40
+  }
+ },
+ "rows": [
+  {
+   "question": "Two lab carts stick together after they collide: one is 675 g moving at 0.75 m/s, the other 500 g moving at 1.33 m/s in the same direction. How fast do they move together afterwards?",
+   "gold": [
+    411
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 2
+   }
+  },
+  {
+   "question": "In the unit-conversion example, what is the density of iron in kilograms per cubic metre?",
+   "gold": [
+    31
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 2,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 3
+   }
+  },
+  {
+   "question": "At what angle should a frictionless curve be banked for a car moving at speed v around a curve of radius r?",
+   "gold": [
+    291
+   ],
+   "ranks": {
+    "meaning": 4,
+    "words": 4,
+    "combined": 4,
+    "reranked": 2,
+    "final": 2,
+    "naive": 3,
+    "naive_parsed": 6
+   }
+  },
+  {
+   "question": "What is the terminal velocity of an object sinking through a liquid if the resistive force is -bv?",
+   "gold": [
+    302
+   ],
+   "ranks": {
+    "meaning": 2,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "There is a rule of thumb about counting the seconds between a lightning flash and the thunder. How many seconds correspond to about one mile?",
+   "gold": [
+    822
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "In the fishing-reel example with constant angular acceleration, how fast is the reel spinning after 2 seconds, and how many revolutions has it made?",
+   "gold": [
+    474,
+    475
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "How is the velocity of a fluid oriented relative to a streamline?",
+   "gold": [
+    691
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "A 2.0 kg, 0.5 m rod has a 1.0 kg solid sphere of radius 20 cm on its end. What is the moment of inertia of this combination about an axis at the far (free) end of the rod?",
+   "gold": [
+    495
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 2,
+    "final": 2,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "How much water does the tuned damper at the top of the Comcast Building in Philadelphia hold?",
+   "gold": [
+    721
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "In the example of a skier moving down a slope from the ski lodge, how fast is the skier going after 10 seconds?",
+   "gold": [
+    172
+   ],
+   "ranks": {
+    "meaning": 2,
+    "words": 3,
+    "combined": 2,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 2
+   }
+  },
+  {
+   "question": "What is a 'cold weld', as mentioned in the discussion of friction?",
+   "gold": [
+    278
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "Two identical hockey pucks: the blue one moves at 2.5 m/s and hits the red one, which was at rest. Afterwards the red puck moves at 2.5 m/s. What is the blue puck's final velocity?",
+   "gold": [
+    414,
+    415
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "How is the tangential acceleration of a point on a rotating body related to the body's angular acceleration?",
+   "gold": [
+    513
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 2,
+    "final": 2,
+    "naive": 2,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "Where is the center of mass of a sodium chloride unit cell when a chloride ion is placed at the origin?",
+   "gold": [
+    440
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "For a string fixed at both ends, what is the n = 3 normal mode called, in terms of overtones and harmonics?",
+   "gold": [
+    798
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 8,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "A 0.400 kg soccer ball is kicked and accelerates at (3.00 i + 7.00 j) m/s^2. What is the magnitude and direction of the net force on it?",
+   "gold": [
+    221
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 2,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "When a sound source and a listener move toward each other, does the frequency the listener hears go up or down?",
+   "gold": [
+    853
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "What blunt word does the book use for an equation in which no two terms have the same dimensions?",
+   "gold": [
+    34
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 3
+   }
+  },
+  {
+   "question": "In the motorboat example where the boat slows down to reach the dock, what does it mean physically when the velocity from the solution becomes negative?",
+   "gold": [
+    147
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 3,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 4,
+    "naive_parsed": 4
+   }
+  },
+  {
+   "question": "If two reference frames move at a constant velocity relative to each other, how do the accelerations of an object measured in the two frames compare?",
+   "gold": [
+    196
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "How is the work done by a force along a path defined when the force can vary with position?",
+   "gold": [
+    324
+   ],
+   "ranks": {
+    "meaning": 3,
+    "words": 1,
+    "combined": 2,
+    "reranked": 1,
+    "final": 1,
+    "naive": 2,
+    "naive_parsed": 2
+   }
+  },
+  {
+   "question": "In the momentum example about an exploding tank of compressed gas, what danger does the book point out?",
+   "gold": [
+    431
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "Two blocks are tied with a string around a pulley: the 4.00 kg bottom block is pulled left while the 2.00 kg top block slides right over it, with kinetic friction 0.400 on all surfaces. What force is needed to move them at constant speed?",
+   "gold": [
+    285,
+    286
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "What is the moment of inertia of a uniform thin rod about an axis through its center?",
+   "gold": [
+    491
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 2,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 2,
+    "naive_parsed": 2
+   }
+  },
+  {
+   "question": "What technique do engineers apply to a recording of engine sound to find which car part is resonating?",
+   "gold": [
+    801
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "How does the book classify the boundary conditions of a tube that is open at one end and closed at the other?",
+   "gold": [
+    846
+   ],
+   "ranks": {
+    "meaning": 3,
+    "words": 2,
+    "combined": 2,
+    "reranked": 4,
+    "final": 4,
+    "naive": 4,
+    "naive_parsed": 3
+   }
+  },
+  {
+   "question": "If you assume the Moon has the same average density as Earth, what value of g do you get at the Moon's surface, and what is the actual value?",
+   "gold": [
+    618,
+    619
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "Roughly how much engine power, in horsepower, is needed to drive the car up a 15% grade at constant speed in the power example?",
+   "gold": [
+    342
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "A professor pushes a cart of demonstration equipment by exerting 150 N backward on the floor. What acceleration do professor, cart and equipment get together?",
+   "gold": [
+    229,
+    230
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "Which aerobatic display team is pictured at the start of the chapter on motion in two and three dimensions?",
+   "gold": [
+    159
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "By about how much does Earth's distance from the Sun vary over its orbit, and how does that compare with Mercury?",
+   "gold": [
+    629
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 2,
+    "naive_parsed": 3
+   }
+  },
+  {
+   "question": "A particle has position r(t) = 2.0t^2 i + (2.0 + 3.0t) j + 5.0t k m. What is its speed at t = 2.0 s?",
+   "gold": [
+    165
+   ],
+   "ranks": {
+    "meaning": 3,
+    "words": 8,
+    "combined": 3,
+    "reranked": 6,
+    "final": null,
+    "naive": 12,
+    "naive_parsed": 9
+   }
+  },
+  {
+   "question": "What happens to the direction of a vector when you multiply it by a negative number?",
+   "gold": [
+    57
+   ],
+   "ranks": {
+    "meaning": 8,
+    "words": 2,
+    "combined": 2,
+    "reranked": 2,
+    "final": 2,
+    "naive": 9,
+    "naive_parsed": 9
+   }
+  },
+  {
+   "question": "How should conservation of momentum be applied to a collision in two dimensions?",
+   "gold": [
+    425
+   ],
+   "ranks": {
+    "meaning": 2,
+    "words": 2,
+    "combined": 2,
+    "reranked": 1,
+    "final": 1,
+    "naive": 8,
+    "naive_parsed": 8
+   }
+  },
+  {
+   "question": "At roughly what height do GPS satellites orbit, and what kind of orbit is that called?",
+   "gold": [
+    632
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "What is the elastic limit of a material?",
+   "gold": [
+    597
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "A student sends waves down a 30.00 m string at 2.00 Hz and the first wave reaches the wall after 6.00 s. What are the wave speed and the wavelength?",
+   "gold": [
+    767,
+    768
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "What property of the restoring force makes an oscillation simple harmonic motion?",
+   "gold": [
+    755
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 2,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 2,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "How wide and how deep is the Arizona meteor crater described in the impulse example?",
+   "gold": [
+    396
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "What nickname did the London Millennium Footbridge get, and why?",
+   "gold": [
+    753
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  }
+ ]
+}

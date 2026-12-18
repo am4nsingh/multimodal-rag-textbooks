@@ -1,0 +1,1634 @@
+{
+ "summary": {
+  "naive": {
+   "recall@5": 0.723,
+   "recall@20": 0.871,
+   "mrr": 0.622,
+   "n": 101
+  },
+  "naive_parsed": {
+   "recall@5": 0.802,
+   "recall@20": 0.881,
+   "mrr": 0.663,
+   "n": 101
+  },
+  "meaning": {
+   "recall@5": 0.891,
+   "recall@20": 0.96,
+   "mrr": 0.758,
+   "n": 101
+  },
+  "words": {
+   "recall@5": 0.812,
+   "recall@20": 0.96,
+   "mrr": 0.708,
+   "n": 101
+  },
+  "combined": {
+   "recall@5": 0.891,
+   "recall@20": 0.96,
+   "mrr": 0.744,
+   "n": 101
+  },
+  "reranked": {
+   "recall@5": 0.98,
+   "recall@20": 1.0,
+   "mrr": 0.889,
+   "n": 101
+  },
+  "final": {
+   "recall@5": 0.99,
+   "recall@20": 0.99,
+   "mrr": 0.898,
+   "n": 101
+  }
+ },
+ "rows": [
+  {
+   "question": "What is the difference between a fluid and a solid in how they respond to shear stress?",
+   "gold": [
+    27
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 2,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "What does Archimedes' principle say about the buoyant force?",
+   "gold": [
+    93
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "At what Reynolds numbers is flow in a round pipe laminar, transitional and turbulent?",
+   "gold": [
+    410,
+    411,
+    423
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "Which assumptions are made in deriving the Bernoulli equation?",
+   "gold": [
+    123
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 8,
+    "combined": 4,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 3
+   }
+  },
+  {
+   "question": "When are streamlines, streaklines and pathlines identical?",
+   "gold": [
+    176,
+    177,
+    178,
+    179,
+    180
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 2,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "What physical meaning does the boundary layer displacement thickness have?",
+   "gold": [
+    496,
+    497
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "What is cavitation and when does it occur?",
+   "gold": [
+    47,
+    48,
+    140,
+    142
+   ],
+   "ranks": {
+    "meaning": 2,
+    "words": 6,
+    "combined": 3,
+    "reranked": 2,
+    "final": 2,
+    "naive": 4,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "What condition on net positive suction head must be met for a pump to operate properly?",
+   "gold": [
+    684,
+    685
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "What is the no-slip condition?",
+   "gold": [
+    38,
+    39
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "How do impulse and reaction turbines differ?",
+   "gold": [
+    697,
+    698
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 2
+   }
+  },
+  {
+   "question": "What equation gives the pressure at depth h below the free surface of a liquid at rest?",
+   "gold": [
+    67,
+    68
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "What does Eq. 2.7 state?",
+   "gold": [
+    66
+   ],
+   "ranks": {
+    "meaning": null,
+    "words": 15,
+    "combined": null,
+    "reranked": 1,
+    "final": 1,
+    "naive": null,
+    "naive_parsed": null
+   }
+  },
+  {
+   "question": "What is the formula for the magnitude of the hydrostatic force on an inclined plane surface submerged in a liquid?",
+   "gold": [
+    83
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 2,
+    "naive_parsed": null
+   }
+  },
+  {
+   "question": "Write Poiseuille's law for the volume flowrate of laminar flow in a horizontal pipe.",
+   "gold": [
+    416
+   ],
+   "ranks": {
+    "meaning": 20,
+    "words": 15,
+    "combined": 11,
+    "reranked": 11,
+    "final": null,
+    "naive": null,
+    "naive_parsed": 8
+   }
+  },
+  {
+   "question": "Give the Darcy-Weisbach equation for head loss due to friction in a pipe.",
+   "gold": [
+    435
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": null,
+    "naive_parsed": 2
+   }
+  },
+  {
+   "question": "How thick is the laminar boundary layer on a flat plate according to the Blasius solution?",
+   "gold": [
+    500,
+    501
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 3,
+    "combined": 1,
+    "reranked": 3,
+    "final": 3,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "State the Manning equation for the flowrate in an open channel.",
+   "gold": [
+    572
+   ],
+   "ranks": {
+    "meaning": 5,
+    "words": 4,
+    "combined": 4,
+    "reranked": 3,
+    "final": 3,
+    "naive": null,
+    "naive_parsed": null
+   }
+  },
+  {
+   "question": "What are the formulas for the entrance length in laminar and in turbulent pipe flow?",
+   "gold": [
+    412
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 12,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "How is the speed of sound in an ideal gas calculated?",
+   "gold": [
+    46,
+    47,
+    611,
+    612
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "What is the definition of the dimensionless specific speed of a pump?",
+   "gold": [
+    693
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "Write the x-component of the Navier-Stokes equations for incompressible flow in Cartesian coordinates.",
+   "gold": [
+    331
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": null,
+    "naive_parsed": null
+   }
+  },
+  {
+   "question": "What is the ratio of depths y2/y1 across a hydraulic jump in terms of the upstream Froude number?",
+   "gold": [
+    581
+   ],
+   "ranks": {
+    "meaning": 2,
+    "words": 2,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 2,
+    "naive_parsed": 3
+   }
+  },
+  {
+   "question": "What equivalent roughness in millimeters is listed for galvanized iron pipe?",
+   "gold": [
+    436
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 2,
+    "naive_parsed": 2
+   }
+  },
+  {
+   "question": "What is the Manning coefficient n for a finished concrete channel lining?",
+   "gold": [
+    573,
+    574
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 2,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "What is the kinematic viscosity of water at 20 °C?",
+   "gold": [
+    740
+   ],
+   "ranks": {
+    "meaning": 4,
+    "words": 15,
+    "combined": 6,
+    "reranked": 1,
+    "final": 1,
+    "naive": 6,
+    "naive_parsed": 5
+   }
+  },
+  {
+   "question": "According to Table B.4, what is the speed of sound in air at 20 °C?",
+   "gold": [
+    742
+   ],
+   "ranks": {
+    "meaning": 9,
+    "words": 9,
+    "combined": 9,
+    "reranked": 3,
+    "final": 1,
+    "naive": 10,
+    "naive_parsed": 6
+   }
+  },
+  {
+   "question": "What is the density of mercury in SI units?",
+   "gold": [
+    36,
+    782
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "What is the gas constant R of helium in J/kg·K?",
+   "gold": [
+    783
+   ],
+   "ranks": {
+    "meaning": 3,
+    "words": 17,
+    "combined": 2,
+    "reranked": 2,
+    "final": 2,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "By what factor do you multiply a pressure in psi to convert it to N/m^2?",
+   "gold": [
+    780
+   ],
+   "ranks": {
+    "meaning": null,
+    "words": 3,
+    "combined": null,
+    "reranked": 1,
+    "final": 1,
+    "naive": 6,
+    "naive_parsed": 14
+   }
+  },
+  {
+   "question": "For an assumed parabolic velocity profile, what does the momentum integral method give for δRe_x^(1/2)/x?",
+   "gold": [
+    506
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 7,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "How do stagnation temperature and density change across a normal shock wave?",
+   "gold": [
+    651,
+    654,
+    655
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 3,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "Which types of fluid are shown in Fig. 1.7 and which of them needs a yield stress before it flows?",
+   "gold": [
+    40
+   ],
+   "ranks": {
+    "meaning": 3,
+    "words": 2,
+    "combined": 2,
+    "reranked": 1,
+    "final": 1,
+    "naive": 2,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "What are the entrance loss coefficients for reentrant, sharp-edged, slightly rounded and well-rounded pipe entrances?",
+   "gold": [
+    441
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "What contraction coefficients are given for a knife-edge, a well-rounded and a re-entrant orifice exit?",
+   "gold": [
+    136
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "In the figure of pressure waves from a source moving faster than sound, what are the regions inside and outside the Mach cone called?",
+   "gold": [
+    613,
+    614
+   ],
+   "ranks": {
+    "meaning": 2,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "In the margin figure comparing columns of water and mercury, how many times taller is the water column?",
+   "gold": [
+    36
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 4,
+    "combined": 2,
+    "reranked": 1,
+    "final": 1,
+    "naive": null,
+    "naive_parsed": null
+   }
+  },
+  {
+   "question": "In Example 1.7, what Mach number and speed of sound are found for the jet aircraft?",
+   "gold": [
+    47
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "What absolute pressure is found at the deepest part of the mountain lake in the barometric pressure example?",
+   "gold": [
+    73
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "For the compressed air tank of Example 1.3, what are the density and the weight of the air?",
+   "gold": [
+    37
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "At which Reynolds number does the boundary layer on a flat plate become turbulent, and how does that compare with pipe flow?",
+   "gold": [
+    423
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 5,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 2,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "Compare subcritical and supercritical open-channel flow in terms of Froude number, depth and velocity.",
+   "gold": [
+    560,
+    567
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 4,
+    "combined": 2,
+    "reranked": 2,
+    "final": 3,
+    "naive": 1,
+    "naive_parsed": 2
+   }
+  },
+  {
+   "question": "When was the meter accepted as the standard unit of length and how was it originally defined?",
+   "gold": [
+    32
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "Why did the Mars orbiter spacecraft come far too close to the planet?",
+   "gold": [
+    33,
+    34,
+    35
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "How many times as compressible as water is air at atmospheric conditions?",
+   "gold": [
+    45
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 3
+   }
+  },
+  {
+   "question": "Which Renaissance figure described many kinds of flow in sketches and writings?",
+   "gold": [
+    51,
+    52
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "why does mayonnaise stay in a pile on a slice of bread instead of flowing off?",
+   "gold": [
+    40,
+    41
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "why do golf balls have dimples?",
+   "gold": [
+    528,
+    529,
+    530,
+    546
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "Why does a spinning baseball curve in flight?",
+   "gold": [
+    328,
+    329,
+    544,
+    546
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 3,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 2,
+    "naive_parsed": 2
+   }
+  },
+  {
+   "question": "What does the time-derivative term of the Reynolds transport theorem represent physically?",
+   "gold": [
+    194,
+    197,
+    198,
+    199
+   ],
+   "ranks": {
+    "meaning": 2,
+    "words": 1,
+    "combined": 2,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "What is the typical turbulence intensity in a well-designed wind tunnel?",
+   "gold": [
+    426
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "What is meant by dynamic similarity between a model and a prototype?",
+   "gold": [
+    380,
+    381
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "When should I pick an axial-flow pump over a centrifugal one?",
+   "gold": [
+    695
+   ],
+   "ranks": {
+    "meaning": 2,
+    "words": 1,
+    "combined": 1,
+    "reranked": 2,
+    "final": 2,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "What is compressor surge and what triggers it?",
+   "gold": [
+    712
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "In CFD, which discretization method only works on structured grids?",
+   "gold": [
+    727,
+    728,
+    729
+   ],
+   "ranks": {
+    "meaning": 2,
+    "words": 2,
+    "combined": 1,
+    "reranked": 3,
+    "final": 3,
+    "naive": 2,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "What happens to the velocity and density of a supersonic flow when the duct gets wider?",
+   "gold": [
+    618,
+    619
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "Which property stays constant along an adiabatic, frictional constant-area duct flow?",
+   "gold": [
+    634
+   ],
+   "ranks": {
+    "meaning": 4,
+    "words": 1,
+    "combined": 3,
+    "reranked": 2,
+    "final": 2,
+    "naive": 20,
+    "naive_parsed": 8
+   }
+  },
+  {
+   "question": "My pump is noisy and losing efficiency because vapor bubbles form at the inlet. What is this called and what quantity should I check?",
+   "gold": [
+    684,
+    685
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "What do the Reynolds number and the Froude number each compare?",
+   "gold": [
+    371,
+    372
+   ],
+   "ranks": {
+    "meaning": 15,
+    "words": 7,
+    "combined": 9,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 2
+   }
+  },
+  {
+   "question": "How is the maximum velocity related to the mean velocity for laminar flow between fixed parallel plates?",
+   "gold": [
+    334
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "What is the average film velocity of a viscous liquid carried upward by a vertical moving belt?",
+   "gold": [
+    337
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 4
+   }
+  },
+  {
+   "question": "What equation gives the flowrate through an orifice meter in a pipe?",
+   "gold": [
+    465,
+    466,
+    467
+   ],
+   "ranks": {
+    "meaning": 2,
+    "words": 1,
+    "combined": 2,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 2
+   }
+  },
+  {
+   "question": "How is the gas constant of a specific gas obtained from the universal gas constant?",
+   "gold": [
+    604
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "What is the system equation for a pump connected to a piping system?",
+   "gold": [
+    686
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 7,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "What is the entropy change of an ideal gas in terms of temperature and density ratios?",
+   "gold": [
+    608,
+    662
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 4,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "How is the cavitation number defined?",
+   "gold": [
+    373,
+    387
+   ],
+   "ranks": {
+    "meaning": 2,
+    "words": 1,
+    "combined": 2,
+    "reranked": 2,
+    "final": 2,
+    "naive": 3,
+    "naive_parsed": 4
+   }
+  },
+  {
+   "question": "Write the head loss for a minor loss in terms of the loss coefficient.",
+   "gold": [
+    440
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 3,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "What is the turbulence intensity defined as?",
+   "gold": [
+    426
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "What is the equation for the circulation around a closed curve?",
+   "gold": [
+    316
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 2,
+    "naive_parsed": 2
+   }
+  },
+  {
+   "question": "What does the Colebrook formula look like?",
+   "gold": [
+    438,
+    439,
+    473
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 2
+   }
+  },
+  {
+   "question": "State the Bernoulli equation for steady flow along a streamline, including the elevation term.",
+   "gold": [
+    123,
+    126,
+    127,
+    134,
+    149,
+    150,
+    154,
+    155,
+    156,
+    157
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 2,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "What does Eq. 10.24 give?",
+   "gold": [
+    581
+   ],
+   "ranks": {
+    "meaning": 8,
+    "words": 1,
+    "combined": 8,
+    "reranked": 1,
+    "final": 1,
+    "naive": 8,
+    "naive_parsed": null
+   }
+  },
+  {
+   "question": "Explain equation (8.38).",
+   "gold": [
+    466
+   ],
+   "ranks": {
+    "meaning": null,
+    "words": 1,
+    "combined": null,
+    "reranked": 1,
+    "final": 1,
+    "naive": null,
+    "naive_parsed": null
+   }
+  },
+  {
+   "question": "What is shown in Fig. 11.6?",
+   "gold": [
+    618,
+    619,
+    620
+   ],
+   "ranks": {
+    "meaning": 2,
+    "words": null,
+    "combined": 2,
+    "reranked": 1,
+    "final": 1,
+    "naive": null,
+    "naive_parsed": null
+   }
+  },
+  {
+   "question": "What does Table 7.1 list?",
+   "gold": [
+    370,
+    371,
+    372
+   ],
+   "ranks": {
+    "meaning": 2,
+    "words": 1,
+    "combined": 2,
+    "reranked": 1,
+    "final": 1,
+    "naive": 3,
+    "naive_parsed": 2
+   }
+  },
+  {
+   "question": "What is Example 5.21 about, and what is its result?",
+   "gold": [
+    252
+   ],
+   "ranks": {
+    "meaning": 6,
+    "words": null,
+    "combined": 6,
+    "reranked": 1,
+    "final": 1,
+    "naive": null,
+    "naive_parsed": null
+   }
+  },
+  {
+   "question": "Which SI prefix stands for 10^-15?",
+   "gold": [
+    31
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 3,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "What is the sea-level density of air in the U.S. Standard Atmosphere in SI units?",
+   "gold": [
+    71
+   ],
+   "ranks": {
+    "meaning": 2,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 2,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "What maximum deceleration does the golf ball launched at 200 ft/s experience?",
+   "gold": [
+    183
+   ],
+   "ranks": {
+    "meaning": 5,
+    "words": 4,
+    "combined": 4,
+    "reranked": 3,
+    "final": 2,
+    "naive": null,
+    "naive_parsed": 13
+   }
+  },
+  {
+   "question": "What is the oil viscosity at 100 °F in Table E8.3?",
+   "gold": [
+    422
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": null,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "What is the drag coefficient of a six-car passenger train?",
+   "gold": [
+    536
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 2,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "How large is the drag area CDA of a standing person?",
+   "gold": [
+    536
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 10,
+    "combined": 2,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "In the tank-draining CFD example, what liquid height is computed with a time step of 0.1?",
+   "gold": [
+    731
+   ],
+   "ranks": {
+    "meaning": 3,
+    "words": 10,
+    "combined": 4,
+    "reranked": 8,
+    "final": 2,
+    "naive": null,
+    "naive_parsed": null
+   }
+  },
+  {
+   "question": "What is the vapor pressure of water at 60 °F?",
+   "gold": [
+    142,
+    740
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 9,
+    "combined": 3,
+    "reranked": 1,
+    "final": 1,
+    "naive": 10,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "What is the specific weight of water at 50 °C?",
+   "gold": [
+    740
+   ],
+   "ranks": {
+    "meaning": 6,
+    "words": null,
+    "combined": 8,
+    "reranked": 1,
+    "final": 1,
+    "naive": 10,
+    "naive_parsed": 4
+   }
+  },
+  {
+   "question": "What is the dynamic viscosity of glycerin at 20 °C?",
+   "gold": [
+    782
+   ],
+   "ranks": {
+    "meaning": 4,
+    "words": 3,
+    "combined": 4,
+    "reranked": 1,
+    "final": 1,
+    "naive": 15,
+    "naive_parsed": 2
+   }
+  },
+  {
+   "question": "What is the dynamic viscosity of water at 40 °C?",
+   "gold": [
+    740
+   ],
+   "ranks": {
+    "meaning": 4,
+    "words": 9,
+    "combined": 4,
+    "reranked": 1,
+    "final": 1,
+    "naive": 7,
+    "naive_parsed": 8
+   }
+  },
+  {
+   "question": "What is the specific heat ratio of carbon dioxide?",
+   "gold": [
+    782,
+    783
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 4,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "What is the density of air at 100 °C and standard atmospheric pressure?",
+   "gold": [
+    742
+   ],
+   "ranks": {
+    "meaning": 3,
+    "words": 7,
+    "combined": 3,
+    "reranked": 1,
+    "final": 1,
+    "naive": 16,
+    "naive_parsed": 9
+   }
+  },
+  {
+   "question": "What are the temperature and pressure of the U.S. Standard Atmosphere at 10,000 m altitude in SI units?",
+   "gold": [
+    744
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 2,
+    "final": 2,
+    "naive": 3,
+    "naive_parsed": 3
+   }
+  },
+  {
+   "question": "How high can the hill be before the water siphon over it starts to cavitate?",
+   "gold": [
+    142
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 3,
+    "naive_parsed": 4
+   }
+  },
+  {
+   "question": "At what speed in rpm would the rotating lawn sprinkler spin with no resisting torque?",
+   "gold": [
+    244
+   ],
+   "ranks": {
+    "meaning": 2,
+    "words": 1,
+    "combined": 2,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 2
+   }
+  },
+  {
+   "question": "How much air flows through the rounded-entrance vent compared with the cylindrical vent?",
+   "gold": [
+    255
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 2,
+    "naive_parsed": 2
+   }
+  },
+  {
+   "question": "What is the efficiency of the ventilating fan driven by a 0.4 kW motor?",
+   "gold": [
+    257
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": null,
+    "naive_parsed": null
+   }
+  },
+  {
+   "question": "What is the Reynolds number in the copper pipe that feeds the second-floor faucet, and is the flow turbulent?",
+   "gold": [
+    453
+   ],
+   "ranks": {
+    "meaning": null,
+    "words": 1,
+    "combined": null,
+    "reranked": 2,
+    "final": 2,
+    "naive": 10,
+    "naive_parsed": null
+   }
+  },
+  {
+   "question": "A turbine takes 50 hp out of water in a 1-ft-diameter pipe. Which two flowrates are possible?",
+   "gold": [
+    458
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 2,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 2
+   }
+  },
+  {
+   "question": "For what water depths can a surface wave travel upstream on the Rock River?",
+   "gold": [
+    564
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "What is the Froude number of the finished concrete channel in the uniform depth example?",
+   "gold": [
+    575
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": 1,
+    "combined": 1,
+    "reranked": 1,
+    "final": 1,
+    "naive": 7,
+    "naive_parsed": 7
+   }
+  },
+  {
+   "question": "In which speed range does a dimpled golf ball have less drag than a smooth one?",
+   "gold": [
+    530
+   ],
+   "ranks": {
+    "meaning": 2,
+    "words": 3,
+    "combined": 2,
+    "reranked": 1,
+    "final": 1,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "How do the head loss formulas for major and minor losses in pipes differ?",
+   "gold": [
+    435,
+    439,
+    440,
+    441,
+    442,
+    443,
+    472,
+    473
+   ],
+   "ranks": {
+    "meaning": 2,
+    "words": 2,
+    "combined": 2,
+    "reranked": 2,
+    "final": 2,
+    "naive": 1,
+    "naive_parsed": 1
+   }
+  },
+  {
+   "question": "Compare the flow regimes limits for pipe flow and open-channel flow in terms of Reynolds number.",
+   "gold": [
+    423
+   ],
+   "ranks": {
+    "meaning": 1,
+    "words": null,
+    "combined": 5,
+    "reranked": 5,
+    "final": 5,
+    "naive": 6,
+    "naive_parsed": 4
+   }
+  },
+  {
+   "question": "How do the laminar and turbulent boundary layer thickness on a flat plate grow with distance x?",
+   "gold": [
+    510
+   ],
+   "ranks": {
+    "meaning": 6,
+    "words": 6,
+    "combined": 4,
+    "reranked": 5,
+    "final": 5,
+    "naive": 2,
+    "naive_parsed": 5
+   }
+  }
+ ]
+}

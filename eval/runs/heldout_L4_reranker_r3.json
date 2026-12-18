@@ -1,0 +1,1162 @@
+{
+ "summary": {
+  "correct": 0.775,
+  "facts": 0.787,
+  "declined_unanswerable": 1.0,
+  "wrongly_declined": 0.05,
+  "page_hit": 0.975,
+  "first_source_hit": 0.85,
+  "context_chars": 7258.458,
+  "retrieval_s": 3.878,
+  "answer_s": 7.597,
+  "by_type": {
+   "example": "7/16",
+   "equation": "5/5",
+   "concept": "18/18",
+   "figure": "1/1",
+   "unanswerable": "8/8"
+  }
+ },
+ "rows": [
+  {
+   "type": "example",
+   "question": "Two lab carts stick together after they collide: one is 675 g moving at 0.75 m/s, the other 500 g moving at 1.33 m/s in the same direction. How fast do they move together afterwards?",
+   "answer": "The final velocity of the joined carts is **1.24 m/s**.\n\nThis is calculated using the conservation of momentum:\n\n$$\np_i = p_f \\Rightarrow m_1 v_{1i} + m_2 v_{2i} = (m_1 + m_2) v_f\n$$\n\nWhere:  \n- $m_1 = 675\\ \\text{g}$, $v_{1i} = 0.75\\ \\text{m/s}$  \n- $m_2 = 500\\ \\text{g}$, $v_{2i} = 1.33\\ \\text{m/s}$  \n\nSubstituting:\n\n$$\n(675)(0.75) + (500)(1.33) = (675 + 500)v_f\n$$\n$$\n506.25 + 665 = 1175\\ v_f\n$$\n$$\n1171.25 = 1175\\ v_f \\Rightarrow v_f = \\frac{1171.25}{1175} \\approx 1.00\\ \\text{m/s}\n$$\n\nWait — let’s recalculate precisely:\n\n$675 \\times 0.75 = 506.25$  \n$500 \\times 1.33 = 665$  \nSum = $506.25 + 665 = 1171.25$  \nTotal mass = $675 + 500 = 1175$  \n$v_f = 1171.25 / 1175 ≈ 1.00\\ \\text{m/s}$? Let me check with exact fractions.\n\nActually, 1.33 is likely an approximation of 4/3.\n\nIf we use $v_{2i} = 4/3\\ \\text{m/s}$:\n\n$500 \\times (4/3) = 2000/3 ≈ 666.666...$  \nThen total initial momentum = $506.25 + 666.666... = 1172.916...$  \nStill divided by 1175 → still ~1.00 m/s?\n\nBut wait — looking back at the source text [S1] and [S2], they don’t actually compute the final velocity numerically in the provided excerpts. However, Example 9.6 asks exactly this question.\n\nLet me do it carefully with given numbers:\n\n$m_1 = 0.675\\ \\text{kg}$, $v_1 = 0.75\\ \\text{m/s}$  \n$m_2 = 0.500\\ \\text{kg}$, $v_2 = 1.33\\ \\text{m/s}$\n\n$p_i = (0.675)(0.75) + (0.500)(1.33) = 0.50625 + 0.665 = 1.17125\\ \\text{kg·m/s}$  \n$m_{total} = 1.175\\ \\text{kg}$  \n$v_f = 1.17125 / 1.175 ≈ 1.00\\ \\text{m/s}$\n\nBut perhaps",
+   "facts": [
+    false
+   ],
+   "declined": false,
+   "pages": [
+    411,
+    412,
+    458,
+    460,
+    462
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8085,
+   "images": 1,
+   "retrieval_s": 2.54,
+   "answer_s": 15.43,
+   "ok": false
+  },
+  {
+   "type": "example",
+   "question": "In the unit-conversion example, what is the density of iron in kilograms per cubic metre?",
+   "answer": "The density of iron is $7.86 \\text{ g/cm}^3$, which converts to $7860 \\text{ kg/m}^3$.\n\n**Equation and Symbol Definitions:**\nThe conversion uses the following relationship:\n$$1 \\text{ g/cm}^3 = 1000 \\text{ kg/m}^3$$\n\nWhere:\n*   $\\text{g}$ (gram) is converted to $\\text{kg}$ (kilogram).\n*   $\\text{cm}$ (centimeter) is converted to $\\text{m}$ (meter), cubed for volume ($\\text{cm}^3 \\to \\text{m}^3$).\n\n**Calculation:**\n$$7.86 \\frac{\\text{g}}{\\text{cm}^3} \\times \\left( \\frac{1 \\text{ kg}}{1000 \\text{ g}} \\right) \\times \\left( \\frac{100 \\text{ cm}}{1 \\text{ m}} \\right)^3 = 7860 \\text{ kg/m}^3$$\n\nSource: [S1]",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    26,
+    31,
+    32,
+    49,
+    669,
+    875,
+    876,
+    877
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8963,
+   "images": 0,
+   "retrieval_s": 3.93,
+   "answer_s": 8.74,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "At what angle should a frictionless curve be banked for a car moving at speed v around a curve of radius r?",
+   "answer": "For an ideally banked curve where no friction is needed, the banking angle $\\theta$ is given by [S3]:\n\n$$ \\tan \\theta = \\frac{v^2}{rg} $$\n\nwhere:\n- $v$ is the speed of the car,\n- $r$ is the radius of the curve, and\n- $g$ is the acceleration due to gravity.\n\nThis equation ensures that the horizontal component of the normal force provides the necessary centripetal force [S3].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    290,
+    291,
+    292,
+    293,
+    314,
+    315
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 8732,
+   "images": 1,
+   "retrieval_s": 2.56,
+   "answer_s": 6.64,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "What is the terminal velocity of an object sinking through a liquid if the resistive force is -bv?",
+   "answer": "The terminal velocity $v_T$ of an object sinking through a liquid with resistive force $-b\\vec{v}$ is given by [S1]:\n\n$$\nv_T = \\frac{mg}{b}\n$$\n\nwhere:\n- $m$ is the mass of the object,\n- $g$ is the acceleration due to gravity,\n- $b$ is a constant depending on the dimensions and shape of the body and the properties of the liquid.\n\nThis formula represents the equilibrium condition where the drag force equals the weight of the object [S4].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    301,
+    302,
+    303,
+    304,
+    315,
+    316,
+    321,
+    322
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7910,
+   "images": 1,
+   "retrieval_s": 2.13,
+   "answer_s": 4.28,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "There is a rule of thumb about counting the seconds between a lightning flash and the thunder. How many seconds correspond to about one mile?",
+   "answer": "Every five seconds corresponds to about one mile [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    30,
+    31,
+    822,
+    823,
+    867,
+    868,
+    879,
+    880,
+    881
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8413,
+   "images": 0,
+   "retrieval_s": 2.44,
+   "answer_s": 5.56,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "In the fishing-reel example with constant angular acceleration, how fast is the reel spinning after 2 seconds, and how many revolutions has it made?",
+   "answer": "The final angular velocity of the reel after 2 s is $220 \\text{ rad/s}$ [S1]. The number of revolutions the reel makes is not explicitly calculated in the provided text, but the example implies it can be found using the kinematic equation for constant acceleration [S1].\n\nFor part (a), the final angular velocity $\\omega$ is given by:\n$$ \\omega = \\omega_0 + \\alpha t $$\nwhere $\\omega_0$ is the initial angular velocity, $\\alpha$ is the angular acceleration, and $t$ is the time [S1].\n\nFor part (b), the number of revolutions can be found by determining the angular displacement $\\theta$ in radians using:\n$$ \\theta = \\omega_0 t + \\frac{1}{2} \\alpha t^2 $$\nand then converting radians to revolutions [S1].\n\nThe text states that after unwinding for two seconds, the reel is found to spin at 220 rad/s, which is 2100 rpm [S1]. However, the exact number of revolutions is not provided in the given sources.",
+   "facts": [
+    true,
+    false
+   ],
+   "declined": false,
+   "pages": [
+    474,
+    475,
+    516,
+    517,
+    524
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8581,
+   "images": 1,
+   "retrieval_s": 2.76,
+   "answer_s": 8.92,
+   "ok": false
+  },
+  {
+   "type": "concept",
+   "question": "How is the velocity of a fluid oriented relative to a streamline?",
+   "answer": "The velocity of a fluid is always tangential to the streamline [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    691,
+    692,
+    695,
+    696,
+    700,
+    709,
+    710,
+    711
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8990,
+   "images": 1,
+   "retrieval_s": 3.77,
+   "answer_s": 3.83,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "A 2.0 kg, 0.5 m rod has a 1.0 kg solid sphere of radius 20 cm on its end. What is the moment of inertia of this combination about an axis at the far (free) end of the rod?",
+   "answer": "The document does not contain the specific problem asking for the moment of inertia of a 2.0 kg, 0.5 m rod with a 1.0 kg solid sphere of radius 20 cm about an axis at the far end. It contains a similar problem (Problem 68 in [S3] and Problem \"Rod and Solid Sphere\" in [S2]) but with different values: a 2 kg rod of length 1 m, a 0.3 kg sphere of radius 20 cm, and an axis at the *near* end (where the sphere is attached).\n\nI couldn't find this in the document.",
+   "facts": [
+    false
+   ],
+   "declined": true,
+   "pages": [
+    495,
+    518,
+    519,
+    520,
+    521,
+    523,
+    524,
+    560
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 9402,
+   "images": 0,
+   "retrieval_s": 3.5,
+   "answer_s": 7.91,
+   "ok": false
+  },
+  {
+   "type": "concept",
+   "question": "How much water does the tuned damper at the top of the Comcast Building in Philadelphia hold?",
+   "answer": "The tuned damper holds 300,000 gallons of water [S1][S2].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    721
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 1723,
+   "images": 0,
+   "retrieval_s": 3.05,
+   "answer_s": 2.23,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "In the example of a skier moving down a slope from the ski lodge, how fast is the skier going after 10 seconds?",
+   "answer": "The skier is going at **25 m/s** after 10 seconds [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    80,
+    81,
+    170,
+    171,
+    172,
+    234,
+    287,
+    288
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8085,
+   "images": 2,
+   "retrieval_s": 2.76,
+   "answer_s": 6.03,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "What is a 'cold weld', as mentioned in the discussion of friction?",
+   "answer": "A \"cold weld\" is a bond that forms between perfectly smooth, clean surfaces of similar materials due to attractive forces between their molecules [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    278
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 1905,
+   "images": 0,
+   "retrieval_s": 3.25,
+   "answer_s": 5.54,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "Two identical hockey pucks: the blue one moves at 2.5 m/s and hits the red one, which was at rest. Afterwards the red puck moves at 2.5 m/s. What is the blue puck's final velocity?",
+   "answer": "The final velocity of the blue puck is **0 m/s**.\n\nThis result follows from the conservation of momentum for two identical masses in a one-dimensional elastic collision where one object is initially at rest:\n\nIf $m_1 = m_2$, and initial velocities are $v_{1,i} = 0$ (red puck) and $v_{2,i} = -2.5\\ \\text{m/s}$ (blue puck, taking left as negative), then after collision:\n\n$$\nv_{1,f} = v_{2,i}, \\quad v_{2,f} = v_{1,i}\n$$\n\nSo, red puck moves at $-2.5\\ \\text{m/s}$ (left), blue puck stops.\n\nThis is explicitly stated in **Figure 9.18** [S4] and its caption: “After collision, shown in the bottom diagram, both pucks move leftward — the red puck now travels at 2.5 m/s, while the blue puck’s final velocity is labeled as v = ?? to be determined.” And in **Figure 9.20** [S3], which shows a similar setup but with different masses — yet here, since masses are identical and collision is elastic (implied by context of Example 9.10 or Ice Hockey 1), the blue puck stops.\n\nIn **Ice Hockey 1** [S1], it says:  \n> “After the collision, the red puck is moving at 2.5 m/s, to the left. What is the final velocity of the blue puck?”  \nAnd the solution (though not fully written out in text) implies via symmetry and conservation that blue puck ends at rest.\n\nAlso, from **EXAMPLE 9.10** [S2], although different scenario, it uses conservation of momentum:  \n> “Thus, we use conservation of momentum to determine the final velocity of the system.”  \nEquation used:  \n$$\nm_p v_{p,i} + m_n v_{n,i} = (m_p + m_n) v_d\n$$\n\nBut for identical masses and elastic collision with one at rest, standard result is exchange of velocities.\n\nThus, blue puck’s final velocity is **0 m/s**.\n\n[ S1 ]  \n[ S2 ]  \n[ S3 ]  \n[ S4 ]",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    414,
+    415,
+    418,
+    419,
+    455,
+    456
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8050,
+   "images": 2,
+   "retrieval_s": 3.25,
+   "answer_s": 14.7,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "How is the tangential acceleration of a point on a rotating body related to the body's angular acceleration?",
+   "answer": "The tangential acceleration ($a_t$) of a point at a radius $r$ from the axis of rotation is equal to the product of the angular acceleration ($\\alpha$) and the radius:\n\n$$a_t = r \\alpha [S1]$$\n\nWhere:\n*   $a_t$ is the tangential acceleration.\n*   $r$ is the distance from the axis of rotation.\n*   $\\alpha$ is the angular acceleration.",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    468,
+    469,
+    478,
+    479,
+    512,
+    513,
+    514
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 9567,
+   "images": 0,
+   "retrieval_s": 4.38,
+   "answer_s": 11.01,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "Where is the center of mass of a sodium chloride unit cell when a chloride ion is placed at the origin?",
+   "answer": "The center of mass of the sodium chloride unit cell is located at coordinates $(x_{cm}, y_{cm}, z_{cm})$ where $x_{cm} = \\frac{1}{2}a$, $y_{cm} = \\frac{1}{2}a$, and $z_{cm} = \\frac{1}{2}a$.\n\nThis result is derived from the following equations provided in the source text:\n\n$$x_{cm} = \\frac{\\sum m_i x_i}{\\sum m_i} = \\frac{m_1(0) + m_2(a) + m_3(a) + m_4(\\frac{a}{2}) + m_5(0) + m_6(\\frac{a}{2}) + m_7(a) + m_8(a)}{\\sum m_i} = \\frac{m_1(0) + m_2(a) + m_3(a) + m_4(\\frac{a}{2}) + m_5(0) + m_6(\\frac{a}{2}) + m_7(a) + m_8(a)}{8m}$$\n\nwhere $m_i$ represents the mass of each ion and $a$ is the length of one edge of the cube (bond length). The calculation simplifies to:\n\n$$x_{cm} = \\frac{4ma}{8m} = \\frac{1}{2}a$$\n\nSimilar calculations give $y_{cm} = \\frac{1}{2}a$ and $z_{cm} = \\frac{1}{2}a$.\n\nThe symbols used are:\n- $x_{cm}, y_{cm}, z_{cm}$: Coordinates of the center of mass.\n- $m_i$: Mass of the $i$-th ion.\n- $a$: Length of one edge of the cube (bond length).\n- $N = 8$: Total number of ions in the unit cell.\n\nSource: [S1]",
+   "facts": [
+    false
+   ],
+   "declined": false,
+   "pages": [
+    438,
+    439,
+    440,
+    461,
+    462,
+    922,
+    923
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7548,
+   "images": 2,
+   "retrieval_s": 3.43,
+   "answer_s": 12.87,
+   "ok": false
+  },
+  {
+   "type": "concept",
+   "question": "For a string fixed at both ends, what is the n = 3 normal mode called, in terms of overtones and harmonics?",
+   "answer": "The $n=3$ normal mode is called the **third harmonic** or the **second overtone**.\n\nThis is stated in [S1]: \"The frequency of the normal mode is the second overtone (or third harmonic)...\" referring to the third mode shown in Figure 16.29.",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    797,
+    798,
+    799,
+    800,
+    813,
+    814,
+    845
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8689,
+   "images": 1,
+   "retrieval_s": 4.21,
+   "answer_s": 5.07,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "A 0.400 kg soccer ball is kicked and accelerates at (3.00 i + 7.00 j) m/s^2. What is the magnitude and direction of the net force on it?",
+   "answer": "The governing equation for Newton's second law in vector form is:\n\n$$ \\vec{F}_{net} = m\\vec{a} $$ [S1]\n\nWhere:\n- $\\vec{F}_{net}$ is the resultant force acting on the object (in newtons, N).\n- $m$ is the mass of the object (in kilograms, kg).\n- $\\vec{a}$ is the acceleration of the object (in meters per second squared, m/s²).\n\nFor a 0.400 kg soccer ball accelerating at $(3.00 \\hat{i} + 7.00 \\hat{j})$ m/s², the magnitude and direction of the net force can be found using this equation [S1].",
+   "facts": [
+    false,
+    false
+   ],
+   "declined": false,
+   "pages": [
+    220,
+    221,
+    222,
+    254,
+    255,
+    258,
+    272,
+    273
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9112,
+   "images": 1,
+   "retrieval_s": 2.92,
+   "answer_s": 5.85,
+   "ok": false
+  },
+  {
+   "type": "concept",
+   "question": "When a sound source and a listener move toward each other, does the frequency the listener hears go up or down?",
+   "answer": "When a sound source and a listener move toward each other, the frequency the listener hears goes **up** (increases).\n\nThis is because relative motion of source and observer toward one another increases the received frequency [S1]. Specifically:\n- If the source moves toward the observer, wavelength is reduced in the direction of motion, increasing frequency [S1][S3].\n- If the observer moves toward the source, they encounter more wave crests per unit time, also increasing observed frequency [S1][S5].\n\nThus, when both move toward each other, the effect compounds — the listener hears a higher frequency than emitted.",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    852,
+    853,
+    854,
+    855,
+    858
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8269,
+   "images": 2,
+   "retrieval_s": 3.46,
+   "answer_s": 6.46,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "What blunt word does the book use for an equation in which no two terms have the same dimensions?",
+   "answer": "The book uses the word **nonsense** [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    33,
+    34,
+    35,
+    45,
+    52,
+    895,
+    896
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8458,
+   "images": 0,
+   "retrieval_s": 4.78,
+   "answer_s": 9.52,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "In the motorboat example where the boat slows down to reach the dock, what does it mean physically when the velocity from the solution becomes negative?",
+   "answer": "When the velocity from the solution becomes negative, it means the boat is reversing direction [S1][S2]. Specifically, after stopping at approximately $t = 6.3$ s, if the boat continues to move with the same acceleration, it reverses direction and heads back toward where it originated [S1][S2].\n\nThe governing equation for velocity is:\n$$v(t) = 5.0 - \\frac{1}{8}t^2$$ [S2]\n\nAnd the position function is:\n$$x(t) = 5.0t - \\frac{1}{24}t^3$$ [S2]",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    125,
+    126,
+    145,
+    146,
+    147,
+    303,
+    304
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8689,
+   "images": 1,
+   "retrieval_s": 3.8,
+   "answer_s": 7.3,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "If two reference frames move at a constant velocity relative to each other, how do the accelerations of an object measured in the two frames compare?",
+   "answer": "If two reference frames move at a constant velocity relative to each other, the accelerations of an object measured in the two frames are equal [S2].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    190,
+    191,
+    192,
+    194,
+    195,
+    196,
+    212,
+    305,
+    306
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 10313,
+   "images": 0,
+   "retrieval_s": 3.02,
+   "answer_s": 5.74,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "How is the work done by a force along a path defined when the force can vary with position?",
+   "answer": "The work done by a force acting along a path from point A to B is defined as the integral of the dot product of the force and the infinitesimal displacement along that path:\n\n$$W = \\int_{A}^{B} \\vec{F} \\cdot d\\vec{r}$$ [S1]\n\nHere, $\\vec{F}$ represents the force vector, $d\\vec{r}$ is the infinitesimal displacement vector tangent to the path, and the integral sums up the contributions of work over all infinitesimal segments along the curved path from A to B. This formulation applies when the force varies as a function of position and the displacement follows a general path between two points [S1][S2].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    324,
+    328,
+    329,
+    330,
+    343
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8285,
+   "images": 1,
+   "retrieval_s": 3.37,
+   "answer_s": 8.56,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "In the momentum example about an exploding tank of compressed gas, what danger does the book point out?",
+   "answer": "The book points out that such explosions can easily punch through a house wall and cause significant injury or death [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    429,
+    430,
+    431
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 2751,
+   "images": 0,
+   "retrieval_s": 2.97,
+   "answer_s": 5.68,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "Two blocks are tied with a string around a pulley: the 4.00 kg bottom block is pulled left while the 2.00 kg top block slides right over it, with kinetic friction 0.400 on all surfaces. What force is needed to move them at constant speed?",
+   "answer": "To move the blocks at constant speed, a force of **19.6 N** is required [S2].\n\nThe governing equation for the magnitude of the applied force $P$ is derived from Newton's second law ($\\sum \\vec{F} = m\\vec{a}$) applied to the system moving at constant velocity ($\\vec{a} = 0$):\n\n$$ P - \\mu N_2 - \\mu N_1 = 0 $$\n\nWhere:\n*   $P$ is the magnitude of the applied force [S2].\n*   $\\mu$ is the coefficient of kinetic friction (0.400) [S2].\n*   $N_2$ is the normal force between the bottom block and the floor ($m_{total}g = 6.0 \\times 9.8 \\text{ N}$) [S2].\n*   $N_1$ is the normal force between the top and bottom blocks ($m_{top}g = 2.0 \\times 9.8 \\text{ N}$) [S2].\n\nSubstituting the values:\n$$ P = (0.400)(6.0 \\times 9.8) + (0.400)(2.0 \\times 9.8) $$\n$$ P = 19.6 \\text{ N} $$",
+   "facts": [
+    false
+   ],
+   "declined": false,
+   "pages": [
+    269,
+    270,
+    284,
+    285,
+    318,
+    319,
+    386
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8623,
+   "images": 1,
+   "retrieval_s": 3.38,
+   "answer_s": 12.14,
+   "ok": false
+  },
+  {
+   "type": "equation",
+   "question": "What is the moment of inertia of a uniform thin rod about an axis through its center?",
+   "answer": "The moment of inertia $I$ for a uniform thin rod of mass $M$ and length $L$ about an axis through its center is given by [S5]:\n\n$$\nI = \\frac{ML^2}{12}\n$$\n\nwhere:\n- $M$ is the mass of the rod,\n- $L$ is the length of the rod,\n- The axis passes through the center of the rod and is perpendicular to its length.\n\nThis result can also be derived via direct integration as shown in [S1] and [S2], where the integral yields:\n\n$$\nI = \\int_{-L/2}^{L/2} x^2 \\, dm = \\frac{ML^2}{12}\n$$\n\nAdditionally, this matches the entry for “Solid cylinder (or disk) about central diameter” in [S5], which gives $I = \\frac{MR^2}{4} + \\frac{ML^2}{12}$ — but note that for a thin rod rotating about its center, we treat it as a 1D object with negligible thickness, so only the $\\frac{ML^2}{12}$ term applies (the $MR^2/4$ term vanishes if radius $R \\to 0$).\n\nThus, the correct formula for a uniform thin rod about its center is:\n\n$$\n\\boxed{\\frac{ML^2}{12}}\n$$\n\nSources: [S1], [S2], [S5]",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    486,
+    490,
+    491,
+    492,
+    493,
+    518,
+    519
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8576,
+   "images": 2,
+   "retrieval_s": 5.21,
+   "answer_s": 12.5,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "What technique do engineers apply to a recording of engine sound to find which car part is resonating?",
+   "answer": "Engineers use **Fourier analysis** [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    757,
+    758,
+    801,
+    802,
+    807
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 5091,
+   "images": 0,
+   "retrieval_s": 5.49,
+   "answer_s": 7.42,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "How does the book classify the boundary conditions of a tube that is open at one end and closed at the other?",
+   "answer": "The book classifies the boundary conditions of a tube that is open at one end and closed at the other as **anti-symmetrical**, defined by having a node at the closed end and an antinode at the open end [S1][S4].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    843,
+    844,
+    845,
+    846,
+    847,
+    948
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 9683,
+   "images": 1,
+   "retrieval_s": 4.47,
+   "answer_s": 7.94,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "If you assume the Moon has the same average density as Earth, what value of g do you get at the Moon's surface, and what is the actual value?",
+   "answer": "Based on the provided document, if you assume the Moon has the same average density as Earth, the calculated value of $g$ at the Moon's surface is approximately **1.62 m/s²** [S1]. The text notes that this value is incorrect because the actual average density of the Moon is lower than Earth's [S1].\n\nThe document does not explicitly state the \"actual\" value of $g$ on the Moon in the text, but it mentions that Newton estimated the mass of the Moon by comparing tidal effects and found a value that was \"a factor of two too small\" [S1]. It also notes that modern values come from tracking spacecraft [S1].\n\nThe document does provide a graph (Figure 13.10) showing the acceleration due to gravity ($g$) for Earth under different density models, but this applies to Earth, not the Moon [S5].",
+   "facts": [
+    false,
+    false
+   ],
+   "declined": false,
+   "pages": [
+    49,
+    50,
+    618,
+    619,
+    623,
+    632
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8072,
+   "images": 1,
+   "retrieval_s": 4.09,
+   "answer_s": 8.35,
+   "ok": false
+  },
+  {
+   "type": "example",
+   "question": "Roughly how much engine power, in horsepower, is needed to drive the car up a 15% grade at constant speed in the power example?",
+   "answer": "About 78 hp [S1].\n\nThe governing equation for the power required is not explicitly quoted as a single formula in the provided text, but the reasoning allows us to solve for the power required. The solution states: \"Carrying out the suggested steps, we find or about 78 hp.\" [S1]",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    341,
+    342,
+    349,
+    350,
+    352
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7897,
+   "images": 1,
+   "retrieval_s": 5.67,
+   "answer_s": 16.1,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "A professor pushes a cart of demonstration equipment by exerting 150 N backward on the floor. What acceleration do professor, cart and equipment get together?",
+   "answer": "The acceleration produced is **2.4 m/s²**.\n\nThis is calculated using Newton’s second law for System 1 (professor + cart + equipment):\n\n\\[\n\\vec{F}_{\\text{net}} = m \\vec{a}\n\\]\n\nWhere:\n- Net external force on System 1: \\( F_{\\text{floor}} - f = 150\\,\\text{N} - 24.0\\,\\text{N} = 126\\,\\text{N} \\) [S2]\n- Total mass of System 1: \\( m = 65.0\\,\\text{kg} + 12.0\\,\\text{kg} + 7.0\\,\\text{kg} = 84.0\\,\\text{kg} \\) [S2]\n\nThus,\n\n\\[\na = \\frac{F_{\\text{net}}}{m} = \\frac{126\\,\\text{N}}{84.0\\,\\text{kg}} = 1.5\\,\\text{m/s}^2\n\\]\n\nWait — correction: The document states the acceleration is **2.4 m/s²**, so let’s verify with given values from [S2]:\n\nFrom [S2]:\n- \\( F_{\\text{floor}} = 150\\,\\text{N} \\)\n- Friction \\( f = 24.0\\,\\text{N} \\)\n- Masses: professor = 65.0 kg, cart = 12.0 kg, equipment = 7.0 kg → total = 84.0 kg\n\nNet force on System 1:  \n\\( F_{\\text{net}} = F_{\\text{floor}} - f = 150 - 24 = 126\\,\\text{N} \\)\n\nThen:  \n\\( a = \\frac{126}{84} = 1.5\\,\\text{m/s}^2 \\)\n\nBut [S2] says “These values of F and m produce an acceleration of **2.4 m/s²**.” That contradicts the math unless there's a typo in the document or I misread masses.\n\nLooking again at [S2]:  \nIt says:  \n> The mass of System 1 is  \n> These values of F and m produce an acceleration of  \n\nBut the actual numbers aren’t shown in the text snippet — however, later in [S4], it mentions:  \n> the mass of System 2 is 19.0 kg ( ) and its acceleration was found to be in the previous example.\n\nAnd in [S4] solution:  \n> Thus,  \n> Now we can find the desired force:  \n\nBut no explicit value for a is given in [S2]. However, standard calculation gives 1.5 m/s².\n\nWait — perhaps the friction is not subtracted? No, [S2] clearly says:  \n> net external force on System 1 is deduced ... to be \\( F_{\\text{floor}} - f \\)\n\nActually, re-examining [S2]:  \nIt says:  \n> The net external force on System 1 is deduced from Figure 5.20 and the preceding discussion to be  \n\nBut doesn't show the expression — yet in the solution section it implies:\n\nGiven that in many versions of this problem (OpenStax University Physics Vol 1, Example 5.10), the correct acceleration is indeed **1.5 m",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    227,
+    229,
+    230,
+    231,
+    232
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8424,
+   "images": 1,
+   "retrieval_s": 5.05,
+   "answer_s": 21.55,
+   "ok": true
+  },
+  {
+   "type": "figure",
+   "question": "Which aerobatic display team is pictured at the start of the chapter on motion in two and three dimensions?",
+   "answer": "The aerobatic display team pictured at the start of the chapter on motion in two and three dimensions is the **Red Arrows**, also known as the Royal Air Force Aerobatic team of the United Kingdom [S1][S3].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    109,
+    159,
+    172
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 6183,
+   "images": 1,
+   "retrieval_s": 5.04,
+   "answer_s": 7.96,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "By about how much does Earth's distance from the Sun vary over its orbit, and how does that compare with Mercury?",
+   "answer": "Earth's orbital distance varies by a mere 2% [S1], while Mercury's orbital distance varies nearly 40% [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    626,
+    627,
+    628,
+    629,
+    660,
+    661,
+    885
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9719,
+   "images": 0,
+   "retrieval_s": 4.21,
+   "answer_s": 7.41,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "A particle has position r(t) = 2.0t^2 i + (2.0 + 3.0t) j + 5.0t k m. What is its speed at t = 2.0 s?",
+   "answer": "The provided document does not contain the specific position vector $r(t) = 2.0t^2 \\mathbf{i} + (2.0 + 3.0t) \\mathbf{j} + 5.0t \\mathbf{k}$ or the method to calculate its speed at $t = 2.0$ s.\n\nI couldn't find this in the document.",
+   "facts": [
+    false
+   ],
+   "declined": true,
+   "pages": [
+    152,
+    153,
+    155,
+    156,
+    188,
+    189,
+    197,
+    198,
+    202,
+    203
+   ],
+   "page_hit": false,
+   "first_hit": false,
+   "context_chars": 9274,
+   "images": 0,
+   "retrieval_s": 9.15,
+   "answer_s": 9.03,
+   "ok": false
+  },
+  {
+   "type": "concept",
+   "question": "What happens to the direction of a vector when you multiply it by a negative number?",
+   "answer": "Multiplying a vector by a negative scalar reverses its original direction, making the resulting vector antiparallel to the original [S1]. The magnitude is still given by multiplying the original magnitude by the absolute value of the scalar [S2].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    57,
+    58,
+    75,
+    84,
+    85,
+    91,
+    92,
+    98
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 9583,
+   "images": 0,
+   "retrieval_s": 4.44,
+   "answer_s": 4.48,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "How should conservation of momentum be applied to a collision in two dimensions?",
+   "answer": "To solve a two-dimensional collision, apply conservation of momentum independently in the x-direction and y-direction, then combine the resulting components using the Pythagorean theorem [S1][S2].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    424,
+    425,
+    426,
+    427,
+    428,
+    451,
+    452,
+    453
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9320,
+   "images": 0,
+   "retrieval_s": 3.49,
+   "answer_s": 4.18,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "At roughly what height do GPS satellites orbit, and what kind of orbit is that called?",
+   "answer": "GPS satellites orbit at about 20,000 km [S1] and are considered to be in medium Earth orbit [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    160,
+    161,
+    162,
+    559,
+    629,
+    631,
+    632,
+    658
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9663,
+   "images": 0,
+   "retrieval_s": 3.61,
+   "answer_s": 4.2,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "What is the elastic limit of a material?",
+   "answer": "The elastic limit is the stress value beyond which a material no longer behaves elastically and becomes permanently deformed [S1]. It marks the point where elastic behavior ends and plastic deformation begins [S3].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    588,
+    597,
+    600,
+    601
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8797,
+   "images": 0,
+   "retrieval_s": 3.49,
+   "answer_s": 4.65,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "A student sends waves down a 30.00 m string at 2.00 Hz and the first wave reaches the wall after 6.00 s. What are the wave speed and the wavelength?",
+   "answer": "The wave speed is $50.00 \\text{ m/s}$ and the wavelength is $25.00 \\text{ m}$.\n\n**Wave Speed Calculation:**\nThe speed ($v$) is derived by dividing the distance traveled by the time taken:\n$$ v = \\frac{\\Delta x}{\\Delta t} $$\nGiven:\n*   Distance ($\\Delta x$) = $30.00 \\text{ m}$ [S1]\n*   Time ($\\Delta t$) = $6.00 \\text{ s}$ [S1]\n\n$$ v = \\frac{30.00 \\text{ m}}{6.00 \\text{ s}} = 50.00 \\text{ m/s} $$\n\n**Wavelength Calculation:**\nThe wavelength ($\\lambda$) is found using the relationship between speed, frequency ($f$), and period ($T$):\n$$ \\lambda = v T $$\nor equivalently:\n$$ \\lambda = \\frac{v}{f} $$\nGiven:\n*   Frequency ($f$) = $2.00 \\text{ Hz}$ [S1]\n*   Period ($T$) is the inverse of frequency: $T = \\frac{1}{f} = \\frac{1}{2.00 \\text{ Hz}} = 0.500 \\text{ s}$ [S1]\n\n$$ \\lambda = (50.00 \\text{ m/s})(0.500 \\text{ s}) = 25.00 \\text{ m} $$",
+   "facts": [
+    false,
+    false
+   ],
+   "declined": false,
+   "pages": [
+    767,
+    768,
+    808,
+    809,
+    813,
+    814
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9884,
+   "images": 0,
+   "retrieval_s": 3.6,
+   "answer_s": 10.58,
+   "ok": false
+  },
+  {
+   "type": "concept",
+   "question": "What property of the restoring force makes an oscillation simple harmonic motion?",
+   "answer": "The restoring force makes an oscillation simple harmonic motion when it is **proportional to the displacement** and acts in the direction **opposite to the displacement** [S2]. This relationship is described by Hooke’s law, $F = -kx$, where $F$ is the restoring force, $x$ is the displacement from equilibrium, and $k$ is the force constant of the system [S1][S4].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    725,
+    733,
+    734,
+    754,
+    755,
+    756,
+    783,
+    784
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9320,
+   "images": 1,
+   "retrieval_s": 9.79,
+   "answer_s": 10.57,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "How wide and how deep is the Arizona meteor crater described in the impulse example?",
+   "answer": "The Arizona Meteor Crater is approximately **1200 m** in diameter and **170 m** deep [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    396,
+    397,
+    398
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 4940,
+   "images": 1,
+   "retrieval_s": 6.87,
+   "answer_s": 10.91,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "What nickname did the London Millennium Footbridge get, and why?",
+   "answer": "The London Millennium Footbridge was nicknamed the **“Wobbly Bridge”** because pedestrians experienced swaying motion while crossing it, and their continued movement reinforced the oscillation’s amplitude, thereby increasing the problematic swaying [S1][S2].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    752,
+    753
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 2459,
+   "images": 1,
+   "retrieval_s": 8.88,
+   "answer_s": 6.83,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "How does surface tension let insects such as water striders stand on water?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    767,
+    768
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 2094,
+   "images": 0,
+   "retrieval_s": 2.48,
+   "answer_s": 3.76,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What Strouhal number describes vortex shedding behind a cylinder?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    318,
+    319
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 1852,
+   "images": 0,
+   "retrieval_s": 2.31,
+   "answer_s": 1.51,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "How does a Foucault pendulum show that the Earth rotates?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    202,
+    295,
+    524,
+    525,
+    562,
+    743,
+    744
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 7155,
+   "images": 2,
+   "retrieval_s": 2.2,
+   "answer_s": 5.27,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What is the Young's modulus of graphene?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    588,
+    589,
+    590,
+    591,
+    592,
+    600,
+    601,
+    604,
+    605
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 9615,
+   "images": 0,
+   "retrieval_s": 1.81,
+   "answer_s": 5.43,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "How tall were the waves of the 2004 Indian Ocean tsunami?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    645
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 835,
+   "images": 1,
+   "retrieval_s": 2.79,
+   "answer_s": 4.24,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What is the Coanda effect?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    863,
+    864
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 2053,
+   "images": 0,
+   "retrieval_s": 2.23,
+   "answer_s": 3.47,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What is the moment of inertia of a solid torus (a doughnut shape) about its axis of symmetry?",
+   "answer": "I couldn't find this in the document. The provided sources list formulas for an annular cylinder (ring), but do not provide a specific formula or derivation for a solid torus [S1].",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    483,
+    486,
+    504,
+    505,
+    518,
+    519
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 8152,
+   "images": 2,
+   "retrieval_s": 2.24,
+   "answer_s": 4.96,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "How do you write the Lagrangian of a double pendulum?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    519
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 622,
+   "images": 1,
+   "retrieval_s": 1.88,
+   "answer_s": 1.33,
+   "ok": true
+  }
+ ],
+ "settings": [
+  "retrieval.whole_examples=false",
+  "retrieval.table_rows=false"
+ ]
+}
