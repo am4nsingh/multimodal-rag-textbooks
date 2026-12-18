@@ -1,0 +1,1130 @@
+{
+ "summary": {
+  "correct": 1.0,
+  "facts": 1.0,
+  "declined_unanswerable": 1.0,
+  "wrongly_declined": 0.0,
+  "page_hit": 1.0,
+  "first_source_hit": 0.878,
+  "context_chars": 8206.0,
+  "retrieval_s": 1.297,
+  "answer_s": 4.98,
+  "by_type": {
+   "concept": "10/10",
+   "equation": "11/11",
+   "lookup": "1/1",
+   "table": "9/9",
+   "figure": "5/5",
+   "example": "3/3",
+   "multi": "2/2",
+   "unanswerable": "6/6"
+  }
+ },
+ "rows": [
+  {
+   "type": "concept",
+   "question": "What is the difference between a fluid and a solid in how they respond to shear stress?",
+   "answer": "A fluid deforms continuously when acted on by a shearing stress of any magnitude, whereas common solids will initially deform but will not continuously deform (flow) [S1].\n\nSpecifically:\n*   **Fluids**: \"will flow when acted on by a shearing stress\" [S1].\n*   **Solids**: \"will initially deform (usually a very small deformation), but they will not continuously deform (flow)\" [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    27,
+    38,
+    41
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 6440,
+   "images": 2,
+   "retrieval_s": 1.01,
+   "answer_s": 5.89,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "What does Archimedes' principle say about the buoyant force?",
+   "answer": "Archimedes' principle states that the buoyant force has a magnitude equal to the weight of the fluid displaced by the body and is directed vertically upward [S1]. This can be expressed mathematically as:\n\n$$F_{B}= \\gamma V \\tag{2.22}$$\n\nwhere $F_B$ is the buoyant force, $\\gamma$ is the specific weight of the fluid, and $V$ is the volume of the body [S1][S3].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    92,
+    93,
+    95,
+    101,
+    102
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8050,
+   "images": 1,
+   "retrieval_s": 0.91,
+   "answer_s": 4.06,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "At what Reynolds numbers is flow in a round pipe laminar, transitional and turbulent?",
+   "answer": "For general engineering purposes, the flow in a round pipe is **laminar** if the Reynolds number is less than approximately **2100**, **transitional** between these two limits (approximately 2100 to 4000), and **turbulent** if the Reynolds number is greater than approximately **4000** [S1][S2].\n\nThe governing equation for the Reynolds number in pipe flow is:\n$$Re = \\frac{\\rho V D}{\\mu}$$\nwhere $V$ is the average velocity in the pipe, $\\rho$ is fluid density, $D$ is the pipe diameter, and $\\mu$ is dynamic viscosity [S4].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    409,
+    410,
+    423
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7666,
+   "images": 1,
+   "retrieval_s": 1.11,
+   "answer_s": 4.81,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "Which assumptions are made in deriving the Bernoulli equation?",
+   "answer": "The assumptions made in deriving the Bernoulli equation are:\n1. Viscous effects are negligible [S1].\n2. The flow is steady [S1][S3].\n3. The flow is incompressible [S1][S2].\n4. The equation is applicable along a streamline [S1].\n\nThe derivation also assumes the flow takes place in a plane (the x–z plane) for Eq. 3.7, though the equation is generally valid for both planar and nonplanar flows when applied along a streamline [S1].",
+   "facts": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    123,
+    126,
+    127,
+    150,
+    152,
+    153
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7398,
+   "images": 0,
+   "retrieval_s": 1.49,
+   "answer_s": 5.65,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "When are streamlines, streaklines and pathlines identical?",
+   "answer": "Streamlines, streaklines, and pathlines are identical when the flow is steady [S1][S2].\n\nFor unsteady flows, they need not be identical [S1][S2].\n\nThe governing equation for streamlines in two-dimensional flow is:\n$${\\frac{d y}{d x}}={\\frac{v}{u}} \\tag{4.1}$$\nwhere $u$ and $v$ are the velocity components in the $x$ and $y$ directions, respectively [S5].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    176,
+    177,
+    178,
+    179,
+    202
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8671,
+   "images": 0,
+   "retrieval_s": 0.88,
+   "answer_s": 3.59,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "What physical meaning does the boundary layer displacement thickness have?",
+   "answer": "The boundary layer displacement thickness represents the amount that the thickness of the body must be increased so that the fictitious uniform inviscid flow has the same mass flowrate properties as the actual viscous flow [S1]. It represents the outward displacement of the streamlines caused by the viscous effects on the plate [S1]. This concept allows us to simulate the presence of the boundary layer on the flow outside of the boundary layer by adding the displacement thickness to the actual wall and treating the flow over the thickened body as an inviscid flow [S1].\n\nMathematically, it is defined in terms of volumetric flowrate as:\n$$\\delta^{*}= \\int_{0}^{\\infty}\\left(1 -{\\frac{u}{U}}\\right) d y \\tag{9.3}$$ [S5]",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    496,
+    497,
+    498,
+    546,
+    547
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9583,
+   "images": 1,
+   "retrieval_s": 0.89,
+   "answer_s": 7.44,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "What is cavitation and when does it occur?",
+   "answer": "Cavitation occurs when the liquid pressure at a given location is reduced to the vapor pressure of the liquid [S1]. This can happen in flowing fluids where low pressures are developed due to fluid motion, such as through narrowed passages of a valve or pump [S4], or when fluid velocity is increased (e.g., by a reduction in flow area) causing a pressure decrease [S2]. When this occurs, vapor bubbles form (the liquid starts to “boil”); these bubbles may then collapse as the fluid moves into a region of higher pressure, potentially causing structural damage [S1][S4].\n\nThe governing equation for Net Positive Suction Head (NPSH), which characterizes the potential for cavitation, is:\n\n$$\\mathrm{NPSH}={\\frac{p_{s}}{\\gamma}}+{\\frac{V_{s}^{2}}{2 g}}-{\\frac{p_{v}}{\\gamma}} \\tag{12.24}$$\n\nwhere $p_s$ is the suction pressure, $\\gamma$ is the specific weight of the liquid, $V_s$ is the velocity at the impeller inlet, and $p_v$ is the vapor pressure [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    47,
+    48,
+    140,
+    141,
+    396,
+    684,
+    685
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 8927,
+   "images": 1,
+   "retrieval_s": 3.04,
+   "answer_s": 8.99,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "What condition on net positive suction head must be met for a pump to operate properly?",
+   "answer": "For proper pump operation, the available net positive suction head must be greater than the required net positive suction head [S1]:\n\n$$\\mathrm{NPSH}_{A}\\geq \\mathrm{NPSH}_{R}$$\n\nwhere $\\mathrm{NPSH}_A$ is the available net positive suction head and $\\mathrm{NPSH}_R$ is the required net positive suction head [S4].",
+   "facts": [
+    true,
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    684,
+    685,
+    686
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8632,
+   "images": 1,
+   "retrieval_s": 1.67,
+   "answer_s": 3.24,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "What is the no-slip condition?",
+   "answer": "The no-slip condition states that real fluids always “stick” to the solid boundaries that contain them, meaning the fluid velocity at a stationary wall is zero [S1]. In computational fluid dynamics simulations, this is implemented by setting the x and y components of velocity ($u$ and $v$) to zero at the stationary wall [S5].\n\n$$ \\dot{\\gamma} = \\operatorname*{lim}_{\\delta t \\to 0}{\\frac{\\delta \\beta}{\\delta t}} $$\nwhere $\\dot{\\gamma}$ is the rate of shearing strain, $\\delta \\beta$ is the angle of rotation of an imaginary vertical line in the fluid, and $\\delta t$ is a small time increment [S1].\n\n$$ \\tau \\propto {\\frac{d u}{d y}} $$\nwhere $\\tau$ is the shearing stress and $\\frac{du}{dy}$ is the velocity gradient (rate of shearing strain) [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    38,
+    39,
+    333,
+    436,
+    437,
+    729
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7363,
+   "images": 2,
+   "retrieval_s": 0.57,
+   "answer_s": 4.98,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "How do impulse and reaction turbines differ?",
+   "answer": "Impulse turbines are high-head, low-flowrate devices where the pressure drop across the rotor is zero; all pressure drop occurs in the nozzle row [S1][S3]. In contrast, reaction turbines are low-head, high-flowrate devices where both a pressure drop and fluid relative speed change occur across the rotor [S1].\n\nIn an impulse turbine:\n- The space surrounding the rotor is not completely filled with fluid [S3].\n- Torque is generated by the impulse of individual jets striking buckets [S3].\n- Static pressure remains constant across the rotor rows [S5].\n\nIn a reaction turbine:\n- The working fluid completely fills the passageways through which it flows [S1][S2].\n- Both static pressure and enthalpy decrease in the direction of flow for both stationary and rotating blade rows [S5].\n- Energy is removed from the fluid by the rotors only (stagnation enthalpy or temperature is constant across adiabatic flow stators) [S5].",
+   "facts": [
+    true,
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    697,
+    698,
+    706,
+    708,
+    714
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8270,
+   "images": 1,
+   "retrieval_s": 0.52,
+   "answer_s": 5.95,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "What equation gives the pressure at depth h below the free surface of a liquid at rest?",
+   "answer": "The pressure $p$ at any depth $h$ below the free surface is given by the equation [S1]:\n\n$$p = \\gamma h + p_{0} \\tag{2.8}$$\n\nwhere:\n- $\\gamma$ is the specific weight of the fluid,\n- $h$ is the depth below the free surface, and\n- $p_0$ is the pressure acting on the free surface (often atmospheric pressure) [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    66,
+    67,
+    82
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 6399,
+   "images": 2,
+   "retrieval_s": 0.72,
+   "answer_s": 4.0,
+   "ok": true
+  },
+  {
+   "type": "lookup",
+   "question": "What does Eq. 2.7 state?",
+   "answer": "Equation 2.7 states that in an incompressible fluid at rest, pressure $p_1$ equals the product of specific weight $\\gamma$ and depth $h$, plus pressure $p_2$:\n\n$$p_{1}= \\gamma h + p_{2} \\tag{2.7}$$\n\nwhere:\n*   $p_1$ is the pressure at elevation $z_1$.\n*   $p_2$ is the pressure at elevation $z_2$.\n*   $\\gamma$ is the specific weight (product of fluid density $\\rho$ and acceleration of gravity $g$).\n*   $h$ is the depth of fluid measured downward from the location of $p_2$ ($h = z_2 - z_1$) [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    66,
+    67,
+    225,
+    630,
+    639
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8997,
+   "images": 0,
+   "retrieval_s": 3.11,
+   "answer_s": 7.77,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "What is the formula for the magnitude of the hydrostatic force on an inclined plane surface submerged in a liquid?",
+   "answer": "The formula for the magnitude of the resultant hydrostatic force $F_R$ on an inclined plane surface is:\n\n$$F_{R}= \\gamma h_{c}A \\tag{2.18}$$\n\nWhere:\n*   $\\gamma$ is the specific weight of the fluid.\n*   $h_c$ is the vertical distance from the fluid surface to the centroid of the area.\n*   $A$ is the total area of the surface.",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    81,
+    82,
+    83,
+    84,
+    85
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9588,
+   "images": 0,
+   "retrieval_s": 1.53,
+   "answer_s": 4.01,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "Write Poiseuille's law for the volume flowrate of laminar flow in a horizontal pipe.",
+   "answer": "Poiseuille's law for the volume flowrate $Q$ of laminar flow in a horizontal pipe is given by [S2]:\n\n$$Q ={\\frac{\\pi (\\Delta p - \\gamma \\ell \\sin \\theta) D^{4}}{128 \\mu \\ell}}{\\mathrm{~(8.12)~}} \\tag{8.12}$$\n\nWhere:\n- $Q$ is the volume flowrate,\n- $\\Delta p$ is the pressure drop,\n- $\\gamma$ is the specific weight of the fluid,\n- $\\ell$ is the pipe length,\n- $\\theta$ is the angle between the pipe and the horizontal (which is 0 for a horizontal pipe),\n- $D$ is the pipe diameter,\n- $\\mu$ is the fluid viscosity.\n\nFor a strictly horizontal pipe where $\\theta = 0$, the equation simplifies to [S1]:\n\n$$Q \\propto D^4$$\n\nAnd specifically, using the form from [S3] for a horizontal pipe:\n\n$$Q ={\\frac{\\pi D^{4}\\Delta p}{128 \\mu \\ell}} \\tag{8.9}$$",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    337,
+    338,
+    339,
+    340,
+    417,
+    418,
+    472,
+    473
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 10029,
+   "images": 0,
+   "retrieval_s": 1.73,
+   "answer_s": 6.07,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "Give the Darcy-Weisbach equation for head loss due to friction in a pipe.",
+   "answer": "The Darcy–Weisbach equation for major head loss is:\n\n$$h_{L \\mathrm{major}}= f{\\frac{\\ell}{D}}{\\frac{V^{2}}{2 g}} \\tag{8.34}$$\n\nwhere $f$ is the friction factor, $\\ell$ is the pipe length, $D$ is the pipe diameter, $V$ is the fluid velocity, and $g$ is the acceleration due to gravity [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    435,
+    436,
+    439,
+    440,
+    457,
+    458,
+    702,
+    703
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 11867,
+   "images": 0,
+   "retrieval_s": 1.0,
+   "answer_s": 3.86,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "How thick is the laminar boundary layer on a flat plate according to the Blasius solution?",
+   "answer": "According to the Blasius solution, the dimensionless boundary layer thickness is given by:\n\n$$\\frac{\\delta}{x} = \\frac{5}{\\sqrt{R e_{x}}}$$\n\nwhere $\\delta$ is the boundary layer thickness, $x$ is the distance from the leading edge, and $R e_{x}$ is the Reynolds number based on $x$. This can be expressed as:\n\n$$\\delta = 5 \\sqrt{\\frac{\\nu x}{U}}$$\n\nwhere $\\nu$ is the kinematic viscosity and $U$ is the free-stream velocity [S1][S3].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    500,
+    501,
+    505,
+    506,
+    507,
+    508,
+    546,
+    547
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 9046,
+   "images": 0,
+   "retrieval_s": 0.86,
+   "answer_s": 4.52,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "State the Manning equation for the flowrate in an open channel.",
+   "answer": "The Manning equation for the flowrate $Q$ in an open channel is:\n\n$$Q ={\\frac{\\kappa}{n}}A R_{h}^{2 / 3}S_{0}^{1 / 2} \\tag{10.20}$$\n\nwhere:\n- $\\kappa = 1$ for SI units and $\\kappa = 1.49$ for BG units [S1].\n- $n$ is the Manning resistance coefficient, dependent on the surface material of the channel's wetted perimeter [S1].\n- $A$ is the cross-sectional area of flow [S5].\n- $R_h$ is the hydraulic radius, defined as $R_h = A/P$, where $P$ is the wetted perimeter [S3].\n- $S_0$ is the bottom slope of the channel ($\\sin \\theta \\approx S_0$) [S3].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    571,
+    572,
+    573,
+    574,
+    592
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8697,
+   "images": 0,
+   "retrieval_s": 1.07,
+   "answer_s": 5.42,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "What are the formulas for the entrance length in laminar and in turbulent pipe flow?",
+   "answer": "The formula for the dimensionless entrance length $\\ell_e/D$ is:\n\nFor laminar flow:\n$$\\frac{\\ell_{e}}{D}= 0.06 \\mathrm{Re} \\tag{8.1}$$\n\nFor turbulent flow:\n$${\\frac{\\ell_{e}}{D}}= 4.4 \\left(\\mathrm{Re}\\right)^{1 / 6}{\\mathrm{~for~turbulent~flow}} \\tag{8.2}$$\n\nWhere:\n*   $\\ell_e$ is the entrance length.\n*   $D$ is the pipe diameter.\n*   $\\mathrm{Re}$ is the Reynolds number.",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    410,
+    412,
+    423,
+    471,
+    472,
+    473
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9102,
+   "images": 0,
+   "retrieval_s": 1.43,
+   "answer_s": 3.64,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "How is the speed of sound in an ideal gas calculated?",
+   "answer": "The speed of sound $c$ in an ideal gas is calculated using the equation [S3]:\n\n$$c ={\\sqrt{R T k}} \\tag{11.36}$$\n\nwhere:\n*   $c$ is the speed of sound,\n*   $R$ is the gas constant ($286.9\\,\\mathrm{J}/(\\mathrm{kg}\\cdot\\mathrm{K})$ for air [S1]),\n*   $T$ is the absolute temperature in Kelvin ($273.15\\,\\mathrm{K}$ at $0^\\circ\\mathrm{C}$ [S1]), and\n*   $k$ is the specific heat ratio ($1.401$ for air [S1]).\n\nThis formula can also be expressed as $c = \\sqrt{kRT}$ [S4].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    46,
+    47,
+    54,
+    611,
+    612
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 7135,
+   "images": 0,
+   "retrieval_s": 0.86,
+   "answer_s": 4.57,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "What is the definition of the dimensionless specific speed of a pump?",
+   "answer": "The dimensionless specific speed ($N_s$) of a pump is defined by the equation [S1]:\n\n$$N_{s} = \\frac{\\omega\\sqrt{Q}}{(g h_{a})^{3 / 4}}$$\n\nwhere:\n*   $\\omega$ is the angular velocity (rad/s)\n*   $Q$ is the flow rate\n*   $g$ is the acceleration due to gravity\n*   $h_a$ is the head rise",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    693,
+    694,
+    708,
+    715
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8933,
+   "images": 1,
+   "retrieval_s": 0.64,
+   "answer_s": 5.75,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "Write the x-component of the Navier-Stokes equations for incompressible flow in Cartesian coordinates.",
+   "answer": "The x-component of the Navier–Stokes equations for incompressible flow in Cartesian coordinates is:\n\n$$\\rho \\left({\\frac{\\partial u}{\\partial t}}+ u{\\frac{\\partial u}{\\partial x}}+ v{\\frac{\\partial u}{\\partial y}}+ w{\\frac{\\partial u}{\\partial z}}\\right) = -{\\frac{\\partial p}{\\partial x}}+ \\rho g_{x}+ \\mu \\left({\\frac{\\partial^{2}u}{\\partial x^{2}}}+{\\frac{\\partial^{2}u}{\\partial y^{2}}}+{\\frac{\\partial^{2}u}{\\partial z^{2}}}\\right) \\tag{6.127a}$$\n\nwhere:\n- $\\rho$ is the fluid density,\n- $u, v, w$ are the x, y, and z components of velocity, respectively,\n- $t$ is time,\n- $p$ is pressure,\n- $g_x$ is the gravitational acceleration in the x-direction,\n- $\\mu$ is the dynamic viscosity.\n\nThis equation represents Newton's second law for the fluid element in the x-direction, balancing inertial forces (left side) with pressure, body force, and viscous forces (right side).",
+   "facts": [
+    true,
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    331,
+    332,
+    333,
+    334,
+    418,
+    419,
+    498,
+    499
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 12006,
+   "images": 0,
+   "retrieval_s": 0.89,
+   "answer_s": 8.46,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "What is the ratio of depths y2/y1 across a hydraulic jump in terms of the upstream Froude number?",
+   "answer": "The ratio of depths $y_2/y_1$ across a hydraulic jump is given by [S1]:\n\n$$\\frac{y_{2}}{y_{1}}= \\frac{1}{2}(- 1 +{\\sqrt{1 + 8 \\mathrm{Fr}_{1}^{2}}}) \\tag{10.24}$$\n\nwhere $\\mathrm{Fr}_1 = V_1/\\sqrt{gy_1}$ is the upstream Froude number [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    581,
+    582,
+    583,
+    584
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8680,
+   "images": 1,
+   "retrieval_s": 0.9,
+   "answer_s": 6.7,
+   "ok": true
+  },
+  {
+   "type": "table",
+   "question": "What equivalent roughness in millimeters is listed for galvanized iron pipe?",
+   "answer": "The equivalent roughness ($\\varepsilon$) for galvanized iron pipe is **0.15 mm** [S1][S2].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    436,
+    437,
+    456,
+    457,
+    458,
+    459
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9468,
+   "images": 0,
+   "retrieval_s": 0.84,
+   "answer_s": 4.81,
+   "ok": true
+  },
+  {
+   "type": "table",
+   "question": "What is the Manning coefficient n for a finished concrete channel lining?",
+   "answer": "The Manning coefficient $n$ for a finished concrete channel lining is 0.012 [S1].\n\nThis value can also be observed from the graph in Figure E10.3b, where \"Finished concrete\" corresponds to the highest flow rate ($Q$) on the curve, indicating a smoother surface with a lower $n$ value compared to other materials like brickwork or asphalt [S2].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    573,
+    574,
+    575,
+    577
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8500,
+   "images": 2,
+   "retrieval_s": 1.08,
+   "answer_s": 6.26,
+   "ok": true
+  },
+  {
+   "type": "table",
+   "question": "What is the kinematic viscosity of water at 20 °C?",
+   "answer": "The kinematic viscosity of water at 20 °C is $1.004 \\times 10^{-6} \\text{ m}^2/\\text{s}$ [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    41,
+    739,
+    740,
+    742,
+    782
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8445,
+   "images": 2,
+   "retrieval_s": 1.68,
+   "answer_s": 4.94,
+   "ok": true
+  },
+  {
+   "type": "table",
+   "question": "According to Table B.4, what is the speed of sound in air at 20 °C?",
+   "answer": "The speed of sound in air at 20 °C is 343.3 m/s [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    46,
+    47,
+    612,
+    615,
+    616,
+    742
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7399,
+   "images": 1,
+   "retrieval_s": 1.74,
+   "answer_s": 3.32,
+   "ok": true
+  },
+  {
+   "type": "table",
+   "question": "What is the density of mercury in SI units?",
+   "answer": "Based on the provided document, the density of mercury at 20 °C in SI units is **13,600 kg/m³** [S1].\n\nAlternatively, using the specific gravity relationship described in the text, it can be calculated as $13.55 \\times 1000 \\text{ kg/m}^3 = 13.6 \\times 10^3 \\text{ kg/m}^3$ [S2].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    36,
+    744,
+    782
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8314,
+   "images": 1,
+   "retrieval_s": 1.49,
+   "answer_s": 3.86,
+   "ok": true
+  },
+  {
+   "type": "table",
+   "question": "What is the gas constant R of helium in J/kg·K?",
+   "answer": "The gas constant $R$ of helium is $2077 \\text{ J/kg}\\cdot\\text{K}$ [S2].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    71,
+    72,
+    611,
+    612,
+    642,
+    783
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 8302,
+   "images": 1,
+   "retrieval_s": 1.24,
+   "answer_s": 3.17,
+   "ok": true
+  },
+  {
+   "type": "table",
+   "question": "By what factor do you multiply a pressure in psi to convert it to N/m^2?",
+   "answer": "To convert pressure from psi (lb/in.²) to N/m², multiply by **6.895 × 10³** [S1].\n\nThe governing equation for the conversion is:\n$$T_C = \\frac{5}{9}(T_F - 32^\\circ)$$ [S1]\n\n*Note: The equation above in Source [S1] corresponds to temperature conversion, not pressure. The correct factor for pressure conversion is found directly in the table row for \"Pressure; To Convert from: lb/in.² (psi); to: N/m²\".*\n\nThe symbols mean:\n- **psi**: pounds per square inch (lb/in.²) [S1]\n- **N/m²**: newtons per square meter (pascal, Pa) [S1]\n- **6.895 × 10³**: the numerical multiplier for conversion [S1]",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    37,
+    72,
+    73,
+    89,
+    90,
+    780,
+    781
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9791,
+   "images": 0,
+   "retrieval_s": 1.42,
+   "answer_s": 7.2,
+   "ok": true
+  },
+  {
+   "type": "table",
+   "question": "For an assumed parabolic velocity profile, what does the momentum integral method give for δRe_x^(1/2)/x?",
+   "answer": "For an assumed parabolic velocity profile, the momentum integral method gives $\\delta Re_x^{1/2}/x = 5.48$ [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    233,
+    234,
+    504,
+    505,
+    506,
+    507
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 10804,
+   "images": 0,
+   "retrieval_s": 1.54,
+   "answer_s": 2.96,
+   "ok": true
+  },
+  {
+   "type": "table",
+   "question": "How do stagnation temperature and density change across a normal shock wave?",
+   "answer": "Across a normal shock wave, **stagnation temperature remains constant** [S1][S2], and **density increases** [S1][S2].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    653,
+    654,
+    655,
+    656
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9704,
+   "images": 0,
+   "retrieval_s": 1.28,
+   "answer_s": 2.29,
+   "ok": true
+  },
+  {
+   "type": "figure",
+   "question": "Which types of fluid are shown in Fig. 1.7 and which of them needs a yield stress before it flows?",
+   "answer": "Fig. 1.7 shows four types of fluids: Bingham plastic, Shear thinning, Newtonian, and Shear thickening [S1]. The Bingham plastic is the only type that requires a yield stress (τ_yield) to flow [S1][S2].",
+   "facts": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    27,
+    40,
+    41
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 6232,
+   "images": 2,
+   "retrieval_s": 0.85,
+   "answer_s": 5.02,
+   "ok": true
+  },
+  {
+   "type": "figure",
+   "question": "What are the entrance loss coefficients for reentrant, sharp-edged, slightly rounded and well-rounded pipe entrances?",
+   "answer": "Based on Figure 8.22 in the provided document [S1], the entrance loss coefficients ($K_L$) for the specified conditions are:\n\n*   **Reentrant:** $K_L = 0.8$\n*   **Sharp-edged:** $K_L = 0.5$\n*   **Slightly rounded:** $K_L = 0.2$\n*   **Well-rounded:** $K_L = 0.04$",
+   "facts": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    441,
+    442,
+    443,
+    444
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8236,
+   "images": 2,
+   "retrieval_s": 0.87,
+   "answer_s": 4.87,
+   "ok": true
+  },
+  {
+   "type": "figure",
+   "question": "What contraction coefficients are given for a knife-edge, a well-rounded and a re-entrant orifice exit?",
+   "answer": "Based on the provided document, the contraction coefficients ($C_C$) for the specified orifice exits are:\n\n*   **Knife edge:** $0.61$ [S1]\n*   **Well rounded:** $1.0$ [S1]\n*   **Re-entrant:** $0.50$ [S1]\n\nThe governing equation for these coefficients is given as $C_C = A_j/A_h = (d_j/d_h)^2$ [S1].",
+   "facts": [
+    true,
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    135,
+    136,
+    441,
+    442,
+    443,
+    444
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7815,
+   "images": 2,
+   "retrieval_s": 1.7,
+   "answer_s": 3.99,
+   "ok": true
+  },
+  {
+   "type": "figure",
+   "question": "In the figure of pressure waves from a source moving faster than sound, what are the regions inside and outside the Mach cone called?",
+   "answer": "Based on the provided document, the regions are defined as follows [S1][S2]:\n\n*   **Inside the Mach cone:** This region is called the **Zone of action** (or zone of action), where pressure information can be communicated [S1][S2].\n*   **Outside the Mach cone:** This region is called the **Zone of silence**, where no sound has reached yet [S1][S2].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    613,
+    614,
+    615,
+    616
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7585,
+   "images": 2,
+   "retrieval_s": 0.9,
+   "answer_s": 4.14,
+   "ok": true
+  },
+  {
+   "type": "figure",
+   "question": "In the margin figure comparing columns of water and mercury, how many times taller is the water column?",
+   "answer": "Based on the provided document, the water column is **13.55** times taller than the mercury column [S1].\n\nThe text states that a pressure difference of 10 psi corresponds to \"23.1 ft of water\" or \"518 mm of Hg\" [S3][S4]. The figure in the margin (image 1) visually represents this relationship, showing a water column height of 13.55 units compared to a mercury column height of 1 unit [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    36,
+    67,
+    72,
+    73
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 6513,
+   "images": 2,
+   "retrieval_s": 0.93,
+   "answer_s": 3.87,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "In Example 1.7, what Mach number and speed of sound are found for the jet aircraft?",
+   "answer": "In Example 1.7, the calculated values for the jet aircraft are:\n\n- **Mach number (Ma):** 0.829 [S1]\n- **Speed of sound (c):** 973 ft/s [S1]\n\nThese results are derived from the given conditions where the aircraft flies at 550 mph at an altitude of 35,000 ft with a temperature of −66° F and specific heat ratio k = 1.4 [S1]. The speed of sound is calculated using Eq. 1.20:\n\n$$c ={\\sqrt{k R T}} \\tag{1.40}$$\n\nwhere $R$ is the gas constant for air in ft·lb/slug·°R and $T$ is the absolute temperature in °R [S1]. The Mach number is then determined as the ratio of the aircraft's speed ($V$) to the speed of sound ($c$):\n\n$$\\frac{V}{c} = \\frac{807 \\ \\mathrm{ft/s}}{973 \\ \\mathrm{ft/s}} = 0.829 \\tag{Ans}$$\n\nThus, the Mach number is 0.829 and the speed of sound is 973 ft/s [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    47,
+    611,
+    615,
+    616
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7249,
+   "images": 2,
+   "retrieval_s": 0.68,
+   "answer_s": 7.28,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "What absolute pressure is found at the deepest part of the mountain lake in the barometric pressure example?",
+   "answer": "The absolute pressure at the deepest part of the lake is 472 kPa (abs) [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    47,
+    48,
+    71,
+    72,
+    73,
+    138,
+    139
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9208,
+   "images": 0,
+   "retrieval_s": 1.53,
+   "answer_s": 4.7,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "For the compressed air tank of Example 1.3, what are the density and the weight of the air?",
+   "answer": "For the compressed air tank in Example 1.3 [S1], the density of the air is **0.0102 slug/ft³** and the weight of the air is **0.276 lb**.\n\nThe density is calculated using the ideal gas law (Eq. 1.8) [S1]:\n$$\\rho ={\\frac{p}{R T}}$$\n\nThe weight, $\\mathcal{W}$, is calculated as:\n$$\\begin{align*}\\mathcal{W}&= \\rho g \\times (\\text{volume}) \\\\ &= (0.0102 \\text{slug/ft}^3)(32.2 \\text{ft/s}^2)(0.84 \\text{ft}^3) \\\\ &= 0.276 \\text{slug}\\cdot \\text{ft/s}^2\\end{align*}$$\nwhich equals **0.276 lb** [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    17,
+    37,
+    38,
+    138,
+    139,
+    621,
+    622,
+    738,
+    739,
+    740,
+    741,
+    742
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 12434,
+   "images": 1,
+   "retrieval_s": 1.64,
+   "answer_s": 9.12,
+   "ok": true
+  },
+  {
+   "type": "multi",
+   "question": "At which Reynolds number does the boundary layer on a flat plate become turbulent, and how does that compare with pipe flow?",
+   "answer": "For flow along a flat plate, the transition to turbulent flow occurs at a Reynolds number of approximately **500,000** [S1][S2]. For pipe flow, the transition occurs when the Reynolds number is greater than approximately **4,000** [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    423,
+    494,
+    495,
+    496,
+    507,
+    528
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9784,
+   "images": 0,
+   "retrieval_s": 1.61,
+   "answer_s": 5.82,
+   "ok": true
+  },
+  {
+   "type": "multi",
+   "question": "Compare subcritical and supercritical open-channel flow in terms of Froude number, depth and velocity.",
+   "answer": "Based on the provided sources, here is a comparison of subcritical and supercritical open-channel flow:\n\n*   **Froude Number ($Fr$):** The dimensionless parameter that characterizes the flow is the ratio of fluid velocity to wave speed [S5]. Subcritical flow occurs when $Fr < 1$, while supercritical flow occurs when $Fr > 1$. The transition between these states happens at critical flow where $Fr = 1$ [S3][S5].\n*   **Depth:** For a given discharge, there are two possible depths: one subcritical (deeper) and one supercritical (shallower), which meet at the minimum specific energy corresponding to critical depth [S3]. In the context of Example E10.1, if the river depth is less than 2.14 ft, the flow is subcritical; otherwise, it is supercritical [S2].\n*   **Velocity:** The velocity $V$ is related to the Froude number by the equation $Fr = V/c$, where $c$ is the wave speed ($c = \\sqrt{gy}$) [S2][S5]. Consequently, for subcritical flow ($Fr < 1$), the fluid velocity is less than the wave speed ($V < c$). For supercritical flow ($Fr > 1$), the fluid velocity exceeds the wave speed ($V > c$) [S2].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    559,
+    560,
+    564,
+    565,
+    567,
+    570
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 7771,
+   "images": 2,
+   "retrieval_s": 1.85,
+   "answer_s": 9.28,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What does the book say about the Rossby number in geophysical flows?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    493
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 988,
+   "images": 0,
+   "retrieval_s": 2.24,
+   "answer_s": 3.41,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What is the Marangoni effect?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    121,
+    122
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 3963,
+   "images": 0,
+   "retrieval_s": 1.47,
+   "answer_s": 1.41,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "State Darcy's law for flow through porous media.",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    50,
+    267,
+    420,
+    421
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 8121,
+   "images": 0,
+   "retrieval_s": 1.46,
+   "answer_s": 1.83,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What is the thermal conductivity of water at 20 °C?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    41,
+    46,
+    47,
+    50,
+    381,
+    382,
+    782
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 10323,
+   "images": 1,
+   "retrieval_s": 1.22,
+   "answer_s": 5.36,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "How does the lattice Boltzmann method simulate fluid flow?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    174,
+    726
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 4782,
+   "images": 2,
+   "retrieval_s": 1.26,
+   "answer_s": 2.17,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "Who won the 2018 football World Cup?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    541,
+    542
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 2472,
+   "images": 0,
+   "retrieval_s": 1.63,
+   "answer_s": 3.62,
+   "ok": true
+  }
+ ],
+ "settings": []
+}

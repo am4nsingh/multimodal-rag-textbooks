@@ -1,0 +1,1012 @@
+[
+ {
+  "type": "concept",
+  "question": "When was the meter accepted as the standard unit of length and how was it originally defined?",
+  "key_facts": [
+   [
+    "1799"
+   ],
+   [
+    "10 million",
+    "10,000,000",
+    "ten million"
+   ]
+  ],
+  "relevant_pages": [
+   32
+  ]
+ },
+ {
+  "type": "concept",
+  "question": "Why did the Mars orbiter spacecraft come far too close to the planet?",
+  "key_facts": [
+   [
+    "SI"
+   ],
+   [
+    "BG",
+    "British"
+   ]
+  ],
+  "relevant_pages": [
+   34
+  ]
+ },
+ {
+  "type": "concept",
+  "question": "How many times as compressible as water is air at atmospheric conditions?",
+  "key_facts": [
+   [
+    "15,000",
+    "15000"
+   ]
+  ],
+  "relevant_pages": [
+   45
+  ]
+ },
+ {
+  "type": "concept",
+  "question": "Which Renaissance figure described many kinds of flow in sketches and writings?",
+  "key_facts": [
+   [
+    "da Vinci"
+   ]
+  ],
+  "relevant_pages": [
+   51
+  ]
+ },
+ {
+  "type": "concept",
+  "question": "why does mayonnaise stay in a pile on a slice of bread instead of flowing off?",
+  "key_facts": [
+   [
+    "yield"
+   ]
+  ],
+  "relevant_pages": [
+   41
+  ]
+ },
+ {
+  "type": "concept",
+  "question": "why do golf balls have dimples?",
+  "key_facts": [
+   [
+    "drag"
+   ],
+   [
+    "turbulent"
+   ]
+  ],
+  "relevant_pages": [
+   527,
+   528,
+   529,
+   530,
+   544,
+   545
+  ]
+ },
+ {
+  "type": "concept",
+  "question": "Why does a spinning baseball curve in flight?",
+  "key_facts": [
+   [
+    "Magnus"
+   ]
+  ],
+  "relevant_pages": [
+   328,
+   329,
+   544,
+   545
+  ]
+ },
+ {
+  "type": "concept",
+  "question": "What does the time-derivative term of the Reynolds transport theorem represent physically?",
+  "key_facts": [
+   [
+    "unsteady"
+   ]
+  ],
+  "relevant_pages": [
+   197,
+   198,
+   193,
+   194,
+   195
+  ]
+ },
+ {
+  "type": "concept",
+  "question": "What is the typical turbulence intensity in a well-designed wind tunnel?",
+  "key_facts": [
+   [
+    "0.01"
+   ]
+  ],
+  "relevant_pages": [
+   426
+  ]
+ },
+ {
+  "type": "concept",
+  "question": "What is meant by dynamic similarity between a model and a prototype?",
+  "key_facts": [
+   [
+    "force"
+   ],
+   [
+    "ratio",
+    "same"
+   ]
+  ],
+  "relevant_pages": [
+   380
+  ]
+ },
+ {
+  "type": "concept",
+  "question": "When should I pick an axial-flow pump over a centrifugal one?",
+  "key_facts": [
+   [
+    "high flowrate",
+    "large flowrate",
+    "high flow rate"
+   ],
+   [
+    "low head"
+   ]
+  ],
+  "relevant_pages": [
+   695
+  ]
+ },
+ {
+  "type": "concept",
+  "question": "What is compressor surge and what triggers it?",
+  "key_facts": [
+   [
+    "stall"
+   ],
+   [
+    "incidence",
+    "flowrate is decreased",
+    "flowrate decreases",
+    "lower flowrate",
+    "low flowrate",
+    "reduced flowrate",
+    "decrease in flowrate"
+   ]
+  ],
+  "relevant_pages": [
+   712
+  ]
+ },
+ {
+  "type": "concept",
+  "question": "In CFD, which discretization method only works on structured grids?",
+  "key_facts": [
+   [
+    "finite difference"
+   ]
+  ],
+  "relevant_pages": [
+   728
+  ]
+ },
+ {
+  "type": "concept",
+  "question": "What happens to the velocity and density of a supersonic flow when the duct gets wider?",
+  "key_facts": [
+   [
+    "velocity increase",
+    "increases",
+    "increase"
+   ],
+   [
+    "decrease"
+   ]
+  ],
+  "relevant_pages": [
+   618,
+   619
+  ]
+ },
+ {
+  "type": "concept",
+  "question": "Which property stays constant along an adiabatic, frictional constant-area duct flow?",
+  "key_facts": [
+   [
+    "stagnation"
+   ]
+  ],
+  "relevant_pages": [
+   633,
+   634
+  ]
+ },
+ {
+  "type": "concept",
+  "question": "My pump is noisy and losing efficiency because vapor bubbles form at the inlet. What is this called and what quantity should I check?",
+  "key_facts": [
+   [
+    "cavitation"
+   ],
+   [
+    "NPSH",
+    "net positive suction head"
+   ]
+  ],
+  "relevant_pages": [
+   684,
+   685,
+   686,
+   48,
+   708
+  ]
+ },
+ {
+  "type": "concept",
+  "question": "What do the Reynolds number and the Froude number each compare?",
+  "key_facts": [
+   [
+    "viscous"
+   ],
+   [
+    "gravity",
+    "weight",
+    "gravitational"
+   ],
+   [
+    "inertia"
+   ]
+  ],
+  "relevant_pages": [
+   370,
+   371,
+   372
+  ]
+ },
+ {
+  "type": "equation",
+  "question": "How is the maximum velocity related to the mean velocity for laminar flow between fixed parallel plates?",
+  "key_facts": [
+   [
+    "3/2V",
+    "1.5V",
+    "3V/2",
+    "3/2"
+   ]
+  ],
+  "relevant_pages": [
+   334,
+   335
+  ]
+ },
+ {
+  "type": "equation",
+  "question": "What is the average film velocity of a viscous liquid carried upward by a vertical moving belt?",
+  "key_facts": [
+   [
+    "γh2/3μ"
+   ]
+  ],
+  "relevant_pages": [
+   336,
+   337
+  ]
+ },
+ {
+  "type": "equation",
+  "question": "What equation gives the flowrate through an orifice meter in a pipe?",
+  "key_facts": [
+   [
+    "1-β4"
+   ],
+   [
+    "Co",
+    "C_o"
+   ]
+  ],
+  "relevant_pages": [
+   466
+  ]
+ },
+ {
+  "type": "equation",
+  "question": "How is the gas constant of a specific gas obtained from the universal gas constant?",
+  "key_facts": [
+   [
+    "λ/Mgas",
+    "λ/M"
+   ]
+  ],
+  "relevant_pages": [
+   604,
+   605
+  ]
+ },
+ {
+  "type": "equation",
+  "question": "What is the system equation for a pump connected to a piping system?",
+  "key_facts": [
+   [
+    "z2-z1"
+   ],
+   [
+    "KQ2",
+    "ΣhL",
+    "∑hL"
+   ]
+  ],
+  "relevant_pages": [
+   686,
+   687
+  ]
+ },
+ {
+  "type": "equation",
+  "question": "What is the entropy change of an ideal gas in terms of temperature and density ratios?",
+  "key_facts": [
+   [
+    "cvln"
+   ],
+   [
+    "Rln"
+   ]
+  ],
+  "relevant_pages": [
+   606,
+   607,
+   608,
+   661,
+   662
+  ]
+ },
+ {
+  "type": "equation",
+  "question": "How is the cavitation number defined?",
+  "key_facts": [
+   [
+    "pr-pv"
+   ]
+  ],
+  "relevant_pages": [
+   387,
+   370,
+   371,
+   373,
+   398
+  ]
+ },
+ {
+  "type": "equation",
+  "question": "Write the head loss for a minor loss in terms of the loss coefficient.",
+  "key_facts": [
+   [
+    "KLV2/2g"
+   ]
+  ],
+  "relevant_pages": [
+   440,
+   441,
+   471,
+   472
+  ]
+ },
+ {
+  "type": "equation",
+  "question": "What is the turbulence intensity defined as?",
+  "key_facts": [
+   [
+    "u'2"
+   ],
+   [
+    "u‾",
+    "ubar",
+    "baru",
+    "u¯",
+    "averagevelocity",
+    "averagedvelocity",
+    "meanvelocity"
+   ]
+  ],
+  "relevant_pages": [
+   426
+  ]
+ },
+ {
+  "type": "equation",
+  "question": "What is the equation for the circulation around a closed curve?",
+  "key_facts": [
+   [
+    "∮",
+    "∫_C",
+    "oint",
+    "closed"
+   ],
+   [
+    "Vds",
+    "V·ds"
+   ]
+  ],
+  "relevant_pages": [
+   315,
+   316
+  ]
+ },
+ {
+  "type": "equation",
+  "question": "What does the Colebrook formula look like?",
+  "key_facts": [
+   [
+    "2.51"
+   ],
+   [
+    "3.7"
+   ]
+  ],
+  "relevant_pages": [
+   436,
+   437,
+   438,
+   471,
+   472
+  ]
+ },
+ {
+  "type": "equation",
+  "question": "State the Bernoulli equation for steady flow along a streamline, including the elevation term.",
+  "key_facts": [
+   [
+    "1/2ρV2",
+    "V2/2g",
+    "V2/2",
+    "ρV2/2"
+   ],
+   [
+    "γz",
+    "gz"
+   ]
+  ],
+  "relevant_pages": [
+   123,
+   124,
+   125,
+   126,
+   127,
+   134,
+   150,
+   151,
+   152,
+   153,
+   154,
+   156
+  ]
+ },
+ {
+  "type": "lookup",
+  "question": "What does Eq. 10.24 give?",
+  "key_facts": [
+   [
+    "8Fr12"
+   ]
+  ],
+  "relevant_pages": [
+   581
+  ]
+ },
+ {
+  "type": "lookup",
+  "question": "Explain equation (8.38).",
+  "key_facts": [
+   [
+    "1-β4"
+   ]
+  ],
+  "relevant_pages": [
+   466
+  ]
+ },
+ {
+  "type": "lookup",
+  "question": "What is shown in Fig. 11.6?",
+  "key_facts": [
+   [
+    "converging"
+   ],
+   [
+    "diverging"
+   ]
+  ],
+  "relevant_pages": [
+   619
+  ]
+ },
+ {
+  "type": "lookup",
+  "question": "What does Table 7.1 list?",
+  "key_facts": [
+   [
+    "dimensionless",
+    "pi terms"
+   ]
+  ],
+  "relevant_pages": [
+   371
+  ]
+ },
+ {
+  "type": "lookup",
+  "question": "What is Example 5.21 about, and what is its result?",
+  "key_facts": [
+   [
+    "797"
+   ]
+  ],
+  "relevant_pages": [
+   251,
+   252
+  ]
+ },
+ {
+  "type": "table",
+  "question": "Which SI prefix stands for 10^-15?",
+  "key_facts": [
+   [
+    "femto"
+   ]
+  ],
+  "relevant_pages": [
+   31
+  ]
+ },
+ {
+  "type": "table",
+  "question": "What is the sea-level density of air in the U.S. Standard Atmosphere in SI units?",
+  "key_facts": [
+   [
+    "1.225"
+   ]
+  ],
+  "relevant_pages": [
+   71
+  ]
+ },
+ {
+  "type": "table",
+  "question": "What maximum deceleration does the golf ball launched at 200 ft/s experience?",
+  "key_facts": [
+   [
+    "3.49"
+   ]
+  ],
+  "relevant_pages": [
+   183
+  ]
+ },
+ {
+  "type": "table",
+  "question": "What is the oil viscosity at 100 °F in Table E8.3?",
+  "key_facts": [
+   [
+    "3.8"
+   ]
+  ],
+  "relevant_pages": [
+   422
+  ]
+ },
+ {
+  "type": "table",
+  "question": "What is the drag coefficient of a six-car passenger train?",
+  "key_facts": [
+   [
+    "1.8"
+   ]
+  ],
+  "relevant_pages": [
+   536
+  ]
+ },
+ {
+  "type": "table",
+  "question": "How large is the drag area CDA of a standing person?",
+  "key_facts": [
+   [
+    "9 ft",
+    "9\\ ",
+    "9 \\",
+    "9ft",
+    "= 9"
+   ]
+  ],
+  "relevant_pages": [
+   536
+  ]
+ },
+ {
+  "type": "table",
+  "question": "In the tank-draining CFD example, what liquid height is computed with a time step of 0.1?",
+  "key_facts": [
+   [
+    "0.3855"
+   ]
+  ],
+  "relevant_pages": [
+   731
+  ]
+ },
+ {
+  "type": "table",
+  "question": "What is the vapor pressure of water at 60 °F?",
+  "key_facts": [
+   [
+    "0.256",
+    "2.563"
+   ]
+  ],
+  "relevant_pages": [
+   740,
+   142,
+   782
+  ]
+ },
+ {
+  "type": "table",
+  "question": "What is the specific weight of water at 50 °C?",
+  "key_facts": [
+   [
+    "9.690"
+   ]
+  ],
+  "relevant_pages": [
+   740
+  ]
+ },
+ {
+  "type": "table",
+  "question": "What is the dynamic viscosity of glycerin at 20 °C?",
+  "key_facts": [
+   [
+    "1.50"
+   ]
+  ],
+  "relevant_pages": [
+   782
+  ]
+ },
+ {
+  "type": "table",
+  "question": "What is the dynamic viscosity of water at 40 °C?",
+  "key_facts": [
+   [
+    "6.529"
+   ]
+  ],
+  "relevant_pages": [
+   740
+  ]
+ },
+ {
+  "type": "table",
+  "question": "What is the specific heat ratio of carbon dioxide?",
+  "key_facts": [
+   [
+    "1.30",
+    "1.3"
+   ]
+  ],
+  "relevant_pages": [
+   782,
+   783
+  ]
+ },
+ {
+  "type": "table",
+  "question": "What is the density of air at 100 °C and standard atmospheric pressure?",
+  "key_facts": [
+   [
+    "0.946",
+    "0.9461"
+   ]
+  ],
+  "relevant_pages": [
+   742
+  ]
+ },
+ {
+  "type": "table",
+  "question": "What are the temperature and pressure of the U.S. Standard Atmosphere at 10,000 m altitude in SI units?",
+  "key_facts": [
+   [
+    "-49.90",
+    "−49.90",
+    "-49.9",
+    "−49.9"
+   ],
+   [
+    "2.650",
+    "26,500",
+    "26500",
+    "26.5"
+   ]
+  ],
+  "relevant_pages": [
+   743,
+   744
+  ]
+ },
+ {
+  "type": "example",
+  "question": "How high can the hill be before the water siphon over it starts to cavitate?",
+  "key_facts": [
+   [
+    "28.2"
+   ]
+  ],
+  "relevant_pages": [
+   141,
+   142
+  ]
+ },
+ {
+  "type": "example",
+  "question": "At what speed in rpm would the rotating lawn sprinkler spin with no resisting torque?",
+  "key_facts": [
+   [
+    "797"
+   ]
+  ],
+  "relevant_pages": [
+   243,
+   244
+  ]
+ },
+ {
+  "type": "example",
+  "question": "How much air flows through the rounded-entrance vent compared with the cylindrical vent?",
+  "key_facts": [
+   [
+    "0.445"
+   ],
+   [
+    "0.372"
+   ]
+  ],
+  "relevant_pages": [
+   254,
+   255
+  ]
+ },
+ {
+  "type": "example",
+  "question": "What is the efficiency of the ventilating fan driven by a 0.4 kW motor?",
+  "key_facts": [
+   [
+    "0.752",
+    "75%",
+    "75.2"
+   ]
+  ],
+  "relevant_pages": [
+   256,
+   257
+  ]
+ },
+ {
+  "type": "example",
+  "question": "What is the Reynolds number in the copper pipe that feeds the second-floor faucet, and is the flow turbulent?",
+  "key_facts": [
+   [
+    "45,000",
+    "45000"
+   ],
+   [
+    "turbulent"
+   ]
+  ],
+  "relevant_pages": [
+   453,
+   454,
+   455
+  ]
+ },
+ {
+  "type": "example",
+  "question": "A turbine takes 50 hp out of water in a 1-ft-diameter pipe. Which two flowrates are possible?",
+  "key_facts": [
+   [
+    "5.17"
+   ],
+   [
+    "19.6"
+   ]
+  ],
+  "relevant_pages": [
+   457,
+   458
+  ]
+ },
+ {
+  "type": "example",
+  "question": "For what water depths can a surface wave travel upstream on the Rock River?",
+  "key_facts": [
+   [
+    "2.14"
+   ]
+  ],
+  "relevant_pages": [
+   564
+  ]
+ },
+ {
+  "type": "example",
+  "question": "What is the Froude number of the finished concrete channel in the uniform depth example?",
+  "key_facts": [
+   [
+    "0.804"
+   ]
+  ],
+  "relevant_pages": [
+   575
+  ]
+ },
+ {
+  "type": "example",
+  "question": "In which speed range does a dimpled golf ball have less drag than a smooth one?",
+  "key_facts": [
+   [
+    "45"
+   ],
+   [
+    "400"
+   ]
+  ],
+  "relevant_pages": [
+   530
+  ]
+ },
+ {
+  "type": "multi",
+  "question": "How do the head loss formulas for major and minor losses in pipes differ?",
+  "key_facts": [
+   [
+    "ℓ/D",
+    "L/D"
+   ],
+   [
+    "KL",
+    "K_L"
+   ]
+  ],
+  "relevant_pages": [
+   436,
+   439,
+   440,
+   441,
+   442,
+   471,
+   472
+  ]
+ },
+ {
+  "type": "multi",
+  "question": "Compare the flow regimes limits for pipe flow and open-channel flow in terms of Reynolds number.",
+  "key_facts": [
+   [
+    "2100",
+    "2,100"
+   ],
+   [
+    "500"
+   ]
+  ],
+  "relevant_pages": [
+   410,
+   423,
+   559
+  ]
+ },
+ {
+  "type": "multi",
+  "question": "How do the laminar and turbulent boundary layer thickness on a flat plate grow with distance x?",
+  "key_facts": [
+   [
+    "x1/2",
+    "√x",
+    "xtothe1/2",
+    "√νx/U",
+    "x0.5"
+   ],
+   [
+    "x4/5",
+    "x0.8"
+   ]
+  ],
+  "relevant_pages": [
+   495,
+   501,
+   502,
+   508,
+   509,
+   510,
+   496,
+   507
+  ]
+ },
+ {
+  "type": "unanswerable",
+  "question": "What is the Nusselt number correlation for turbulent pipe flow?",
+  "key_facts": [],
+  "relevant_pages": [],
+  "unanswerable": true
+ },
+ {
+  "type": "unanswerable",
+  "question": "What equivalent roughness is listed for carbon fiber pipe?",
+  "key_facts": [],
+  "relevant_pages": [],
+  "unanswerable": true
+ },
+ {
+  "type": "unanswerable",
+  "question": "What is Stokes drift in ocean waves?",
+  "key_facts": [],
+  "relevant_pages": [],
+  "unanswerable": true
+ },
+ {
+  "type": "unanswerable",
+  "question": "What is the Coanda effect?",
+  "key_facts": [],
+  "relevant_pages": [],
+  "unanswerable": true
+ },
+ {
+  "type": "unanswerable",
+  "question": "How does a peristaltic pump work?",
+  "key_facts": [],
+  "relevant_pages": [],
+  "unanswerable": true
+ },
+ {
+  "type": "unanswerable",
+  "question": "What does Table 8.9 of the book show?",
+  "key_facts": [],
+  "relevant_pages": [],
+  "unanswerable": true
+ },
+ {
+  "type": "unanswerable",
+  "question": "What is the surface tension of liquid nitrogen at its boiling point?",
+  "key_facts": [],
+  "relevant_pages": [],
+  "unanswerable": true
+ },
+ {
+  "type": "unanswerable",
+  "question": "Who invented the automotive turbocharger and in which year?",
+  "key_facts": [],
+  "relevant_pages": [],
+  "unanswerable": true
+ },
+ {
+  "type": "unanswerable",
+  "question": "What is the specific heat of seawater at 25 °C in J/(kg·K)?",
+  "key_facts": [],
+  "relevant_pages": [],
+  "unanswerable": true
+ },
+ {
+  "type": "unanswerable",
+  "question": "How much does a FlowLab licence cost?",
+  "key_facts": [],
+  "relevant_pages": [],
+  "unanswerable": true
+ }
+]
