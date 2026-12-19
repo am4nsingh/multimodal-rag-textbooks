@@ -729,8 +729,10 @@ class HybridRetrieverPipeline:
         (self.refs_dir / f"{source_id}.json").write_text(json.dumps(refs), encoding="utf-8")
 
         if images_unindexed:
-            logger.warning("%d figure(s) had no description or caption and were not indexed",
-                           images_unindexed)
+            # Almost always homework figures: they are not described (see Enricher.run), so
+            # one with no caption and no text beside it has nothing to index.
+            logger.warning("%d figure(s) had no description, caption or nearby text and were "
+                           "not indexed (usually homework figures)", images_unindexed)
         return {
             "text_chunks": len(chunks),
             "child_chunks": sum(len(c.children) for c in chunks),
