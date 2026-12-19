@@ -51,7 +51,7 @@ from src.retriever.parsing import (
 
 logger = logging.getLogger(__name__)
 
-INDEX_VERSION = 7  # bump when parsing/indexing changes so stale indexes are rebuilt
+INDEX_VERSION = 8  # bump when parsing/indexing changes so stale indexes are rebuilt
 DENSE_OVERFETCH = 4  # children fetched per wanted parent in the meaning search
 _SAFE_KEY = re.compile(r"^[A-Za-z0-9_\-]+$")
 

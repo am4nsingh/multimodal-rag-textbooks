@@ -176,10 +176,14 @@ def clean_latex(raw: str, number: str = "") -> str:
     if number:  # drop the equation number the model copied from the end of the line
         digits = number.rstrip("abcdefghijklmnopqrstuvwxyz")
         letter = number[len(digits):]
-        tail = (r"\s*\{?(?:\\(?:mathrm|text|mathbf)\{)?\(" + re.escape(digits)
-                + r"\s*(?:\\mathrm\{" + letter + r"\}|" + letter + r")\)\}*$")
-        cut = re.sub(tail, "", s)
-        if cut.count("{") == cut.count("}"):
+        # "(2.12)", "\mathbf{2.12}", "{\mathrm{eq.~}}2.12" or a bare "2.12" (books that
+        # print the number without brackets).
+        tail = (r"\s*(?:\{?\\(?:mathrm|text)\{\s*eq\.?~?\s*\}\}?\s*)?"
+                r"\{?(?:\\(?:mathrm|text|mathbf)\{)?\(?" + re.escape(digits)
+                + r"\s*(?:\\mathrm\{" + letter + r"\}|" + letter + r")\)?\}*$")
+        cut = re.sub(tail, "", s).rstrip()
+        # Never cut a result: "v = 2.12" keeps its value even if 2.12 is also the number.
+        if cut.count("{") == cut.count("}") and not re.search(r"(=|[-+(]|\\times)$", cut):
             s = cut
     return s
 

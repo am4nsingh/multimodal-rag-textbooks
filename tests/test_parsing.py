@@ -163,6 +163,7 @@ class TestSections:
             Block("heading", "1.2 Units", 3), Block("equation", "x = 2 (0.881)", 3, number="0.881"),
             Block("equation", "F = ma (1.4) (1)", 3, number="1"),
             Block("heading", "Problems", 4), Block("text", "1.12 Find the force.", 4),
+            Block("equation", " 1.15 ", 4), Block("equation", "v = 1.15", 4),
         ], images=[ParsedImage("x", 3, caption="", context="Still fluids on")])
 
     def test_paths_roles_and_equation_numbers(self):
@@ -175,7 +176,16 @@ class TestSections:
         assert b[5].number == ""       # a value in brackets is not an equation number
         assert b[6].number == "1.4"    # the book's number wins over a local "(1)"
         assert b[8].role == "problem"
+        assert b[9].number == "1.15"   # drawn maths: only the bare number is printed
+        assert b[10].number == ""      # a bare value after other characters is not
         assert doc.images[0].section.endswith("1.1 Fluids")
+
+    def test_chapter_word_before_the_number(self):
+        doc = ParsedDocument(blocks=[
+            Block("heading", "2.2 Components", 5), Block("equation", "2.12", 5),
+            Block("equation", "A = B (2.13)", 5)])
+        assign_sections(doc, [(0, "Chapter 2 Vectors", 5), (1, "2.2 Components", 5)])
+        assert [b.number for b in doc.blocks[1:]] == ["2.12", "2.13"]
 
     def test_numbered_headings_used_without_bookmarks(self):
         doc = self._doc()
@@ -286,6 +296,10 @@ class TestChecking:
         assert clean_latex(r"$$p=\gamma h+p_0\tag{2.8}$$") == r"p=\gamma h+p_0"
         assert clean_latex("$$x = ( 1 3 . 5 5 )$$") == "x = (13.55)"  # a value, not a number
         assert clean_latex(r"a=b{\mathrm{(6.12\mathrm{d})}}", "6.12d") == "a=b"
+        assert clean_latex(r"F=ma {\mathbf{13.1}}", "13.1") == "F=ma"
+        assert clean_latex(r"y=v t{\mathrm{eq.~}}4.22", "4.22") == "y=v t"
+        assert clean_latex(r"d p = g d y 14.9", "14.9") == "d p = g d y"
+        assert clean_latex(r"v = 2.12", "2.12") == "v = 2.12"  # a result is never cut
         assert clean_table("Here it is:\n| a | $10^{3}$ |\n|---|---|\n| b | $\\mu$ |") == \
             "| a | 10^{3} |\n|---|---|\n| b | μ |"
 

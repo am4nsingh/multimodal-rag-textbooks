@@ -400,9 +400,13 @@ def assign_sections(doc: ParsedDocument, outline: Outline,
         b.section = " > ".join(t for _, t in path)
         b.role = _role(path, problem_title)
         # "(0.881)" at the end of a calculation is a value, not equation number 0.881.
-        chapter = re.match(r"([A-Z]|\d{1,2})(?=[.\s])", path[0][1]) if path else None
+        chapter = re.match(r"(?:Chapter\s+)?([A-Z]|\d{1,2})(?=[.\s])", path[0][1]) if path else None
         if b.kind == "equation" and chapter:
             numbers = re.findall(rf"\(({chapter.group(1)}\.\d{{1,3}}[a-z]?)\)", b.text)
+            # Books whose maths is drawn as shapes (OpenStax) print only the number, with
+            # no brackets, beside the equation; then it is the block's whole text.
+            bare = re.fullmatch(rf"\s*({chapter.group(1)}\.\d{{1,3}}[a-z]?)\s*", b.text)
+            numbers = numbers or ([bare.group(1)] if bare else [])
             if numbers:
                 b.number = numbers[-1]
             elif "." in b.number:
