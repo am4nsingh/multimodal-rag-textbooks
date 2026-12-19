@@ -14,6 +14,8 @@ Answers are scored with the current answer keys, so a key fix applies to every r
 
     python eval/report.py            # development and held-out sets
     python eval/report.py --sets dev
+    python eval/report.py --variants # candidate changes on the second development set
+                                     # (eval/run_variants.sh), each against the full pipeline
 """
 
 import argparse
@@ -41,7 +43,15 @@ SETS = {"dev": ["book", "book_hard"], "heldout": ["heldout"],
         "heldout_setup": ["heldout_setup"]}
 QUESTIONS = {"book": "eval/questions_book.json", "book_hard": "eval/questions_book_hard.json",
              "heldout": "eval/heldout/questions_heldout.json",
-             "heldout_setup": "eval/heldout/questions_heldout.json"}
+             "heldout_setup": "eval/heldout/questions_heldout.json",
+             "dev2": "eval/dev_up1/questions_dev_up1.json"}
+VARIANTS = [
+    ("naive", "Naive RAG (for scale)"),
+    ("full", "Full pipeline"),
+    ("printed", "+ give the book's printed result"),
+    ("quote", "+ quote the evidence, then answer"),
+    ("answer9b", "+ 9B answer model (qwen3.5:latest)"),
+]
 
 
 def wilson(k: int, n: int, z: float = 1.96) -> tuple:
@@ -81,6 +91,7 @@ def load(set_names: List[str], rung: str) -> Optional[List[Dict]]:
                 ok = gave_up if q.get("unanswerable") else (
                     bool(q["key_facts"]) and all(has_fact(r["answer"], a) for a in q["key_facts"]))
                 rows.append({"ok": ok, "unanswerable": bool(q.get("unanswerable")),
+                             "type": q.get("type", ""),
                              "seconds": r["retrieval_s"] + r["answer_s"]})
         if rows is None:
             break
@@ -92,8 +103,12 @@ def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--sets", nargs="*", default=list(SETS))
+    ap.add_argument("--variants", action="store_true")
     args = ap.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
+    if args.variants:
+        report_variants()
+        return
     for set_key in args.sets:
         print(f"\n### {set_key}\n")
         print("| Step | Correct (mean, range) | 95% CI | Declined | Seconds | vs previous |")
@@ -124,6 +139,51 @@ def main() -> None:
                   f"{low:.0%}–{high:.0%} | {declines:.1f}/{len(unanswerable)} | "
                   f"{seconds:.1f} | {versus} |")
             previous = majority
+
+
+def summarise(repeats: List[List[Dict]]) -> Dict:
+    answerable = [i for i, r in enumerate(repeats[0]) if not r["unanswerable"]]
+    unanswerable = [i for i, r in enumerate(repeats[0]) if r["unanswerable"]]
+    counts = [sum(rows[i]["ok"] for i in answerable) for rows in repeats]
+    majority = [sum(rows[i]["ok"] for rows in repeats) * 2 > len(repeats) for i in answerable]
+    examples = [i for i in answerable if repeats[0][i]["type"] == "example"]
+    return {
+        "n": len(answerable), "counts": counts, "majority": majority,
+        "mean": sum(counts) / len(counts),
+        "examples": (sum(sum(rows[i]["ok"] for i in examples) for rows in repeats)
+                     / len(repeats), len(examples)),
+        "declined": (sum(sum(rows[i]["ok"] for i in unanswerable) for rows in repeats)
+                     / len(repeats), len(unanswerable)),
+        "seconds": sum(r["seconds"] for rows in repeats for r in rows)
+        / sum(len(rows) for rows in repeats),
+    }
+
+
+def report_variants() -> None:
+    print("\n### Candidate changes, second development set\n")
+    print("| Variant | Correct (mean, range) | 95% CI | Worked examples | Declined | Seconds "
+          "| vs full: won / lost, p |")
+    print("|---|---|---|---|---|---|---|")
+    base = load(["dev2"], "full")
+    base_majority = summarise(base)["majority"] if base else None
+    for variant, label in VARIANTS:
+        repeats = load(["dev2"], variant)
+        if not repeats:
+            continue
+        r = summarise(repeats)
+        n, mean, counts = r["n"], r["mean"], r["counts"]
+        low, high = wilson(sum(r["majority"]), n)
+        versus = ""
+        if base_majority is not None and variant != "full":
+            won = sum(b and not a for a, b in zip(base_majority, r["majority"]))
+            lost = sum(a and not b for a, b in zip(base_majority, r["majority"]))
+            p = mcnemar(base_majority, r["majority"])
+            versus = f"{won} / {lost}, " + ("no difference" if p is None else f"p = {p:.3f}")
+        spread = f"{min(counts)}–{max(counts)}" if len(counts) > 1 else "1 run"
+        ex, n_ex = r["examples"]
+        dec, n_dec = r["declined"]
+        print(f"| {label} | {mean:.1f}/{n} ({mean / n:.0%}), {spread} | {low:.0%}–{high:.0%} "
+              f"| {ex:.1f}/{n_ex} | {dec:.1f}/{n_dec} | {r['seconds']:.1f} | {versus} |")
 
 
 if __name__ == "__main__":
