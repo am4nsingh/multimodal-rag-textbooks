@@ -5,32 +5,22 @@
    "key_facts": [
     [
      "q^2/2C",
-     "q2/2C"
+     "q2/2C",
+     "q^2(t)/2C",
+     "\\frac{q^2}{2C}",
+     "1/2 q^2/C"
     ],
     [
      "Li^2/2",
+     "Li^2(t)/2",
      "1/2 L i^2",
-     "1/2LI^2",
-     "LI^2/2"
+     "\\frac{1}{2}Li^2",
+     "\\frac{Li^2}{2}"
     ]
    ],
    "question": null,
    "evidence_pages": [
     620
-   ],
-   "reason": "writer's answer had i^2/2L; key taken from the page (U = q^2/2C + Li^2/2)"
-  },
-  "625": {
-   "decision": "keep",
-   "key_facts": [
-    [
-     "L dI/dt",
-     "LdI/dt"
-    ]
-   ],
-   "question": null,
-   "evidence_pages": [
-    625
    ],
    "reason": ""
   },
@@ -38,12 +28,11 @@
    "decision": "keep",
    "key_facts": [
     [
-     "no permanent",
-     "not have permanent",
-     "lack permanent",
-     "without permanent",
-     "zero permanent",
-     "no net permanent"
+     "3.5 × 10^-3",
+     "3.5×10^-3",
+     "3.5 \\times 10^{-3}",
+     "3.5 x 10^-3",
+     "3.5e-3"
     ]
    ],
    "question": null,
@@ -58,58 +47,78 @@
     [
      "2πε0",
      "2\\pi\\epsilon_0",
-     "2\\pi\\varepsilon_0"
+     "2\\pi\\varepsilon_0",
+     "2 pi eps0",
+     "2πε_0",
+     "2\\pi \\epsilon_0",
+     "2\\pi\\varepsilon_{0}",
+     "2\\pi\\epsilon_{0}"
     ],
     [
-     "ln(b/a)",
-     "ln(R_2/R_1)",
-     "ln(R2/R1)"
+     "rl",
+     "r l",
+     "lr",
+     "l r"
+    ],
+    [
+     "radially outward",
+     "radial",
+     "outward"
     ]
    ],
    "question": null,
    "evidence_pages": [
-    342,
-    343
+    342
    ],
-   "reason": "writer dropped the length l; key from Eq. 8.6 on p.343"
+   "reason": "the book writes (1/2πε0)(Q/rl); key split into 2πε0 and rl so either form counts"
   },
   "571": {
    "decision": "keep",
    "key_facts": [
     [
-     "B^2 r^4 ω^2/4R",
-     "B^2r^4\\omega^2/4R"
+     "Br^2ω",
+     "B r^2 ω",
+     "Br^2\\omega",
+     "B r^2 \\omega",
+     "ωBr^2",
+     "Bωr^2"
+    ],
+    [
+     "2R"
     ]
    ],
    "question": null,
    "evidence_pages": [
     571
    ],
-   "reason": "writer's expression was garbled; key from the page (P = B^2 r^4 ω^2 / 4R)"
-  },
-  "177": {
-   "decision": "reject",
-   "key_facts": null,
-   "question": null,
-   "evidence_pages": null,
-   "reason": "end-of-chapter homework page: the book prints no answer there"
+   "reason": "key split so B r^2 ω/(2R) counts in any grouping"
   },
   "651": {
-   "decision": "reject",
-   "key_facts": null,
+   "decision": "keep",
+   "key_facts": [
+    [
+     "7.07"
+    ],
+    [
+     "0.801"
+    ]
+   ],
    "question": null,
-   "evidence_pages": null,
-   "reason": "the givens in the question (100 sin 120πt, 10 Ω, 10 mH, 10 μF) are not the book's (4.00 V, 1.00×10^4 rad/s, 2.00 mH, 4.00 μF, 5.00 Ω)"
+   "evidence_pages": [
+    651,
+    652
+   ],
+   "reason": ""
   },
   "198": {
    "decision": "keep",
    "key_facts": [
     [
-     "vector sum",
-     "vector addition",
-     "vectorially",
-     "add the individual fields as vectors",
-     "superposition"
+     "scalar field",
+     "scalar"
+    ],
+    [
+     "temperature"
     ]
    ],
    "question": null,
@@ -127,16 +136,15 @@
    ],
    "question": null,
    "evidence_pages": [
-    398,
     399
    ],
-   "reason": "writer's answer was 10.0 Ω; the book's result (p.399) is 1.67 Ω"
+   "reason": "dropped the intermediate 666.67 W; the question asks for the resistance"
   },
   "484": {
    "decision": "keep",
    "key_facts": [
     [
-     "recombin"
+     "magnetic bottle"
     ]
    ],
    "question": null,
@@ -149,33 +157,16 @@
    "decision": "keep",
    "key_facts": [
     [
-     "μ0 I",
-     "\\mu_0 I",
-     "μ_0 I"
+     "μ0I/2πr",
+     "μ0 I/(2π r)",
+     "mu0 I/2 pi r",
+     "\\frac{\\mu_0 I}{2\\pi r}",
+     "mu_0 I/(2 pi r)"
     ]
    ],
    "question": null,
    "evidence_pages": [
-    528
-   ],
-   "reason": ""
-  },
-  "590": {
-   "decision": "keep",
-   "key_facts": [
-    [
-     "Blv",
-     "Bℓv",
-     "Bvl",
-     "vBl",
-     "lvB",
-     "Bvℓ",
-     "ℓvB"
-    ]
-   ],
-   "question": null,
-   "evidence_pages": [
-    590
+    529
    ],
    "reason": ""
   },
@@ -183,10 +174,19 @@
    "decision": "keep",
    "key_facts": [
     [
-     "/√2",
-     "/\\sqrt{2}",
-     "/sqrt(2)",
-     "0.707"
+     "π/2",
+     "pi/2",
+     "\\pi/2",
+     "\\frac{\\pi}{2}"
+    ],
+    [
+     "quarter",
+     "1/4",
+     "T/4"
+    ],
+    [
+     "leads",
+     "ahead"
     ]
    ],
    "question": null,
@@ -199,11 +199,12 @@
    "decision": "keep",
    "key_facts": [
     [
-     "∫p dV",
-     "∫P dV",
-     "\\int p dV",
-     "\\int p\\,dV",
-     "int p dV"
+     "heat bath",
+     "heat reservoir",
+     "water tank"
+    ],
+    [
+     "thermal equilibrium"
     ]
    ],
    "question": null,
@@ -216,11 +217,14 @@
    "decision": "keep",
    "key_facts": [
     [
-     "CV^2/2",
-     "1/2 CV^2",
-     "Q^2/2C",
-     "QV/2",
-     "1/2 QV"
+     "ε0E^2/2",
+     "eps0E^2/2",
+     "1/2 ε0 E^2",
+     "\\frac{1}{2}\\epsilon_0 E^2",
+     "(1/2)ε0E^2",
+     "1/2 eps0 E^2",
+     "epsilon_0 E^2/2",
+     "ε_0E^2/2"
     ]
    ],
    "question": null,
@@ -233,38 +237,44 @@
    "decision": "keep",
    "key_facts": [
     [
-     "point charge",
-     "kq/z^2",
-     "q/4πε0z^2",
-     "kq/r^2"
+     "(z^2+R^2)^{3/2}",
+     "(z^2+R^2)^(3/2)",
+     "(z^2 + R^2)^{3/2}",
+     "(z2+R2)3/2",
+     "(z^2+R^2)^3/2",
+     "(R^2+z^2)^{3/2}",
+     "(R^2+z^2)^(3/2)",
+     "(R^2 + z^2)^{3/2}"
+    ],
+    [
+     "q_tot/z^2",
+     "qtot/z^2",
+     "q/z^2",
+     "q_{tot}/z^2",
+     "q_{\\text{tot}}/z^2",
+     "q_tot / z^2"
     ]
    ],
    "question": null,
    "evidence_pages": [
     207
    ],
-   "reason": ""
-  },
-  "413": {
-   "decision": "reject",
-   "key_facts": null,
-   "question": null,
-   "evidence_pages": null,
-   "reason": "end-of-chapter homework page: the book prints no answer there"
+   "reason": "either order of the sum"
   },
   "298": {
    "decision": "keep",
    "key_facts": [
     [
      "-539",
-     "−539"
+     "−539",
+     "-539 V"
     ]
    ],
    "question": null,
    "evidence_pages": [
     298
    ],
-   "reason": "writer's answer was -54 V; the book's result is -539 V"
+   "reason": ""
   },
   "253": {
    "decision": "keep",
@@ -272,10 +282,16 @@
     [
      "distance from the axis",
      "distance r from the axis",
-     "radial distance",
-     "distance from the central axis",
-     "only on r",
-     "only on the distance"
+     "depends only on r",
+     "only on the distance",
+     "distance r"
+    ],
+    [
+     "not vary along the axis",
+     "along the axis",
+     "shift it along the axis",
+     "does not vary along",
+     "must not vary"
     ]
    ],
    "question": null,
@@ -288,43 +304,42 @@
    "decision": "keep",
    "key_facts": [
     [
-     "6.5",
-     "0.65",
-     "650"
+     "6.5 × 10^-7",
+     "6.5×10^-7",
+     "6.5 \\times 10^{-7}",
+     "6.5 x 10^-7",
+     "6.5e-7"
     ]
    ],
    "question": null,
    "evidence_pages": [
     485
    ],
-   "reason": "writer's key 11.9 was an equation number; the book's result is 6.5 × 10^-7 s"
+   "reason": "the result is printed on p.485"
   },
   "386": {
    "decision": "keep",
    "key_facts": [
     [
-     "10^11",
-     "10¹¹",
-     "1e11"
+     "75 × 10^16",
+     "75×10^16",
+     "75 \\times 10^{16}",
+     "75 x 10^16",
+     "75e16"
     ],
     [
-     "10^15",
-     "10¹⁵",
-     "1e15"
+     "1.33 × 10^-18",
+     "1.33×10^-18",
+     "1.33 \\times 10^{-18}",
+     "1.33 x 10^-18",
+     "1.33e-18"
     ]
    ],
    "question": null,
    "evidence_pages": [
     386
    ],
-   "reason": "writer's answer was a placeholder; the table gives 10^11 – 10^15 Ω·m"
-  },
-  "138": {
-   "decision": "reject",
-   "key_facts": null,
-   "question": null,
-   "evidence_pages": null,
-   "reason": "end-of-chapter homework page: the book prints no answer there"
+   "reason": ""
   },
   "686": {
    "decision": "keep",
@@ -333,20 +348,56 @@
      "5.77"
     ],
     [
-     "1.92"
+     "1.92 × 10^-8",
+     "1.92×10^-8",
+     "1.92 \\times 10^{-8}",
+     "1.92 x 10^-8",
+     "1.92e-8"
     ]
    ],
    "question": null,
    "evidence_pages": [
     686
    ],
-   "reason": "writer's answer was '...'; the book gives E0 = 5.77 N/C and B0 = 1.92 × 10^-8 T"
+   "reason": ""
+  },
+  "514": {
+   "decision": "keep",
+   "key_facts": [
+    [
+     "μ0/4π",
+     "mu0/4pi",
+     "\\mu_0/4\\pi",
+     "\\frac{\\mu_0}{4\\pi}",
+     "μ_0/4π",
+     "mu_0/4 pi"
+    ],
+    [
+     "sin θ",
+     "sinθ",
+     "sin(θ)",
+     "sin theta",
+     "\\sin\\theta",
+     "sin(theta)"
+    ]
+   ],
+   "question": null,
+   "evidence_pages": [
+    514
+   ],
+   "reason": ""
   },
   "246": {
    "decision": "keep",
    "key_facts": [
     [
-     "symmetry"
+     "spherical"
+    ],
+    [
+     "cylindrical"
+    ],
+    [
+     "planar"
     ]
    ],
    "question": null,
@@ -359,29 +410,39 @@
    "decision": "keep",
    "key_facts": [
     [
-     "6.2",
-     "39"
+     "7.3 × 10^-8",
+     "7.3×10^-8",
+     "7.3 \\times 10^{-8}",
+     "7.3 x 10^-8",
+     "7.3e-8"
+    ],
+    [
+     "39 MeV",
+     "39MeV",
+     "6.2 × 10^-12",
+     "6.2×10^-12",
+     "6.2 \\times 10^{-12}"
     ]
    ],
    "question": null,
    "evidence_pages": [
     499
    ],
-   "reason": "writer's key 11.35 was an equation number; the book gives 6.2 × 10^-12 J = 39 MeV"
-  },
-  "113": {
-   "decision": "reject",
-   "key_facts": null,
-   "question": null,
-   "evidence_pages": null,
-   "reason": "end-of-chapter homework page: the book prints no answer there"
+   "reason": ""
   },
   "38": {
    "decision": "keep",
    "key_facts": [
     [
-     "333",
-     "334"
+     "333 kJ/kg",
+     "333 kJ",
+     "333"
+    ],
+    [
+     "constant",
+     "remains",
+     "does not change",
+     "stays"
     ]
    ],
    "question": null,
@@ -394,10 +455,15 @@
    "decision": "keep",
    "key_facts": [
     [
-     "αLΔT",
-     "\\alpha L \\Delta T",
-     "LαΔT",
-     "αΔTL"
+     "asymmetric",
+     "asymmetrical",
+     "not symmetric"
+    ],
+    [
+     "average distance",
+     "distance between molecules",
+     "distance between neighbors",
+     "distance between"
     ]
    ],
    "question": null,
@@ -410,12 +476,20 @@
    "decision": "keep",
    "key_facts": [
     [
-     "analog-to-digital",
-     "analog to digital",
-     "A/D",
-     "A-to-D",
-     "A to D",
-     "ADC"
+     "10 MΩ",
+     "10 M\\Omega",
+     "10 Mohm",
+     "10 megaohm",
+     "10 M ohm",
+     "10 MΩ"
+    ],
+    [
+     "10 GΩ",
+     "10 G\\Omega",
+     "10 Gohm",
+     "10 gigaohm",
+     "10 G ohm",
+     "10 GΩ"
     ]
    ],
    "question": null,
@@ -425,19 +499,40 @@
    "reason": ""
   },
   "127": {
-   "decision": "reject",
-   "key_facts": null,
+   "decision": "keep",
+   "key_facts": [
+    [
+     "2.09 × 10^3",
+     "2.09×10^3",
+     "2.09 \\times 10^{3}",
+     "2.09 x 10^3",
+     "2090",
+     "2.09e3"
+    ]
+   ],
    "question": null,
-   "evidence_pages": null,
-   "reason": "the question says the water starts at 25 °C; the book's example is at 100 °C"
+   "evidence_pages": [
+    127
+   ],
+   "reason": ""
   },
   "215": {
    "decision": "keep",
    "key_facts": [
     [
-     "pE sin θ",
-     "pE\\sin\\theta",
-     "pEsinθ"
+     "qd",
+     "q d",
+     "q\\vec{d}",
+     "q\\vec d"
+    ],
+    [
+     "p × E",
+     "p x E",
+     "p×E",
+     "p \\times E",
+     "\\vec{p} \\times \\vec{E}",
+     "\\vec p \\times \\vec E",
+     "p cross E"
     ]
    ],
    "question": null,
@@ -450,9 +545,17 @@
    "decision": "keep",
    "key_facts": [
     [
+     "sum",
      "R1 + R2",
      "R_1 + R_2",
-     "sum"
+     "add",
+     "R1+R2"
+    ],
+    [
+     "same current",
+     "same through each",
+     "same",
+     "equal"
     ]
    ],
    "question": null,
@@ -462,26 +565,35 @@
    "reason": ""
   },
   "343": {
-   "decision": "reject",
-   "key_facts": null,
+   "decision": "keep",
+   "key_facts": [
+    [
+     "2πε0l",
+     "2πε0 l",
+     "2 pi eps0 l",
+     "2\\pi\\epsilon_0 l",
+     "2πε₀l"
+    ],
+    [
+     "ln(R2/R1)",
+     "ln(R_2/R_1)",
+     "ln (R2/R1)",
+     "\\ln(R_2/R_1)",
+     "ln(R2 / R1)"
+    ]
+   ],
    "question": null,
-   "evidence_pages": null,
-   "reason": "a Check Your Understanding exercise; its answer is not printed on the page"
+   "evidence_pages": [
+    343
+   ],
+   "reason": ""
   },
   "585": {
    "decision": "keep",
    "key_facts": [
     [
-     "mechanical energy into electrical",
-     "mechanical energy to electrical",
-     "mechanical to electrical",
-     "mechanical into electrical"
-    ],
-    [
-     "electrical energy into mechanical",
-     "electrical energy to mechanical",
-     "electrical to mechanical",
-     "electrical into mechanical"
+     "commutator",
+     "commutators"
     ]
    ],
    "question": null,
@@ -491,28 +603,37 @@
    "reason": ""
   },
   "98": {
-   "decision": "edit",
+   "decision": "keep",
    "key_facts": [
     [
-     "2.50",
-     "2.5"
+     "2.47"
+    ],
+    [
+     "3.48"
     ]
    ],
-   "question": "In the book's table of molar heat capacities of gases, what is the molar heat capacity at constant volume of carbon monoxide (CO), as a multiple of R?",
+   "question": null,
    "evidence_pages": [
     98
    ],
-   "reason": "the table gives C_V/R; the question now says so (the writer asked for 'the molar heat capacity')"
+   "reason": ""
   },
   "492": {
    "decision": "keep",
    "key_facts": [
     [
-     "μB sin θ",
-     "\\mu B \\sin\\theta",
-     "μBsinθ",
-     "NIAB sin θ",
-     "IAB sin θ"
+     "no net force",
+     "zero net force",
+     "net force is zero",
+     "zero",
+     "vanishes"
+    ],
+    [
+     "any shape",
+     "arbitrary shape",
+     "arbitrary shapes",
+     "general",
+     "all shapes"
     ]
    ],
    "question": null,
@@ -525,65 +646,70 @@
    "decision": "keep",
    "key_facts": [
     [
-     "5.74"
+     "s/m",
+     "seconds per meter",
+     "second per meter",
+     "s m^-1",
+     "s\\,m^{-1}",
+     "s/meter"
     ]
    ],
    "question": null,
    "evidence_pages": [
-    101,
-    102
+    101
    ],
-   "reason": "writer's answer was 1.25 × 10^-4; the book's result (p.102) is 5.74"
+   "reason": ""
   },
   "295": {
    "decision": "keep",
    "key_facts": [
     [
-     "6.25"
+     "75 kV",
+     "75 000 V",
+     "75,000 V",
+     "75kV"
+    ],
+    [
+     "150 kV",
+     "150 000 V",
+     "150,000 V",
+     "150kV"
     ]
    ],
    "question": null,
    "evidence_pages": [
-    295,
-    296
+    295
    ],
-   "reason": "writer's key 7.2 was a section number; the book's result (p.296) is 6.25 × 10^5 V/m"
-  },
-  "702": {
-   "decision": "reject",
-   "key_facts": null,
-   "question": null,
-   "evidence_pages": null,
-   "reason": "end-of-chapter homework page: the book prints no answer there"
+   "reason": ""
   },
   "341": {
    "decision": "keep",
    "key_facts": [
     [
-     "4πε0R",
-     "4\\pi\\epsilon_0 R",
-     "4\\pi\\varepsilon_0 R",
-     "R/k"
+     "4πε0R1",
+     "4πε0 R1",
+     "4 pi eps0 R1",
+     "4\\pi\\epsilon_0 R_1",
+     "4πε₀R₁"
     ]
    ],
    "question": null,
    "evidence_pages": [
-    341
+    342
    ],
-   "reason": "writer's answer was garbled; the book's result is C = 4πε0R"
+   "reason": ""
   },
   "570": {
    "decision": "keep",
    "key_facts": [
     [
-     "7.80 kV",
-     "7.8 kV",
-     "7800 V",
-     "7,800 V",
-     "7.80 × 10^3 V",
-     "7.8 × 10^3 V",
+     "7.80 × 10^3",
      "7.80×10^3",
-     "7.8×10^3"
+     "7.80 \\times 10^{3}",
+     "7.80 x 10^3",
+     "7.80 kV",
+     "7800 V",
+     "7.80e3"
     ]
    ],
    "question": null,
@@ -593,26 +719,32 @@
    "reason": ""
   },
   "385": {
-   "decision": "edit",
+   "decision": "keep",
    "key_facts": [
     [
-     "2.44"
+     "0.0045"
+    ],
+    [
+     "0.0065"
     ]
    ],
-   "question": "What resistivity does the book's table give for gold at 20 °C?",
+   "question": null,
    "evidence_pages": [
     385
    ],
-   "reason": "writer's key 0.0034 is gold's temperature coefficient; the resistivity is 2.44 × 10^-8 Ω·m; 'According to the table' reworded so the question stands alone"
+   "reason": ""
   },
   "487": {
    "decision": "keep",
    "key_facts": [
     [
-     "dl × B",
-     "dℓ × B",
-     "d\\vec{l} \\times \\vec{B}",
-     "dl\\times B"
+     "thumb"
+    ],
+    [
+     "fingers wrap",
+     "fingers curl",
+     "wrap around",
+     "fingers"
     ]
    ],
    "question": null,
@@ -625,10 +757,16 @@
    "decision": "keep",
    "key_facts": [
     [
-     "βVΔT",
-     "VβΔT",
-     "βΔTV",
-     "\\beta V \\Delta T"
+     "larger",
+     "bigger",
+     "expands",
+     "increases"
+    ],
+    [
+     "removed",
+     "piece",
+     "plug",
+     "still in place"
     ]
    ],
    "question": null,
@@ -637,18 +775,14 @@
    ],
    "reason": ""
   },
-  "178": {
-   "decision": "reject",
-   "key_facts": null,
-   "question": null,
-   "evidence_pages": null,
-   "reason": "end-of-chapter homework page: the book prints no answer there"
-  },
   "563": {
    "decision": "keep",
    "key_facts": [
     [
-     "Lenz"
+     "counterclockwise",
+     "counter-clockwise",
+     "anticlockwise",
+     "anti-clockwise"
     ]
    ],
    "question": null,
@@ -669,33 +803,34 @@
     99,
     100
    ],
-   "reason": "writer's answer was a placeholder; the book's result (p.100) is 80.2 kJ/kg"
+   "reason": ""
   },
   "93": {
-   "decision": "edit",
+   "decision": "keep",
    "key_facts": [
     [
-     "3167",
-     "3,167",
-     "3.17"
+     "0.16 atm",
+     "0.16"
+    ],
+    [
+     "0.06 atm",
+     "0.06"
     ]
    ],
-   "question": "According to the book's table of vapor pressures, what is the vapor pressure of water at 25 °C?",
+   "question": null,
    "evidence_pages": [
     93
    ],
-   "reason": "'the provided table' reworded so the question stands alone"
+   "reason": ""
   },
   "55": {
    "decision": "keep",
    "key_facts": [
     [
-     "Stefan"
+     "0.5"
     ],
     [
-     "T^4",
-     "T⁴",
-     "fourth power"
+     "0.95"
     ]
    ],
    "question": null,
@@ -708,7 +843,13 @@
    "decision": "keep",
    "key_facts": [
     [
+     "conduction"
+    ],
+    [
      "convection"
+    ],
+    [
+     "radiation"
     ]
    ],
    "question": null,
@@ -718,41 +859,61 @@
    "reason": ""
   },
   "87": {
-   "decision": "reject",
-   "key_facts": null,
+   "decision": "keep",
+   "key_facts": [
+    [
+     "reversed",
+     "reverses",
+     "reverse",
+     "changes sign"
+    ],
+    [
+     "not changed",
+     "unchanged",
+     "no change",
+     "remain",
+     "do not change"
+    ]
+   ],
    "question": null,
-   "evidence_pages": null,
-   "reason": "'Based on the derivation provided' cannot be understood without the page"
-  },
-  "72": {
-   "decision": "reject",
-   "key_facts": null,
-   "question": null,
-   "evidence_pages": null,
-   "reason": "end-of-chapter homework page: the book prints no answer there"
+   "evidence_pages": [
+    87
+   ],
+   "reason": ""
   },
   "442": {
-   "decision": "reject",
-   "key_facts": null,
+   "decision": "keep",
+   "key_facts": [
+    [
+     "130 W",
+     "130W",
+     "130"
+    ],
+    [
+     "opposite",
+     "reverse",
+     "other direction"
+    ]
+   ],
    "question": null,
-   "evidence_pages": null,
-   "reason": "'loop ebcde' needs the figure"
-  },
-  "219": {
-   "decision": "reject",
-   "key_facts": null,
-   "question": null,
-   "evidence_pages": null,
-   "reason": "end-of-chapter homework page: the book prints no answer there"
+   "evidence_pages": [
+    443
+   ],
+   "reason": ""
   },
   "78": {
    "decision": "keep",
    "key_facts": [
     [
-     "pV = NkT",
-     "pV = Nk_BT",
-     "pV=NkBT",
-     "pV = nRT"
+     "Amontons",
+     "Amonton",
+     "Gay-Lussac",
+     "Gay Lussac"
+    ],
+    [
+     "constant-volume gas thermometer",
+     "constant volume gas thermometer",
+     "constant-volume thermometer"
     ]
    ],
    "question": null,
@@ -765,7 +926,15 @@
    "decision": "keep",
    "key_facts": [
     [
-     "photoconduct"
+     "photoconductor",
+     "photoconductive",
+     "photoconducting"
+    ],
+    [
+     "insulator in the dark",
+     "insulator when in the dark",
+     "insulator in dark",
+     "insulator"
     ]
    ],
    "question": null,
@@ -778,8 +947,19 @@
    "decision": "keep",
    "key_facts": [
     [
-     "1/R1 + 1/R2",
-     "1/R_1 + 1/R_2"
+     "smaller",
+     "less than",
+     "lower"
+    ],
+    [
+     "same potential",
+     "same voltage",
+     "potential drop across each",
+     "same"
+    ],
+    [
+     "sum",
+     "split"
     ]
    ],
    "question": null,
@@ -789,46 +969,44 @@
    "reason": ""
   },
   "47": {
-   "decision": "reject",
-   "key_facts": null,
-   "question": null,
-   "evidence_pages": null,
-   "reason": "the givens are not the book's (it uses 0.950 m² and 35.0 °C, not 1.20 m², 20 °C and 4 °C)"
-  },
-  "403": {
-   "decision": "edit",
-   "key_facts": [
-    [
-     "4.2"
-    ]
-   ],
-   "question": "At about what temperature does mercury become superconducting, according to the book?",
-   "evidence_pages": [
-    403
-   ],
-   "reason": "'According to the graph' reworded so the question stands alone"
-  },
-  "626": {
    "decision": "keep",
    "key_facts": [
     [
-     "LI^2/2",
-     "1/2 LI^2",
-     "1/2LI^2"
+     "12.1"
     ]
    ],
    "question": null,
    "evidence_pages": [
-    626
+    48
    ],
-   "reason": "the page also starts the homework, but this fact is in the chapter summary at its top"
+   "reason": ""
+  },
+  "403": {
+   "decision": "keep",
+   "key_facts": [
+    [
+     "4.2 K",
+     "4.2"
+    ]
+   ],
+   "question": null,
+   "evidence_pages": [
+    403
+   ],
+   "reason": ""
   },
   "158": {
    "decision": "keep",
    "key_facts": [
     [
-     "T_C/(T_H - T_C)",
-     "Tc/(Th - Tc)"
+     "same efficiency",
+     "exactly the same",
+     "identical"
+    ],
+    [
+     "less efficient",
+     "lower efficiency",
+     "less"
     ]
    ],
    "question": null,
@@ -838,60 +1016,81 @@
    "reason": ""
   },
   "299": {
-   "decision": "reject",
-   "key_facts": null,
-   "question": null,
-   "evidence_pages": null,
-   "reason": "refers to 'Figure 7.18' and the writer gave no answer"
-  },
-  "297": {
    "decision": "keep",
    "key_facts": [
     [
-     "kq/r",
-     "q/4πε0r",
-     "q/(4\\pi\\epsilon_0 r)"
+     "1.39 × 10^-6",
+     "1.39×10^-6",
+     "1.39 \\times 10^{-6}",
+     "1.39 x 10^-6",
+     "1.39 μC",
+     "1.39 microcoulomb",
+     "1.39 \\mu C"
     ]
    ],
    "question": null,
    "evidence_pages": [
-    297
+    299
    ],
    "reason": ""
   },
   "31": {
-   "decision": "edit",
+   "decision": "keep",
    "key_facts": [
     [
-     "4186",
-     "4,186",
-     "4.186"
+     "128"
+    ],
+    [
+     "129"
     ]
    ],
-   "question": "What specific heat does the book give for water?",
+   "question": null,
    "evidence_pages": [
     31
    ],
-   "reason": "'as listed in the table' reworded so the question stands alone"
+   "reason": ""
   },
   "515": {
-   "decision": "reject",
-   "key_facts": null,
+   "decision": "keep",
+   "key_facts": [
+    [
+     "Ampere",
+     "Ampère",
+     "Ampere's law",
+     "Ampère's law"
+    ]
+   ],
    "question": null,
-   "evidence_pages": null,
-   "reason": "asks for a multi-step procedure; no short facts to score it by"
+   "evidence_pages": [
+    515
+   ],
+   "reason": ""
   },
-  "270": {
-   "decision": "reject",
-   "key_facts": null,
+  "434": {
+   "decision": "keep",
+   "key_facts": [
+    [
+     "1.61"
+    ],
+    [
+     "15.5"
+    ]
+   ],
    "question": null,
-   "evidence_pages": null,
-   "reason": "end-of-chapter homework page: the book prints no answer there"
+   "evidence_pages": [
+    434
+   ],
+   "reason": ""
   },
   "125": {
    "decision": "keep",
    "key_facts": [
     [
+     "12 °C",
+     "12 degrees",
+     "12 C",
+     "12°C",
+     "12 K",
      "12"
     ]
    ],
@@ -899,32 +1098,20 @@
    "evidence_pages": [
     125
    ],
-   "reason": "writer's answer was 1.2 K; the book's result is 12 °C"
-  },
-  "61": {
-   "decision": "keep",
-   "key_facts": [
-    [
-     "mcΔT",
-     "m c \\Delta T",
-     "cmΔT"
-    ]
-   ],
-   "question": null,
-   "evidence_pages": [
-    61
-   ],
    "reason": ""
   },
   "189": {
    "decision": "keep",
    "key_facts": [
     [
-     "closer",
-     "nearer",
-     "decreases with distance",
-     "smaller distance",
-     "shorter distance"
+     "polariz",
+     "induced dipole",
+     "dipole"
+    ],
+    [
+     "negative charge",
+     "redistribut",
+     "separat"
     ]
    ],
    "question": null,
@@ -934,19 +1121,35 @@
    "reason": ""
   },
   "396": {
-   "decision": "reject",
-   "key_facts": null,
+   "decision": "keep",
+   "key_facts": [
+    [
+     "0.7 V",
+     "0.7"
+    ],
+    [
+     "nonohmic",
+     "non-ohmic",
+     "not ohmic"
+    ]
+   ],
    "question": null,
-   "evidence_pages": null,
-   "reason": "the answer (0.7 V) is given in the question"
+   "evidence_pages": [
+    396
+   ],
+   "reason": ""
   },
   "322": {
    "decision": "keep",
    "key_facts": [
     [
-     "oppositely charged",
-     "opposite charge",
-     "opposite sign"
+     "droplets",
+     "drops"
+    ],
+    [
+     "charged plates",
+     "pairs of charged plates",
+     "plates"
     ]
    ],
    "question": null,
@@ -959,7 +1162,13 @@
    "decision": "keep",
    "key_facts": [
     [
-     "240"
+     "100 A",
+     "100A"
+    ],
+    [
+     "800 W",
+     "800W",
+     "800"
     ]
    ],
    "question": null,
@@ -972,7 +1181,13 @@
    "decision": "keep",
    "key_facts": [
     [
-     "92"
+     "18.30",
+     "18.3"
+    ],
+    [
+     "30.00",
+     "30 T",
+     "30.0"
     ]
    ],
    "question": null,
@@ -985,7 +1200,16 @@
    "decision": "keep",
    "key_facts": [
     [
-     "cancel"
+     "physical layout",
+     "layout",
+     "geometry"
+    ],
+    [
+     "dynamic quantities",
+     "emf and the current",
+     "emf and current",
+     "emfs and currents",
+     "dynamic"
     ]
    ],
    "question": null,
@@ -998,12 +1222,8 @@
    "decision": "keep",
    "key_facts": [
     [
-     "counterclockwise",
-     "reverse",
-     "opposite"
-    ],
-    [
-     "negative"
+     "Georg Simon Ohm",
+     "Ohm"
     ]
    ],
    "question": null,
@@ -1013,24 +1233,44 @@
    "reason": ""
   },
   "539": {
-   "decision": "reject",
-   "key_facts": null,
+   "decision": "keep",
+   "key_facts": [
+    [
+     "1+χ",
+     "1 + χ",
+     "1+\\chi",
+     "1 + \\chi",
+     "1+chi"
+    ],
+    [
+     "μ0nI",
+     "μ0 n I",
+     "\\mu_0 n I",
+     "\\mu_0nI",
+     "\\mu_{0} n I",
+     "μnI",
+     "\\mu n I",
+     "mu0 n I"
+    ]
+   ],
    "question": null,
-   "evidence_pages": null,
-   "reason": "asks for the result in terms of relative permeability; the book writes it with the susceptibility, B = (1 + χ)B0"
+   "evidence_pages": [
+    539
+   ],
+   "reason": "key split so B = (1+χ)μ0 n I counts in any order"
   },
   "197": {
    "decision": "keep",
    "key_facts": [
     [
-     "N/C",
-     "newtons per coulomb",
-     "newton per coulomb"
+     "superposition"
     ],
     [
-     "N/kg",
-     "newtons per kilogram",
-     "newton per kilogram"
+     "no reference",
+     "does not depend",
+     "independent of",
+     "not require",
+     "without"
     ]
    ],
    "question": null,
@@ -1039,59 +1279,37 @@
    ],
    "reason": ""
   },
-  "668": {
-   "decision": "reject",
-   "key_facts": null,
-   "question": null,
-   "evidence_pages": null,
-   "reason": "end-of-chapter homework page: the book prints no answer there"
-  },
-  "363": {
-   "decision": "keep",
-   "key_facts": [
-    [
-     "larger than 2",
-     "greater than 2",
-     "more than 2",
-     "κ > 2",
-     "larger than two",
-     "greater than two",
-     "more than two",
-     "exceeds 2",
-     "above 2"
-    ]
-   ],
-   "question": null,
-   "evidence_pages": [
-    363
-   ],
-   "reason": ""
-  },
   "684": {
    "decision": "keep",
    "key_facts": [
     [
+     "1/μ0",
+     "1/mu0",
+     "\\frac{1}{\\mu_0}",
+     "1/μ_0",
+     "μ0^-1"
+    ],
+    [
      "E × B",
-     "E \\times B",
-     "\\vec{E} \\times \\vec{B}"
+     "E x B",
+     "E×B",
+     "\\vec{E} \\times \\vec{B}",
+     "\\vec E \\times \\vec B",
+     "E cross B"
     ]
    ],
    "question": null,
    "evidence_pages": [
     684
    ],
-   "reason": "writer's answer used H; the book writes S = (1/μ0) E × B"
+   "reason": ""
   },
   "155": {
    "decision": "keep",
    "key_facts": [
     [
-     "same efficiency",
-     "equal efficiency",
-     "same efficiencies",
-     "identical efficiency",
-     "efficiencies are equal",
-     "equally efficient"
+     "perfect heat engine",
+     "perfect engine"
     ]
    ],
    "question": null,
@@ -1104,22 +1322,38 @@
    "decision": "keep",
    "key_facts": [
     [
-     "80"
+     "Q/RC",
+     "\\frac{Q}{RC}",
+     "Q/(RC)"
+    ],
+    [
+     "e^{-t/τ}",
+     "e^-t/τ",
+     "e^(-t/τ)",
+     "e^{-t/\\tau}",
+     "e^(-t/tau)",
+     "exp(-t/τ)",
+     "e^{-t/RC}",
+     "e^-t/RC",
+     "e^(-t/RC)"
     ]
    ],
    "question": null,
    "evidence_pages": [
     455
    ],
-   "reason": ""
+   "reason": "τ = RC may be written out"
   },
   "46": {
    "decision": "keep",
    "key_facts": [
     [
-     "kAΔT/d",
+     "kA(Th-Tc)/d",
+     "kA(T_h-T_c)/d",
      "kA(T_h - T_c)/d",
-     "k A \\Delta T / d"
+     "\\frac{kA(T_h-T_c)}{d}",
+     "kAΔT/d",
+     "kA(Th − Tc)/d"
     ]
    ],
    "question": null,
@@ -1132,11 +1366,13 @@
    "decision": "keep",
    "key_facts": [
     [
-     "zero",
-     "no net change",
-     "no change",
-     "ΔS = 0",
-     "is 0"
+     "dQ/T",
+     "\\frac{dQ}{T}",
+     "∫dQ/T",
+     "integral of dQ/T"
+    ],
+    [
+     "reversible"
     ]
    ],
    "question": null,
@@ -1146,34 +1382,46 @@
    "reason": ""
   },
   "394": {
-   "decision": "reject",
-   "key_facts": null,
+   "decision": "keep",
+   "key_facts": [
+    [
+     "resistance"
+    ],
+    [
+     "ohmic"
+    ]
+   ],
    "question": null,
-   "evidence_pages": null,
-   "reason": "the question says 110 °C; the book's example heats the resistor to 60 °C"
+   "evidence_pages": [
+    394
+   ],
+   "reason": ""
   },
   "81": {
    "decision": "keep",
    "key_facts": [
     [
-     "0.889",
-     "0.89"
+     "1.28"
+    ],
+    [
+     "0.889"
     ]
    ],
    "question": null,
    "evidence_pages": [
-    81,
     82
    ],
-   "reason": "writer's answer was 0.88; the book's result (p.82) is 0.889 kg/m³"
+   "reason": ""
   },
   "517": {
    "decision": "keep",
    "key_facts": [
     [
-     "μ0 I/2πR",
-     "\\mu_0 I/(2\\pi R)",
-     "μ0I/2πr"
+     "μ0Iθ/4πr",
+     "μ0 I θ/(4π r)",
+     "mu0 I theta/4 pi r",
+     "\\frac{\\mu_0 I\\theta}{4\\pi r}",
+     "\\frac{\\mu_0 I \\theta}{4 \\pi r}"
     ]
    ],
    "question": null,
@@ -1186,6 +1434,7 @@
    "decision": "keep",
    "key_facts": [
     [
+     "558.11",
      "558"
     ]
    ],
@@ -1193,46 +1442,39 @@
    "evidence_pages": [
     457
    ],
-   "reason": "writer's answer was 1.21 × 10^3 Ω; the book's result is 558.11 Ω"
+   "reason": ""
   },
   "91": {
-   "decision": "reject",
-   "key_facts": null,
-   "question": null,
-   "evidence_pages": null,
-   "reason": "'Based on the worked example' does not say which example"
-  },
-  "475": {
    "decision": "keep",
    "key_facts": [
     [
-     "moving",
-     "motion"
+     "1.98 × 10^4",
+     "1.98×10^4",
+     "1.98 \\times 10^{4}",
+     "1.98 x 10^4",
+     "19800",
+     "1.98e4"
     ]
    ],
    "question": null,
    "evidence_pages": [
-    475
+    91
    ],
    "reason": ""
-  },
-  "565": {
-   "decision": "reject",
-   "key_facts": null,
-   "question": null,
-   "evidence_pages": null,
-   "reason": "no givens and no pointer to the book's example, so it cannot be answered as asked"
   },
   "399": {
    "decision": "keep",
    "key_facts": [
     [
-     "E = Pt",
-     "E = PΔt",
-     "power multiplied by time",
-     "power times time",
-     "product of power and time",
-     "power × time"
+     "melt",
+     "melts",
+     "break",
+     "breaks",
+     "burn"
+    ],
+    [
+     "rated current",
+     "rated"
     ]
    ],
    "question": null,
@@ -1242,45 +1484,42 @@
    "reason": ""
   },
   "361": {
-   "decision": "reject",
-   "key_facts": null,
+   "decision": "keep",
+   "key_facts": [
+    [
+     "80"
+    ],
+    [
+     "polar"
+    ]
+   ],
    "question": null,
-   "evidence_pages": null,
-   "reason": "no givens and no pointer to the book's example, so it cannot be answered as asked"
+   "evidence_pages": [
+    361
+   ],
+   "reason": ""
   },
   "613": {
    "decision": "keep",
    "key_facts": [
     [
-     "μ0 I/2πr",
-     "\\mu_0 I/(2\\pi r)",
-     "2πr = μ0 I",
-     "B(2πr) = μ0I"
-    ]
-   ],
-   "question": null,
-   "evidence_pages": [
-    613
-   ],
-   "reason": "writer's relation was garbled; the book gives B(2πr) = μ0 I"
-  },
-  "364": {
-   "decision": "keep",
-   "key_facts": [
-    [
-     "geometry",
-     "shape",
-     "arrangement"
+     "μ0/2π",
+     "mu0/2pi",
+     "\\frac{\\mu_0}{2\\pi}",
+     "μ0/(2π)",
+     "mu0/(2 pi)"
     ],
     [
-     "insulat",
-     "dielectric",
-     "material between"
+     "ln(R2/R1)",
+     "ln(R_2/R_1)",
+     "ln (R2/R1)",
+     "\\ln\\frac{R_2}{R_1}",
+     "ln(R2 / R1)"
     ]
    ],
    "question": null,
    "evidence_pages": [
-    364
+    614
    ],
    "reason": ""
   },
@@ -1288,8 +1527,13 @@
    "decision": "keep",
    "key_facts": [
     [
-     "F/Q",
-     "F/q"
+     "magnitude"
+    ],
+    [
+     "reverse",
+     "reversal",
+     "reversing",
+     "wrong direction"
     ]
    ],
    "question": null,
@@ -1302,9 +1546,18 @@
    "decision": "keep",
    "key_facts": [
     [
-     "-∂V/∂x",
-     "-\\partial V/\\partial x",
-     "-dV/dx"
+     "-ΔV/Δs",
+     "−ΔV/Δs",
+     "-\\frac{\\Delta V}{\\Delta s}",
+     "-\\Delta V/\\Delta s",
+     "-dV/ds",
+     "-deltaV/deltas"
+    ],
+    [
+     "decreasing potential",
+     "decreasing V",
+     "lower potential",
+     "decrease of potential"
     ]
    ],
    "question": null,
@@ -1317,52 +1570,99 @@
    "decision": "keep",
    "key_facts": [
     [
-     "Faraday"
+     "B^2l^2v^2/R",
+     "B^2 l^2 v^2/R",
+     "\\frac{B^2 l^2 v^2}{R}",
+     "B2l2v2/R",
+     "B^2l^2v^2 / R",
+     "l^2B^2v^2/R",
+     "l^2 B^2 v^2/R",
+     "\\frac{l^2 B^2 v^2}{R}",
+     "\\frac{l^{2}B^{2}v^{2}}{R}"
     ],
     [
-     "imagin",
-     "enclos",
-     "closed path",
-     "closed loop",
-     "complete the circuit"
+     "equal",
+     "same",
+     "balance"
     ]
    ],
    "question": null,
    "evidence_pages": [
     568
    ],
-   "reason": ""
+   "reason": "the book prints l^2B^2v^2/R"
   },
   "611": {
    "decision": "keep",
    "key_facts": [
     [
-     "ln(R2/R1)",
-     "ln(R_2/R_1)",
-     "ln(b/a)"
+     "physical properties",
+     "number of turns",
+     "turns per unit length",
+     "volume"
     ],
     [
-     "N^2 h",
-     "N²h",
-     "N^2h"
+     "not on the magnetic field",
+     "not on the current",
+     "does not depend",
+     "independent of"
     ]
    ],
    "question": null,
    "evidence_pages": [
     611
    ],
-   "reason": "writer's formula was wrong; the book gives L = μ0 N² h ln(R2/R1)/2π"
+   "reason": ""
   },
   "19": {
    "decision": "keep",
    "key_facts": [
     [
-     "infrared"
+     "macroscopic",
+     "huge number of molecules",
+     "huge number"
+    ],
+    [
+     "same temperature"
     ]
    ],
    "question": null,
    "evidence_pages": [
     19
+   ],
+   "reason": ""
+  },
+  "212": {
+   "decision": "keep",
+   "key_facts": [
+    [
+     "magnitude",
+     "strength"
+    ],
+    [
+     "tangent"
+    ]
+   ],
+   "question": null,
+   "evidence_pages": [
+    212
+   ],
+   "reason": ""
+  },
+  "134": {
+   "decision": "keep",
+   "key_facts": [
+    [
+     "Cp/CV",
+     "C_p/C_V",
+     "\\frac{C_p}{C_V}",
+     "Cp/Cv",
+     "C_P/C_V"
+    ]
+   ],
+   "question": null,
+   "evidence_pages": [
+    134
    ],
    "reason": ""
   }
@@ -1373,16 +1673,15 @@
    "key_facts": [
     [
      "IoVoT/2",
-     "I0V0T/2",
-     "I_0V_0T/2",
-     "1/2 IoVoT",
-     "1/2 I0V0T"
+     "I_oV_oT/2",
+     "\\frac{I_oV_oT}{2}",
+     "\\frac{I_o V_o T}{2}",
+     "I_oV_oT2"
     ]
    ],
    "question": null,
    "evidence_pages": [
-    635,
-    636
+    635
    ],
    "reason": ""
   },
@@ -1390,7 +1689,15 @@
    "decision": "keep",
    "key_facts": [
     [
-     "2.72"
+     "2.72 × 10^-3",
+     "2.72×10^-3",
+     "2.72 \\times 10^{-3}",
+     "2.72 \\times 10^-3",
+     "2.72e-3"
+    ],
+    [
+     "3600",
+     "3,600"
     ]
    ],
    "question": null,
@@ -1403,16 +1710,13 @@
    "decision": "keep",
    "key_facts": [
     [
-     "proportional to the length",
-     "proportional to its length",
-     "proportional to length",
-     "ρL/A",
-     "L/A"
-    ],
-    [
-     "inversely proportional",
-     "ρL/A",
-     "L/A"
+     "one-quarter",
+     "one quarter",
+     "1/4",
+     "a quarter",
+     "\\frac14",
+     "\\frac{1}{4}",
+     "25%"
     ]
    ],
    "question": null,
@@ -1422,22 +1726,30 @@
    "reason": ""
   },
   "990": {
-   "decision": "reject",
-   "key_facts": null,
+   "decision": "keep",
+   "key_facts": [
+    [
+     "Fourier series",
+     "Fourier"
+    ]
+   ],
    "question": null,
-   "evidence_pages": null,
-   "reason": "the required facts are only the quantum numbers given in the question"
+   "evidence_pages": [
+    990
+   ],
+   "reason": ""
   },
   "110": {
    "decision": "keep",
    "key_facts": [
     [
      "cool",
-     "condens"
+     "cooled",
+     "cooling",
+     "cools"
     ],
     [
-     "outside",
-     "atmospher"
+     "outside"
     ]
    ],
    "question": null,
@@ -1451,10 +1763,11 @@
    "key_facts": [
     [
      "100 kPa",
-     "10^5",
-     "100,000",
-     "100000",
-     "0.1 MPa"
+     "100kPa",
+     "1.0 × 10^5",
+     "1.0×10^5",
+     "1.0 \\times 10^5",
+     "1.0 \\times 10^{5}"
     ]
    ],
    "question": null,
@@ -1467,12 +1780,7 @@
    "decision": "keep",
    "key_facts": [
     [
-     "foreshorten",
-     "flatten",
-     "contract",
-     "pancake",
-     "squash",
-     "compressed"
+     "29.33"
     ]
    ],
    "question": null,
@@ -1485,7 +1793,10 @@
    "decision": "keep",
    "key_facts": [
     [
-     "F/m"
+     "F/m_t",
+     "F/mt",
+     "\\frac{F}{m_t}",
+     "F / m_t"
     ]
    ],
    "question": null,
@@ -1498,10 +1809,8 @@
    "decision": "keep",
    "key_facts": [
     [
-     "same temperature",
-     "equal temperature",
-     "temperatures are equal",
-     "equal temperatures"
+     "zeroth law",
+     "zeroth"
     ]
    ],
    "question": null,
@@ -1514,12 +1823,13 @@
    "decision": "keep",
    "key_facts": [
     [
-     "= -D·E",
-     "=-D \\cdot E",
-     "= -p·E",
-     "=-p \\cdot E",
-     "-DE cos",
-     "-pE cos"
+     "-D·E",
+     "−D·E",
+     "-D \\cdot E",
+     "-D\\cdot E",
+     "-D⋅E",
+     "-\\mathbf{D}\\cdot\\mathbf{E}",
+     "-D.E"
     ]
    ],
    "question": null,
@@ -1532,12 +1842,10 @@
    "decision": "keep",
    "key_facts": [
     [
-     "not much different",
-     "similar",
-     "same",
-     "nearly",
-     "close to",
-     "about the same"
+     "speed"
+    ],
+    [
+     "reflect"
     ]
    ],
    "question": null,
@@ -1550,27 +1858,26 @@
    "decision": "keep",
    "key_facts": [
     [
-     "-i/ωC",
-     "−i/(ωC)",
-     "1/iωC",
-     "-i/(\\omega C)"
-    ],
-    [
      "iωL",
-     "i\\omega L"
+     "i\\omega L",
+     "i \\omega L",
+     "iwL",
+     "jωL",
+     "i ω L"
     ]
    ],
    "question": null,
    "evidence_pages": [
     633
    ],
-   "reason": "writer wrote Z_C = -iωC (the fraction was lost in the text); the book has Z_C = -i/ωC"
+   "reason": ""
   },
   "926": {
    "decision": "keep",
    "key_facts": [
     [
-     "compatible"
+     "compatible",
+     "compatibility"
     ]
    ],
    "question": null,
@@ -1580,24 +1887,59 @@
    "reason": ""
   },
   "28": {
-   "decision": "reject",
-   "key_facts": null,
+   "decision": "keep",
+   "key_facts": [
+    [
+     "14.6"
+    ],
+    [
+     "slug"
+    ]
+   ],
    "question": null,
-   "evidence_pages": null,
-   "reason": "a self-check whose answer is printed on p.1057, not on this page"
+   "evidence_pages": [
+    28,
+    29
+   ],
+   "reason": ""
   },
   "630": {
-   "decision": "reject",
-   "key_facts": null,
+   "decision": "keep",
+   "key_facts": [
+    [
+     "(e^{ix}+e^{-ix})/2",
+     "e^{ix}+e^{-ix}",
+     "e^(ix)+e^(-ix)",
+     "\\frac{e^{ix}+e^{-ix}}{2}",
+     "e^{ix}+e^{−ix}"
+    ],
+    [
+     "(e^{ix}-e^{-ix})/2i",
+     "e^{ix}-e^{-ix}",
+     "e^(ix)-e^(-ix)",
+     "\\frac{e^{ix}-e^{-ix}}{2i}",
+     "(e^{ix}-e^{-ix})/(2i)",
+     "e^{ix}−e^{−ix}"
+    ]
+   ],
    "question": null,
-   "evidence_pages": null,
-   "reason": "writer's result for the integral is garbled and the book's final form is not in the key"
+   "evidence_pages": [
+    630
+   ],
+   "reason": ""
   },
   "180": {
    "decision": "keep",
    "key_facts": [
     [
-     "2.9"
+     "2.9 × 10^5",
+     "2.9×10^5",
+     "2.9 \\times 10^5",
+     "2.9 \\times 10^{5}",
+     "2.9e5"
+    ],
+    [
+     "535"
     ]
    ],
    "question": null,
@@ -1606,18 +1948,14 @@
    ],
    "reason": ""
   },
-  "568": {
-   "decision": "reject",
-   "key_facts": null,
-   "question": null,
-   "evidence_pages": null,
-   "reason": "end-of-chapter homework page: the book prints no answer there"
-  },
   "37": {
    "decision": "keep",
    "key_facts": [
     [
-     "own weight"
+     "own weight",
+     "its weight",
+     "their weight",
+     "their own weight"
     ]
    ],
    "question": null,
@@ -1626,23 +1964,17 @@
    ],
    "reason": ""
   },
-  "758": {
-   "decision": "reject",
-   "key_facts": null,
-   "question": null,
-   "evidence_pages": null,
-   "reason": "end-of-chapter homework page: the book prints no answer there"
-  },
   "328": {
    "decision": "keep",
    "key_facts": [
     [
-     "six dimensions",
-     "6 dimensions",
-     "six-dimensional",
-     "6-dimensional",
-     "six per atom",
-     "6 per atom"
+     "three times",
+     "3 times",
+     "3×",
+     "factor of 3",
+     "threefold",
+     "3x",
+     "3 x"
     ]
    ],
    "question": null,
@@ -1655,14 +1987,21 @@
    "decision": "keep",
    "key_facts": [
     [
-     "mvr",
-     "rmv",
-     "mrv"
+     "mv⊥r",
+     "mv_\\perp r",
+     "mv_{\\perp}r",
+     "mv_{\\perp} r",
+     "mv_perpr",
+     "mv_{perp}r"
+    ],
+    [
+     "perpendicular"
     ]
    ],
    "question": null,
    "evidence_pages": [
-    253
+    253,
+    254
    ],
    "reason": ""
   },
@@ -1670,8 +2009,16 @@
    "decision": "keep",
    "key_facts": [
     [
-     "v_x^2 + v_y^2 + v_z^2",
-     "vx2+vy2+vz2"
+     "v_x^2+v_y^2+v_z^2",
+     "vx^2+vy^2+vz^2",
+     "v_x^{2}+v_y^{2}+v_z^{2}",
+     "v^2_x+v^2_y+v^2_z",
+     "v_x²+v_y²+v_z²",
+     "vx²+vy²+vz²"
+    ],
+    [
+     "rotational invariance",
+     "rotation"
     ]
    ],
    "question": null,
@@ -1684,20 +2031,30 @@
    "decision": "keep",
    "key_facts": [
     [
-     "black"
+     "logarithmic",
+     "logarithm",
+     "log"
     ]
    ],
    "question": null,
    "evidence_pages": [
     771
    ],
-   "reason": "'temperature'/'heat' dropped from the key because the question already contains them"
+   "reason": ""
   },
   "498": {
    "decision": "keep",
    "key_facts": [
     [
-     "180"
+     "1.5 × 10^7",
+     "1.5×10^7",
+     "1.5 \\times 10^7",
+     "1.5 \\times 10^{7}",
+     "1.5e7"
+    ],
+    [
+     "1000",
+     "1,000"
     ]
    ],
    "question": null,
@@ -1710,8 +2067,11 @@
    "decision": "keep",
    "key_facts": [
     [
-     "diameter",
-     "aperture"
+     "1.5λ/a",
+     "1.5\\lambda/a",
+     "1.5 \\lambda/a",
+     "\\frac{1.5\\lambda}{a}",
+     "1.5 λ / a"
     ]
    ],
    "question": null,
@@ -1724,10 +2084,18 @@
    "decision": "keep",
    "key_facts": [
     [
-     "ω^2 r",
-     "rω^2",
+     "ω^2r",
+     "ω²r",
      "\\omega^2 r",
-     "v^2/r"
+     "\\omega^{2}r",
+     "w^2r",
+     "ω^2 r"
+    ],
+    [
+     "αr",
+     "\\alpha r",
+     "α r",
+     "alpha r"
     ]
    ],
    "question": null,
@@ -1740,6 +2108,8 @@
    "decision": "keep",
    "key_facts": [
     [
+     "2.5 Hz",
+     "2.5Hz",
      "2.5"
     ]
    ],
@@ -1753,7 +2123,16 @@
    "decision": "keep",
    "key_facts": [
     [
-     "cancel"
+     "1 fm",
+     "1fm",
+     "1 femtometer",
+     "femtometer"
+    ],
+    [
+     "neighbor",
+     "neighbour",
+     "adjacent",
+     "nearest"
     ]
    ],
    "question": null,
@@ -1766,31 +2145,57 @@
    "decision": "keep",
    "key_facts": [
     [
-     "local minimum",
-     "local min"
+     "neutral"
+    ],
+    [
+     "zero",
+     "no energy",
+     "exactly zero"
     ]
    ],
    "question": null,
    "evidence_pages": [
-    87
+    87,
+    88
    ],
    "reason": ""
   },
   "266": {
-   "decision": "reject",
-   "key_facts": null,
+   "decision": "keep",
+   "key_facts": [
+    [
+     "no torque",
+     "zero torque",
+     "r = 0",
+     "r=0",
+     "zero lever arm"
+    ],
+    [
+     "don't know",
+     "unknown",
+     "do not know",
+     "not know",
+     "not trying to find"
+    ]
+   ],
    "question": null,
-   "evidence_pages": null,
-   "reason": "the writer's answer (55°) is not printed on the page or the next"
+   "evidence_pages": [
+    266
+   ],
+   "reason": ""
   },
   "140": {
    "decision": "keep",
    "key_facts": [
     [
-     "neutral"
-    ],
-    [
-     "proton"
+     "four times",
+     "4 times",
+     "four-to-one",
+     "4:1",
+     "4 to 1",
+     "four to one",
+     "about four",
+     "about 4"
     ]
    ],
    "question": null,
@@ -1803,10 +2208,16 @@
    "decision": "keep",
    "key_facts": [
     [
-     "value of the wavefunction",
-     "value of the wave function",
-     "value of ψ",
-     "amplitude"
+     "uniquely",
+     "unique"
+    ],
+    [
+     "every possible state",
+     "every state",
+     "all possible states",
+     "all states",
+     "each state",
+     "any state"
     ]
    ],
    "question": null,
@@ -1819,13 +2230,14 @@
    "decision": "keep",
    "key_facts": [
     [
-     "arms in",
-     "pull her arms",
-     "pulls her arms",
-     "pulling her arms",
-     "draws her arms",
-     "brings her arms",
-     "tucks"
+     "raw"
+    ],
+    [
+     "liquid",
+     "interior",
+     "inside",
+     "yolk",
+     "swirl"
     ]
    ],
    "question": null,
@@ -1838,8 +2250,7 @@
    "decision": "keep",
    "key_facts": [
     [
-     "L^2/2I",
-     "L²/2I"
+     "same state"
     ]
    ],
    "question": null,
@@ -1852,26 +2263,32 @@
    "decision": "keep",
    "key_facts": [
     [
-     "dL/dθ = 0",
-     "dL/dθ=0",
-     "dL/d\\theta = 0"
+     "seven",
+     "7 paths",
+     "7 rays",
+     "group of 7",
+     "7 of"
     ]
    ],
    "question": null,
    "evidence_pages": [
     827
    ],
-   "reason": ""
+   "reason": "a bare '7' matches almost any answer"
   },
   "146": {
    "decision": "keep",
    "key_facts": [
     [
-     "m_total v_cm",
-     "m_{total} v_{cm}",
-     "mtotal vcm",
-     "Mv_cm",
-     "M v_{cm}"
+     "v_cm+u",
+     "vcm+u",
+     "v_{cm}+u",
+     "v_{\\rm cm}+u",
+     "v_{\\text{cm}}+u",
+     "v_{\\mathrm{cm}}+u"
+    ],
+    [
+     "constant"
     ]
    ],
    "question": null,
@@ -1884,8 +2301,9 @@
    "decision": "keep",
    "key_facts": [
     [
-     "square",
-     "squared"
+     "9/16",
+     "\\frac{9}{16}",
+     "9 / 16"
     ]
    ],
    "question": null,
@@ -1898,7 +2316,7 @@
    "decision": "keep",
    "key_facts": [
     [
-     "nothing"
+     "Parmenides"
     ]
    ],
    "question": null,
@@ -1911,33 +2329,35 @@
    "decision": "keep",
    "key_facts": [
     [
-     "4rs"
+     "1/2mv^2",
+     "mv^2/2",
+     "\\frac{1}{2}mv^2",
+     "½mv^2",
+     "1/2 m v^2"
     ],
     [
-     "(r + s)^2 - d^2",
-     "(r+s)2-d2"
+     "GMm/r",
+     "GmM/r",
+     "\\frac{GMm}{r}",
+     "G\\frac{Mm}{r}",
+     "GMm / r"
     ]
    ],
    "question": null,
    "evidence_pages": [
     270
    ],
-   "reason": ""
+   "reason": "key split into its two terms"
   },
   "523": {
    "decision": "keep",
    "key_facts": [
     [
-     "same mass",
-     "similar mass",
-     "equal mass",
-     "comparable mass",
-     "nearly the same mass",
-     "low mass",
-     "mass of the neutron",
-     "mass similar",
-     "light nuclei",
-     "lightweight"
+     "hydrogen"
+    ],
+    [
+     "paraffin",
+     "wax"
     ]
    ],
    "question": null,
@@ -1950,7 +2370,12 @@
    "decision": "keep",
    "key_facts": [
     [
-     "40"
+     "same speed",
+     "equal speed",
+     "same kinetic energy",
+     "same velocity",
+     "identical speed",
+     "same magnitude"
     ]
    ],
    "question": null,
@@ -1963,36 +2388,57 @@
    "decision": "keep",
    "key_facts": [
     [
+     "1/2at^2",
      "1/2 a t^2",
+     "\\frac{1}{2}at^2",
      "at^2/2",
-     "\\frac{1}{2}at^2"
+     "\\frac{1}{2}\\mathbf{a}t^2",
+     "½at^2"
+    ],
+    [
+     "v_ot",
+     "v_0t",
+     "v_o t",
+     "v_0 t",
+     "\\mathbf{v}_o t",
+     "\\mathbf{v}_0 t"
     ]
    ],
    "question": null,
    "evidence_pages": [
     215
    ],
-   "reason": ""
+   "reason": "key split into its terms so any order counts; r_o dropped because the question gives it"
   },
   "68": {
    "decision": "keep",
    "key_facts": [
     [
-     "conserved"
+     "6 × 10^-12",
+     "6×10^-12",
+     "6 \\times 10^{-12}",
+     "6 \\times 10^-12",
+     "6e-12",
+     "6 × 10^{-12}"
     ]
    ],
    "question": null,
    "evidence_pages": [
-    68
+    68,
+    69
    ],
-   "reason": ""
+   "reason": "the sentence is printed on p.69"
   },
   "691": {
    "decision": "keep",
    "key_facts": [
     [
-     "steady",
-     "constant"
+     "2kI/c^2R",
+     "2kI/(c^2R)",
+     "\\frac{2kI}{c^2R}",
+     "\\frac{2kI}{c^{2}R}",
+     "2kI/c²R",
+     "\\frac{2kI}{c^2 R}"
     ]
    ],
    "question": null,
@@ -2005,11 +2451,9 @@
    "decision": "keep",
    "key_facts": [
     [
-     "kill",
-     "die",
-     "death",
-     "fatal",
-     "lethal"
+     "0.05 eV",
+     "0.05eV",
+     "0.05"
     ]
    ],
    "question": null,
@@ -2022,30 +2466,41 @@
    "decision": "keep",
    "key_facts": [
     [
-     "10^-9",
-     "10⁻⁹",
-     "1e-9",
-     "1 nV"
+     "10^6 V",
+     "10^{6} V",
+     "10^6 volts",
+     "10^6",
+     "10^{6}",
+     "1e6",
+     "million volts",
+     "10⁶ V"
     ]
    ],
    "question": null,
    "evidence_pages": [
-    721
+    721,
+    722
    ],
-   "reason": ""
+   "reason": "more spellings"
   },
   "151": {
    "decision": "keep",
    "key_facts": [
     [
-     "F/m"
+     "mv+mu",
+     "m(v+u)",
+     "mv + mu"
+    ],
+    [
+     "derivative",
+     "dp/dt"
     ]
    ],
    "question": null,
    "evidence_pages": [
     151
    ],
-   "reason": ""
+   "reason": "'constant' was in the question"
   },
   "924": {
    "decision": "keep",
@@ -2054,11 +2509,12 @@
      "magnitude"
     ],
     [
-     "one component",
-     "one of its components",
-     "one of the components",
      "one of its three",
-     "a single component",
+     "one component",
+     "one of the components",
+     "single component",
+     "one of its components",
+     "one vector component",
      "one of the three"
     ]
    ],
@@ -2072,10 +2528,9 @@
    "decision": "keep",
    "key_facts": [
     [
-     "Mh^2",
-     "Md^2",
-     "mh^2",
-     "md^2"
+     "k^5",
+     "k^{5}",
+     "k⁵"
     ]
    ],
    "question": null,
@@ -2088,7 +2543,10 @@
    "decision": "keep",
    "key_facts": [
     [
-     "linear"
+     "linear dimensions",
+     "linear dimension",
+     "lengths",
+     "length"
     ]
    ],
    "question": null,
@@ -2097,16 +2555,36 @@
    ],
    "reason": ""
   },
+  "928": {
+   "decision": "keep",
+   "key_facts": [
+    [
+     "n-1",
+     "n − 1",
+     "n−1"
+    ]
+   ],
+   "question": null,
+   "evidence_pages": [
+    928
+   ],
+   "reason": ""
+  },
   "389": {
    "decision": "keep",
    "key_facts": [
     [
      "(α-1)/(α+1)",
-     "(\\alpha - 1)/(\\alpha + 1)"
+     "\\frac{\\alpha-1}{\\alpha+1}",
+     "(\\alpha-1)/(\\alpha+1)",
+     "(α−1)/(α+1)",
+     "α-1/α+1"
     ],
     [
      "2α/(α+1)",
-     "2\\alpha/(\\alpha+1)"
+     "\\frac{2\\alpha}{\\alpha+1}",
+     "2\\alpha/(\\alpha+1)",
+     "2α/α+1"
     ]
    ],
    "question": null,
@@ -2119,43 +2597,51 @@
    "decision": "keep",
    "key_facts": [
     [
-     "πr^2",
-     "\\pi r^2"
+     "1/12ML^2",
+     "(1/12)ML^2",
+     "\\frac{1}{12}ML^2",
+     "ML^2/12",
+     "\\frac{1}{12}ML^{2}",
+     "1/12 M L^2",
+     "\\frac{ML^2}{12}"
     ]
    ],
    "question": null,
    "evidence_pages": [
-    279
+    280
    ],
-   "reason": ""
+   "reason": "the rod's moment of inertia is printed on p.280 (checked on the page picture)"
   },
   "219": {
    "decision": "keep",
    "key_facts": [
     [
-     "force vector",
-     "vector F",
-     "F vector",
-     "the force itself",
-     "actual force"
-    ],
-    [
-     "newton"
+     "|F|cosθds",
+     "|F|\\cos\\theta ds",
+     "|F|\\cos\\theta\\,ds",
+     "|F|\\cos\\theta\\, ds",
+     "F\\cos\\theta ds",
+     "|F|cosθ ds"
     ]
    ],
    "question": null,
    "evidence_pages": [
-    219
+    219,
+    220
    ],
-   "reason": "key 'force' replaced because the question already contains it"
+   "reason": ""
   },
   "343": {
    "decision": "keep",
    "key_facts": [
     [
-     "ln(Vf/Vi)",
-     "ln(V_f/V_i)",
-     "\\ln(V_f/V_i)"
+     "nkTln(Vf/Vi)",
+     "nkT\\ln(V_f/V_i)",
+     "nkT\\ln\\frac{V_f}{V_i}",
+     "cln(Vf/Vi)",
+     "c\\ln(V_f/V_i)",
+     "nkT ln(Vf/Vi)",
+     "nkT\\ln(\\frac{V_f}{V_i})"
     ]
    ],
    "question": null,
@@ -2168,14 +2654,16 @@
    "decision": "keep",
    "key_facts": [
     [
+     "no work",
+     "zero",
+     "does no work",
+     "none"
+    ],
+    [
      "no motion",
-     "not move",
-     "doesn't move",
-     "does not move",
-     "stationary",
+     "not moving",
      "at rest",
-     "zero displacement",
-     "no displacement"
+     "contact"
     ]
    ],
    "question": null,
@@ -2188,13 +2676,20 @@
    "decision": "keep",
    "key_facts": [
     [
-     "quantiz",
-     "multiple"
+     "1.64 × 10^-19",
+     "1.64×10^-19",
+     "1.64 \\times 10^{-19}",
+     "1.64 \\times 10^-19",
+     "1.64e-19",
+     "1.64 × 10^{-19}"
     ],
     [
-     "1.60",
-     "1.6",
-     "1.602"
+     "1.60 × 10^-19",
+     "1.60×10^-19",
+     "1.60 \\times 10^{-19}",
+     "1.60 \\times 10^-19",
+     "1.60e-19",
+     "1.60 × 10^{-19}"
     ]
    ],
    "question": null,
@@ -2207,12 +2702,10 @@
    "decision": "keep",
    "key_facts": [
     [
-     "center-to-center",
-     "centre-to-centre",
-     "separation",
-     "distance between the slits",
-     "spacing",
-     "distance between slits"
+     "Hertz"
+    ],
+    [
+     "Maxwell"
     ]
    ],
    "question": null,
@@ -2225,6 +2718,9 @@
    "decision": "keep",
    "key_facts": [
     [
+     "speed of light"
+    ],
+    [
      "Planck"
     ]
    ],
@@ -2234,34 +2730,65 @@
    ],
    "reason": ""
   },
-  "577": {
-   "decision": "reject",
-   "key_facts": null,
-   "question": null,
-   "evidence_pages": null,
-   "reason": "end-of-chapter homework page: the book prints no answer there"
-  },
-  "951": {
-   "decision": "reject",
-   "key_facts": null,
-   "question": null,
-   "evidence_pages": null,
-   "reason": "end-of-chapter homework page: the book prints no answer there"
-  },
-  "928": {
+  "257": {
    "decision": "keep",
    "key_facts": [
     [
-     "n-1",
-     "n − 1",
-     "n - 1"
+     "2marea/Δt",
+     "2m\\frac{area}{\\Delta t}",
+     "2m\\,area/\\Delta t",
+     "2m(area)/Δt",
+     "2m\\frac{\\text{area}}{\\Delta t}",
+     "2m area/Δt",
+     "2marea/\\Delta t",
+     "2m\\frac{\\mathrm{area}}{\\Delta t}",
+     "2m\\frac{area}{∆t}",
+     "2marea/∆t",
+     "2m dA/dt",
+     "2m\\frac{dA}{dt}",
+     "2m (area)/∆t"
     ]
    ],
    "question": null,
    "evidence_pages": [
-    928
+    257
+   ],
+   "reason": "more spellings of 2m·area/Δt"
+  },
+  "808": {
+   "decision": "keep",
+   "key_facts": [
+    [
+     "total internal reflection"
+    ]
+   ],
+   "question": null,
+   "evidence_pages": [
+    808
    ],
    "reason": ""
+  },
+  "912": {
+   "decision": "keep",
+   "key_facts": [
+    [
+     "=4",
+     "= 4",
+     "equals 4",
+     "is 4",
+     "of 4"
+    ],
+    [
+     "concave up",
+     "trophy cup",
+     "cup"
+    ]
+   ],
+   "question": null,
+   "evidence_pages": [
+    912
+   ],
+   "reason": "a bare '4' matches almost any answer"
   }
  }
 }

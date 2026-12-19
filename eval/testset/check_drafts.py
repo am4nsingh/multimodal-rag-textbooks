@@ -1,9 +1,10 @@
 """First, mechanical check of the writer's drafts: is each required fact printed on its page?
 
-For every draft that was not skipped, each key fact is looked for in the text of the drawn
-page and the next page (worked examples sometimes end there), after the same normalisation
-the scorer uses. Facts that are not found (often because the book draws its maths, so the
-text has no equations) are listed for checking against the page picture.
+For every draft that was not skipped, each key fact (a list of accepted spellings) is looked
+for in the text of its evidence pages, after the same normalisation the scorer uses. Facts
+that are not found (often because the book draws its maths, so the text has no equations)
+are listed for checking against the page picture; so are keys the question already
+contains and drafts from homework pages.
 
     python eval/testset/check_drafts.py university-physics-volume-2
 """
@@ -48,29 +49,31 @@ def homework_pages(book: str, texts: list) -> set:
 def main(book: str) -> None:
     sys.stdout.reconfigure(encoding="utf-8")
     reader = pypdf.PdfReader(f"books/{book}.pdf")
-    rows = [json.loads(line) for line in
-            (HERE / "drafts" / f"{book}.jsonl").read_text(encoding="utf-8").splitlines()]
+    rows = [json.loads(line) for line in (HERE / "drafts" / f"{book}_sonnet.jsonl")
+            .read_text(encoding="utf-8").splitlines()]
     texts = [p.extract_text() or "" for p in reader.pages]
     homework = homework_pages(book, texts)
-    found_all = 0
+    flagged = drafted = 0
     for row in rows:
         d = row["draft"]
         if d.get("skip"):
             continue
+        drafted += 1
         page = row["drawn_page"]
-        text = "\n".join(texts[p - 1] for p in (page, page + 1) if p <= len(texts))
+        pages = d.get("evidence_pages") or [page]
+        text = "\n".join(texts[p - 1] for p in pages if 0 < p <= len(texts))
         facts = d.get("key_facts") or []
-        status = [has_fact(text, [f]) for f in facts]
-        found_all += all(status) and bool(facts)
-        mark = "ok " if all(status) and facts else "CHECK"
-        if page in homework:
-            mark += " HOMEWORK-PAGE"
-        print(f"{mark} p{page} [{d.get('type')}] {d.get('question')}")
+        status = [has_fact(text, f) for f in facts]
+        flags = [name for name, bad in (
+            ("NOT-IN-TEXT", not all(status) or not facts),
+            ("KEY-IN-QUESTION", any(has_fact(d["question"], f) for f in facts)),
+            ("HOMEWORK-PAGE", page in homework)) if bad]
+        flagged += bool(flags)
+        print(f"{' '.join(flags) or 'ok'} p{page} [{d.get('type')}] {d.get('question')}")
         print(f"      answer: {d.get('answer')}")
-        for f, s in zip(facts, status):
-            print(f"      {'found' if s else 'NOT FOUND'}: {f}")
-    drafted = sum(not r["draft"].get("skip") for r in rows)
-    print(f"\n{found_all}/{drafted} drafts have every key fact in the page text")
+        for f, s_ in zip(facts, status):
+            print(f"      {'found' if s_ else 'NOT FOUND'}: {f}")
+    print(f"\n{drafted - flagged}/{drafted} drafts pass; the rest need the page picture")
 
 
 if __name__ == "__main__":

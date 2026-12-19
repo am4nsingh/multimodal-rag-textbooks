@@ -1,12 +1,12 @@
-"""Build the frozen test set from the writer's drafts and the recorded review.
+"""Build the frozen test set from Sonnet's drafts and the recorded review.
 
-Answerable questions: every draft the writer did not skip, in draw order, with the review's
-decision applied (``review.json``: keep, edit or reject, with the reason). The question text
-is the writer's unless the review edited it; the required facts and evidence pages come from
-the review, because they were checked against the page.
+Answerable questions: every draft the writer (Claude Sonnet) did not skip, in draw order,
+with the review's decision applied (``review.json``: keep, edit or reject, with the reason).
+The question text is the writer's unless the review edited it; the required facts and
+evidence pages come from the review, because they were checked against the page.
 
-Unanswerable questions: the writer's proposals listed in ``UNANSWERABLE`` below (the others
-were answered by the book, or vague; see README.md).
+Unanswerable questions: the first 10 of the writer's 15 proposals per book whose topic
+gets no hit in the text of any page of the book (``UNANSWERABLE`` below; see README.md).
 
     python eval/testset/build_testset.py    # writes questions_<book>.json, prints checksums
 """
@@ -18,14 +18,13 @@ from pathlib import Path
 HERE = Path(__file__).parent
 BOOKS = {"university-physics-volume-2": "up2", "simple-nature": "sn"}
 
-# Index of the writer's proposal in drafts/<book>_unanswerable.jsonl -> edited text or None.
+# Index (0-based) of the writer's proposals in drafts/<book>_sonnet_unanswerable.jsonl: the
+# first 10 whose topic is absent from the book. Left out: Vol. 2 #0 (electric eel; "eels"
+# occurs in the book) and #6 (lithium-ion, mentioned on p.421); Simple Nature #5 (Meissner
+# effect; superconductors are discussed on p.736) and the proposals after the tenth.
 UNANSWERABLE = {
-    "university-physics-volume-2": {3: None, 4: None, 9: None, 13: None, 17: None, 19: None,
-                                    22: None, 26: None, 31: None},
-    "simple-nature": {0: None, 1: None, 3: None, 7: "What is the precise numerical value of "
-                      "the fine-structure constant?", 8: None, 9: None,
-                      19: "What is the specific time constant (in seconds) for the decay of "
-                      "cesium-137?", 26: None, 29: None},
+    "university-physics-volume-2": [1, 2, 3, 4, 5, 7, 8, 9, 10, 11],
+    "simple-nature": [0, 1, 2, 3, 4, 6, 7, 8, 9, 11],
 }
 
 
@@ -37,7 +36,7 @@ def checksum(questions: list) -> str:
 def build(book: str) -> list:
     review = json.loads((HERE / "review.json").read_text(encoding="utf-8"))[book]
     drafts = [json.loads(line) for line in
-              (HERE / "drafts" / f"{book}.jsonl").read_text(encoding="utf-8").splitlines()]
+              (HERE / "drafts" / f"{book}_sonnet.jsonl").read_text(encoding="utf-8").splitlines()]
     questions = []
     for row in sorted(drafts, key=lambda r: r["draw_order"]):
         if row["draft"].get("skip"):
@@ -49,13 +48,13 @@ def build(book: str) -> list:
                           "question": r["question"] or row["draft"]["question"],
                           "key_facts": r["key_facts"], "evidence_pages": r["evidence_pages"],
                           "review": "edited" if r["question"] else "kept"})
-    proposals = [json.loads(line) for line in (HERE / "drafts" / f"{book}_unanswerable.jsonl")
+    proposals = [json.loads(line) for line in
+                 (HERE / "drafts" / f"{book}_sonnet_unanswerable.jsonl")
                  .read_text(encoding="utf-8").splitlines()]
-    for index, edited in UNANSWERABLE[book].items():
-        questions.append({"type": "unanswerable",
-                          "question": edited or proposals[index]["draft"]["question"],
+    for index in UNANSWERABLE[book]:
+        questions.append({"type": "unanswerable", "question": proposals[index]["question"],
                           "key_facts": [], "evidence_pages": [], "unanswerable": True,
-                          "review": "edited" if edited else "kept"})
+                          "review": "kept"})
     return questions
 
 

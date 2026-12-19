@@ -1,4 +1,8 @@
-"""Have another model (not Claude, not the answer model's family) write the test questions.
+"""Draft questions with a local model (gemma4:e4b).
+
+Used for the second development set (eval/dev_up1). It also wrote the first version of the
+test set, which was replaced by one written by Claude Sonnet before it was run (see
+README.md); that version's drafts are in the git history.
 
 For each drawn page, in draw order, the writer sees a picture of the page and its extracted
 text and writes one question that the page answers, with the required facts copied from the
