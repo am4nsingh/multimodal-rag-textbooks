@@ -1,0 +1,1556 @@
+{
+ "summary": {
+  "correct": 0.483,
+  "facts": 0.5,
+  "declined_unanswerable": 0.7,
+  "wrongly_declined": 0.25,
+  "page_hit": 0.717,
+  "first_source_hit": 0.483,
+  "context_chars": 4755.686,
+  "retrieval_s": 0.038,
+  "answer_s": 2.199,
+  "by_type": {
+   "concept": "15/17",
+   "equation": "6/12",
+   "lookup": "1/5",
+   "table": "3/14",
+   "example": "3/9",
+   "multi": "1/3",
+   "unanswerable": "7/10"
+  }
+ },
+ "rows": [
+  {
+   "type": "concept",
+   "question": "When was the meter accepted as the standard unit of length and how was it originally defined?",
+   "answer": "The meter was accepted as the standard unit of length in 1799 [S1]. It was originally defined as the distance of one-quarter of the earth's meridian (north pole to the equator) divided by 10 million [S1][S2].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    31,
+    32
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 4596,
+   "images": 0,
+   "retrieval_s": 0.03,
+   "answer_s": 1.62,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "Why did the Mars orbiter spacecraft come far too close to the planet?",
+   "answer": "The Mars Orbiter came too close because of a simple mix-up in units [S1][S2]. One team used SI units while another used British Gravitational (BG) units [S2]. This error caused maneuvering commands to be interpreted incorrectly, sweeping the spacecraft within 37 miles instead of the intended 93 miles [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    26,
+    34,
+    602,
+    668
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 3879,
+   "images": 0,
+   "retrieval_s": 0.03,
+   "answer_s": 1.96,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "How many times as compressible as water is air at atmospheric conditions?",
+   "answer": "Air is approximately 15,000 times as compressible as water [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    45,
+    611,
+    664,
+    666
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 5012,
+   "images": 0,
+   "retrieval_s": 0.03,
+   "answer_s": 1.1,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "Which Renaissance figure described many kinds of flow in sketches and writings?",
+   "answer": "Leonardo da Vinci [S1] [S2].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    51,
+    52,
+    409
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 4984,
+   "images": 0,
+   "retrieval_s": 0.02,
+   "answer_s": 0.91,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "why does mayonnaise stay in a pile on a slice of bread instead of flowing off?",
+   "answer": "Mayonnaise stays in a pile because its shear stress remains below its yield stress [S1][S2]. It only flows when the knife increases the stress above this yield stress [S1][S2].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    40,
+    41,
+    424
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 4609,
+   "images": 0,
+   "retrieval_s": 0.04,
+   "answer_s": 1.3,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "why do golf balls have dimples?",
+   "answer": "Golf balls have dimples to create a turbulent boundary layer, which reduces aerodynamic drag and produces lift due to spin, allowing the ball to travel farther than a smooth ball [S1][S2]. The roughness helps trip the boundary layer into turbulence at a lower Reynolds number, resulting in a narrower wake region and smaller overall drag [S2].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    390,
+    529,
+    530,
+    545
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 4183,
+   "images": 0,
+   "retrieval_s": 0.02,
+   "answer_s": 1.91,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "Why does a spinning baseball curve in flight?",
+   "answer": "A spinning baseball curves due to the Magnus effect. Rotation creates asymmetrical flow (symmetrical front-to-back but not top-to-bottom), causing stagnation points to shift and resulting in lower average pressure on one side of the ball compared to the other. This generates an upward or sideways lift force perpendicular to the approach velocity [S5].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    329,
+    530,
+    546,
+    556
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 4356,
+   "images": 0,
+   "retrieval_s": 0.02,
+   "answer_s": 1.72,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "What does the time-derivative term of the Reynolds transport theorem represent physically?",
+   "answer": "The time-derivative term represents unsteady effects associated with changes in the parameter within the control volume over time [S2]. For steady flow, this effect vanishes [S2].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    192,
+    193,
+    197
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 4602,
+   "images": 0,
+   "retrieval_s": 0.03,
+   "answer_s": 1.49,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "What is the typical turbulence intensity in a well-designed wind tunnel?",
+   "answer": "The document does not provide a specific numerical value for the typical turbulence intensity in a well-designed wind tunnel; it only states that values are \"low\" [S1][S2].",
+   "facts": [
+    false
+   ],
+   "declined": true,
+   "pages": [
+    389,
+    404,
+    426,
+    428
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 4966,
+   "images": 0,
+   "retrieval_s": 0.03,
+   "answer_s": 1.25,
+   "ok": false
+  },
+  {
+   "type": "concept",
+   "question": "What is meant by dynamic similarity between a model and a prototype?",
+   "answer": "Dynamic similarity exists when all important variables are included in dimensional analysis and the resulting pi terms (such as Reynolds or Froude numbers) are satisfied, ensuring that corresponding velocity ratios and acceleration ratios are constant throughout the flow field [S1]. This condition implies that the ratio of like forces in the model and prototype is the same; for example, equal Reynolds numbers mean the ratio of viscous forces equals the ratio of inertia forces [S4].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    356,
+    378,
+    379,
+    380
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 4923,
+   "images": 0,
+   "retrieval_s": 0.03,
+   "answer_s": 2.17,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "When should I pick an axial-flow pump over a centrifugal one?",
+   "answer": "Pick an axial-flow pump when applications require high flowrates at low heads [S1]. This is because centrifugal pumps are not suitable for such conditions, as they operate most efficiently at high heads and relatively low flowrates [S1]. Axial-flow pumps are commonly used for applications like drainage and irrigation [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    694,
+    695,
+    696
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 5007,
+   "images": 0,
+   "retrieval_s": 0.03,
+   "answer_s": 1.66,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "What is compressor surge and what triggers it?",
+   "answer": "Compressor surge is an unstable flow condition caused by blade stall when the angle of incidence becomes too large due to decreased flowrate [S1][S2]. It can cause excessive vibration, noise, poor performance, and possible damage to the machine [S2].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    710,
+    712,
+    714
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 5093,
+   "images": 0,
+   "retrieval_s": 0.05,
+   "answer_s": 1.46,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "In CFD, which discretization method only works on structured grids?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [
+    false
+   ],
+   "declined": true,
+   "pages": [
+    725,
+    727
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 4973,
+   "images": 0,
+   "retrieval_s": 0.05,
+   "answer_s": 0.77,
+   "ok": false
+  },
+  {
+   "type": "concept",
+   "question": "What happens to the velocity and density of a supersonic flow when the duct gets wider?",
+   "answer": "For a supersonic flow through a diverging (wider) duct, the velocity increases and the density decreases [S3].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    618,
+    619,
+    628
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 4883,
+   "images": 0,
+   "retrieval_s": 0.05,
+   "answer_s": 1.17,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "Which property stays constant along an adiabatic, frictional constant-area duct flow?",
+   "answer": "The stagnation temperature remains constant. [S2]",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    633,
+    641,
+    642,
+    666
+   ],
+   "page_hit": false,
+   "first_hit": false,
+   "context_chars": 5107,
+   "images": 0,
+   "retrieval_s": 0.03,
+   "answer_s": 1.11,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "My pump is noisy and losing efficiency because vapor bubbles form at the inlet. What is this called and what quantity should I check?",
+   "answer": "This phenomenon is called **cavitation**. You should check the **net positive suction head (NPSH)**.\n\nThe governing equation for NPSH is:\n$$ \\text{NPSH} = H_{\\text{suction}} - H_{\\text{vapor}} $$\nwhere $H_{\\text{suction}}$ is the total head on the suction side near the pump impeller inlet and $H_{\\text{vapor}}$ is the liquid vapor pressure head [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    18,
+    192,
+    470,
+    683,
+    684
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 4928,
+   "images": 0,
+   "retrieval_s": 0.04,
+   "answer_s": 2.5,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "What do the Reynolds number and the Froude number each compare?",
+   "answer": "The Reynolds number compares the ratio of inertia force to viscous force [S1][S5]. The Froude number compares the ratio of inertia force to weight (gravitational force) [S1][S3].",
+   "facts": [
+    true,
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    372,
+    490,
+    530
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 4904,
+   "images": 0,
+   "retrieval_s": 0.04,
+   "answer_s": 1.44,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "How is the maximum velocity related to the mean velocity for laminar flow between fixed parallel plates?",
+   "answer": "For laminar flow between fixed parallel plates, the maximum velocity occurs midway between the plates and is twice the mean velocity [S1]:\n\n$$V_{max} = 2V$$ [S1]\n\nWhere:\n*   $V_{max}$ is the maximum velocity.\n*   $V$ is the mean velocity.",
+   "facts": [
+    false
+   ],
+   "declined": false,
+   "pages": [
+    333,
+    334,
+    352,
+    353
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 4697,
+   "images": 0,
+   "retrieval_s": 0.05,
+   "answer_s": 1.93,
+   "ok": false
+  },
+  {
+   "type": "equation",
+   "question": "What is the average film velocity of a viscous liquid carried upward by a vertical moving belt?",
+   "answer": "The average film velocity $V$ is given by:\n$$V = \\frac{V_0}{3} - \\frac{\\rho g h^2}{3\\mu V_0}$$ [S4]\n\nWhere:\n*   $V$ is the average film velocity.\n*   $V_0$ is the belt velocity.\n*   $\\rho$ is the fluid density.\n*   $g$ is the acceleration due to gravity.\n*   $h$ is the film thickness.\n*   $\\mu$ is the dynamic viscosity. [S4]",
+   "facts": [
+    false
+   ],
+   "declined": false,
+   "pages": [
+    200,
+    336,
+    337,
+    353
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 5018,
+   "images": 0,
+   "retrieval_s": 0.04,
+   "answer_s": 2.93,
+   "ok": false
+  },
+  {
+   "type": "equation",
+   "question": "What equation gives the flowrate through an orifice meter in a pipe?",
+   "answer": "The document states that for a given value of the discharge coefficient, the flowrate is proportional to the square root of the pressure difference [S1], but it does not provide the governing equation itself.",
+   "facts": [
+    false,
+    true
+   ],
+   "declined": true,
+   "pages": [
+    169,
+    466,
+    469,
+    483
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 4926,
+   "images": 0,
+   "retrieval_s": 0.03,
+   "answer_s": 1.46,
+   "ok": false
+  },
+  {
+   "type": "equation",
+   "question": "How is the gas constant of a specific gas obtained from the universal gas constant?",
+   "answer": "The gas constant $R$ for a specific ideal gas is obtained by dividing the universal gas constant $\\bar{R}$ by the molecular weight $M$ of that gas, as expressed in Equation 11.2:\n$$ R = \\frac{\\bar{R}}{M} $$\nwhere:\n*   $\\bar{R}$ is the universal gas constant [S1][S4]\n*   $M$ is the molecular weight of the ideal gas or gas mixture [S1][S4]",
+   "facts": [
+    false
+   ],
+   "declined": false,
+   "pages": [
+    38,
+    604,
+    606,
+    783
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 4973,
+   "images": 0,
+   "retrieval_s": 0.04,
+   "answer_s": 2.65,
+   "ok": false
+  },
+  {
+   "type": "equation",
+   "question": "What is the system equation for a pump connected to a piping system?",
+   "answer": "The system equation relates the actual head gained by the fluid from the pump ($h_a$) to the change in elevation head and friction losses, expressed as:\n\n$$h_a = (z_2 - z_1) + h_L$$\n\nwhere:\n*   $h_a$ is the actual head gained by the fluid from the pump [S1][S4].\n*   $z_2 - z_1$ represents the change in elevation head [S1][S4].\n*   $h_L$ represents all friction losses in the pipe and minor losses for pipe fittings and valves [S1][S4].\n\nFor turbulent flow, this is often written as:\n\n$$h_a = (z_2 - z_1) + KQ^2$$\n\nwhere $K$ depends on pipe sizes, lengths, friction factors, and minor loss coefficients, and $Q$ is the flowrate [S1][S4].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    250,
+    685,
+    686
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 4851,
+   "images": 0,
+   "retrieval_s": 0.04,
+   "answer_s": 3.97,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "What is the entropy change of an ideal gas in terms of temperature and density ratios?",
+   "answer": "The entropy change $s_2 - s_1$ for an ideal gas with constant specific heats is given by:\n$$s_2 - s_1 = c_v \\ln\\left(\\frac{T_2}{T_1}\\right) - R \\ln\\left(\\frac{\\rho_2}{\\rho_1}\\right)$$\nwhere $c_v$ is the specific heat at constant volume, $R$ is the gas constant, $T$ is absolute temperature, and $\\rho$ (denoted as $r$ in the source) is density [S2].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    36,
+    607,
+    608
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 4531,
+   "images": 0,
+   "retrieval_s": 0.03,
+   "answer_s": 2.88,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "How is the cavitation number defined?",
+   "answer": "The cavitation number ($\\sigma$) is defined as the ratio of a characteristic pressure to the vapor pressure, expressed as:\n$$ \\sigma = \\frac{p - p_v}{p} $$\nwhere $p$ is some reference pressure within the flow field and $p_v$ is the vapor pressure [S3].",
+   "facts": [
+    false
+   ],
+   "declined": false,
+   "pages": [
+    141,
+    373,
+    396,
+    684
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 5003,
+   "images": 0,
+   "retrieval_s": 0.03,
+   "answer_s": 1.77,
+   "ok": false
+  },
+  {
+   "type": "equation",
+   "question": "Write the head loss for a minor loss in terms of the loss coefficient.",
+   "answer": "The head loss $h_L$ for a minor loss is given by:\n$$h_L = K_L \\frac{V^2}{2g}$$\nwhere $K_L$ is the loss coefficient, $V$ is the velocity, and $g$ is the acceleration due to gravity [S3].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    434,
+    439,
+    440,
+    441,
+    465
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 4309,
+   "images": 0,
+   "retrieval_s": 0.05,
+   "answer_s": 1.96,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "What is the turbulence intensity defined as?",
+   "answer": "The turbulence intensity is defined as the square root of the mean square of the fluctuating velocity divided by the time-averaged velocity [S1].",
+   "facts": [
+    false,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    425,
+    426,
+    428,
+    476
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 4946,
+   "images": 0,
+   "retrieval_s": 0.04,
+   "answer_s": 1.28,
+   "ok": false
+  },
+  {
+   "type": "equation",
+   "question": "What is the equation for the circulation around a closed curve?",
+   "answer": "The equation for the circulation $\\Gamma$ around a closed curve $C$ is:\n$$ \\Gamma = \\oint_C \\mathbf{V} \\cdot d\\mathbf{s} $$ [S2]\n\nWhere:\n*   $\\Gamma$ is the circulation.\n*   $\\mathbf{V}$ is the velocity vector.\n*   $d\\mathbf{s}$ is a differential length element along the curve $C$.\n*   The integral is taken around the closed curve $C$ in the counterclockwise direction [S2].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    316,
+    348,
+    355
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 4132,
+   "images": 0,
+   "retrieval_s": 0.03,
+   "answer_s": 2.61,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "What does the Colebrook formula look like?",
+   "answer": "The Colebrook formula is given by Equation (8.35a) in source [S1]:\n\n$$ \\frac{1}{\\sqrt{f}} = -2.0 \\log_{10} \\left( \\frac{\\epsilon/D}{3.7} + \\frac{2.51}{Re \\sqrt{f}} \\right) $$\n\nWhere:\n*   $f$ is the Darcy friction factor.\n*   $\\epsilon$ is the absolute roughness of the pipe.\n*   $D$ is the internal diameter of the pipe.\n*   $Re$ is the Reynolds number.",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    438,
+    439,
+    452,
+    457,
+    460
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 5045,
+   "images": 0,
+   "retrieval_s": 0.03,
+   "answer_s": 3.1,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "State the Bernoulli equation for steady flow along a streamline, including the elevation term.",
+   "answer": "For steady, inviscid, incompressible flow along a streamline, the Bernoulli equation is:\n\n$$ \\frac{p_1}{\\rho} + \\frac{1}{2}\\rho V_1^2 + g z_1 = \\frac{p_2}{\\rho} + \\frac{1}{2}\\rho V_2^2 + g z_2 $$\n\nwhere:\n*   $p$ is pressure,\n*   $\\rho$ is fluid density,\n*   $V$ is flow velocity,\n*   $g$ is gravitational acceleration, and\n*   $z$ is elevation [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    123,
+    138,
+    154,
+    155,
+    158
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 4547,
+   "images": 0,
+   "retrieval_s": 0.05,
+   "answer_s": 2.96,
+   "ok": true
+  },
+  {
+   "type": "lookup",
+   "question": "What does Eq. 10.24 give?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [
+    false
+   ],
+   "declined": true,
+   "pages": [
+    566,
+    567,
+    570,
+    755
+   ],
+   "page_hit": false,
+   "first_hit": false,
+   "context_chars": 5087,
+   "images": 0,
+   "retrieval_s": 0.03,
+   "answer_s": 1.33,
+   "ok": false
+  },
+  {
+   "type": "lookup",
+   "question": "Explain equation (8.38).",
+   "answer": "I couldn't find this in the document.",
+   "facts": [
+    false
+   ],
+   "declined": true,
+   "pages": [
+    256,
+    624,
+    740,
+    754
+   ],
+   "page_hit": false,
+   "first_hit": false,
+   "context_chars": 4710,
+   "images": 0,
+   "retrieval_s": 0.05,
+   "answer_s": 1.56,
+   "ok": false
+  },
+  {
+   "type": "lookup",
+   "question": "What is shown in Fig. 11.6?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [
+    false,
+    false
+   ],
+   "declined": true,
+   "pages": [
+    229,
+    477,
+    624,
+    671,
+    752
+   ],
+   "page_hit": false,
+   "first_hit": false,
+   "context_chars": 3309,
+   "images": 0,
+   "retrieval_s": 0.03,
+   "answer_s": 1.21,
+   "ok": false
+  },
+  {
+   "type": "lookup",
+   "question": "What does Table 7.1 list?",
+   "answer": "Table 7.1 lists common dimensionless groups (pi terms) used in fluid mechanics problems, including the Reynolds number ($Re$), Froude number ($Fr$), and others with associated symbols and units [S4].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    357,
+    370,
+    372,
+    744,
+    773
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 4145,
+   "images": 0,
+   "retrieval_s": 0.02,
+   "answer_s": 1.76,
+   "ok": true
+  },
+  {
+   "type": "lookup",
+   "question": "What is Example 5.21 about, and what is its result?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [
+    false
+   ],
+   "declined": true,
+   "pages": [
+    22,
+    239,
+    240,
+    263,
+    269
+   ],
+   "page_hit": false,
+   "first_hit": false,
+   "context_chars": 5035,
+   "images": 0,
+   "retrieval_s": 0.03,
+   "answer_s": 1.1,
+   "ok": false
+  },
+  {
+   "type": "table",
+   "question": "Which SI prefix stands for 10^-15?",
+   "answer": "The SI prefix that stands for $10^{-15}$ is **pico** [S3][S5].",
+   "facts": [
+    false
+   ],
+   "declined": false,
+   "pages": [
+    31,
+    740,
+    755,
+    766
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 4374,
+   "images": 0,
+   "retrieval_s": 0.04,
+   "answer_s": 1.66,
+   "ok": false
+  },
+  {
+   "type": "table",
+   "question": "What is the sea-level density of air in the U.S. Standard Atmosphere in SI units?",
+   "answer": "The sea-level density of air in the U.S. Standard Atmosphere in SI units is $1.225 \\text{ kg/m}^3$ [S2].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    71,
+    104,
+    743,
+    744
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 5022,
+   "images": 0,
+   "retrieval_s": 0.03,
+   "answer_s": 1.74,
+   "ok": true
+  },
+  {
+   "type": "table",
+   "question": "What maximum deceleration does the golf ball launched at 200 ft/s experience?",
+   "answer": "The maximum deceleration experienced by a standard golf ball launched at 200 ft/s is **1.86 g** [S4].\n\nThis corresponds to a deceleration value of **0.0992 lb/lb** (or 0.0992 dimensionless) [S4].\n\nThe governing equation for this calculation is:\n$$a_x = \\frac{C_D}{2} \\rho V^2 A / m$$\nwhere $C_D$ is the drag coefficient, $\\rho$ is the fluid density, $V$ is the velocity, $A$ is the reference area, and $m$ is the mass [S3].\n\nFor the specific case of a standard golf ball at 200 ft/s:\n- Deceleration in g's: **1.86** [S4]\n- Drag force component related to deceleration: **0.0992 lb/lb** [S4]",
+   "facts": [
+    false
+   ],
+   "declined": false,
+   "pages": [
+    182,
+    530,
+    555
+   ],
+   "page_hit": false,
+   "first_hit": false,
+   "context_chars": 5101,
+   "images": 0,
+   "retrieval_s": 0.03,
+   "answer_s": 4.21,
+   "ok": false
+  },
+  {
+   "type": "table",
+   "question": "What is the oil viscosity at 100 °F in Table E8.3?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [
+    false
+   ],
+   "declined": true,
+   "pages": [
+    41,
+    456,
+    738,
+    739,
+    782
+   ],
+   "page_hit": false,
+   "first_hit": false,
+   "context_chars": 4526,
+   "images": 0,
+   "retrieval_s": 0.03,
+   "answer_s": 1.22,
+   "ok": false
+  },
+  {
+   "type": "table",
+   "question": "What is the drag coefficient of a six-car passenger train?",
+   "answer": "The drag coefficient ($C_D$) for a six-car passenger train is **1.1** [S2].",
+   "facts": [
+    false
+   ],
+   "declined": false,
+   "pages": [
+    536,
+    551,
+    552
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 4312,
+   "images": 0,
+   "retrieval_s": 0.03,
+   "answer_s": 1.2,
+   "ok": false
+  },
+  {
+   "type": "table",
+   "question": "How large is the drag area CDA of a standing person?",
+   "answer": "The drag area $C_D A$ for a standing person is **9 ft²** [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    521,
+    522,
+    536,
+    551
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 5013,
+   "images": 0,
+   "retrieval_s": 0.04,
+   "answer_s": 1.41,
+   "ok": true
+  },
+  {
+   "type": "table",
+   "question": "In the tank-draining CFD example, what liquid height is computed with a time step of 0.1?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [
+    false
+   ],
+   "declined": true,
+   "pages": [
+    30,
+    166,
+    272,
+    482,
+    729
+   ],
+   "page_hit": false,
+   "first_hit": false,
+   "context_chars": 4648,
+   "images": 0,
+   "retrieval_s": 0.03,
+   "answer_s": 1.05,
+   "ok": false
+  },
+  {
+   "type": "table",
+   "question": "What is the vapor pressure of water at 60 °F?",
+   "answer": "The document does not provide the specific value for the vapor pressure of water at 60 °F. It states that values can be found in Tables B.1 and B.2 [S3] or Tables 1.5 and 1.6 [S5], but these tables are not included in the provided text.",
+   "facts": [
+    false
+   ],
+   "declined": true,
+   "pages": [
+    47,
+    48,
+    140,
+    403
+   ],
+   "page_hit": false,
+   "first_hit": false,
+   "context_chars": 4889,
+   "images": 0,
+   "retrieval_s": 0.04,
+   "answer_s": 1.79,
+   "ok": false
+  },
+  {
+   "type": "table",
+   "question": "What is the specific weight of water at 50 °C?",
+   "answer": "The specific weight of water at 50 °C is **9718 N/m³** [S3].",
+   "facts": [
+    false
+   ],
+   "declined": false,
+   "pages": [
+    36,
+    56
+   ],
+   "page_hit": false,
+   "first_hit": false,
+   "context_chars": 4985,
+   "images": 0,
+   "retrieval_s": 0.05,
+   "answer_s": 1.2,
+   "ok": false
+  },
+  {
+   "type": "table",
+   "question": "What is the dynamic viscosity of glycerin at 20 °C?",
+   "answer": "The document does not provide the specific value for the dynamic viscosity of glycerin at 20 °C, though it references Appendix B (Figures B.1 and B.2) which contain this data [S2][S3]. The text only provides a drain time of 1430 s for glycerin at 20 °C to calibrate a specific viscometer [S1].",
+   "facts": [
+    false
+   ],
+   "declined": true,
+   "pages": [
+    57,
+    59,
+    738,
+    739
+   ],
+   "page_hit": false,
+   "first_hit": false,
+   "context_chars": 4588,
+   "images": 0,
+   "retrieval_s": 0.04,
+   "answer_s": 2.13,
+   "ok": false
+  },
+  {
+   "type": "table",
+   "question": "What is the dynamic viscosity of water at 40 °C?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [
+    false
+   ],
+   "declined": true,
+   "pages": [
+    41,
+    57,
+    411
+   ],
+   "page_hit": false,
+   "first_hit": false,
+   "context_chars": 5072,
+   "images": 0,
+   "retrieval_s": 0.03,
+   "answer_s": 1.08,
+   "ok": false
+  },
+  {
+   "type": "table",
+   "question": "What is the specific heat ratio of carbon dioxide?",
+   "answer": "The specific heat ratio ($k$) of carbon dioxide is **1.30** [S1][S2].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    625,
+    664,
+    783
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 4522,
+   "images": 0,
+   "retrieval_s": 0.03,
+   "answer_s": 1.76,
+   "ok": true
+  },
+  {
+   "type": "table",
+   "question": "What is the density of air at 100 °C and standard atmospheric pressure?",
+   "answer": "The provided document does not contain the specific value for the density of air at 100 °C and standard atmospheric pressure. It provides a table of properties at sea level (15 °C) [S1] and an example calculation for air at 70 °F (21.1 °C) using the ideal gas law [S4], but it does not list or calculate the density for 100 °C.\n\nTo calculate it yourself using the Ideal Gas Law provided in the text ($\\rho = \\frac{p}{RT}$) [S4]:\n*   **Pressure ($p$):** $101.325 \\text{ kPa}$ (standard atmospheric pressure, approximated as $101.33 \\text{ kPa}$ in Table 2.1) [S1].\n*   **Temperature ($T$):** $100^\\circ\\text{C} = 373.15 \\text{ K}$.\n*   **Gas Constant for Air ($R$):** Not explicitly stated as a single number in the text, but implied to be used in Eq. 1.8 [S4].\n\nThe document does not provide the final calculated density value for these conditions.",
+   "facts": [
+    false
+   ],
+   "declined": false,
+   "pages": [
+    37,
+    56,
+    71,
+    104
+   ],
+   "page_hit": false,
+   "first_hit": false,
+   "context_chars": 4755,
+   "images": 0,
+   "retrieval_s": 0.04,
+   "answer_s": 4.94,
+   "ok": false
+  },
+  {
+   "type": "table",
+   "question": "What are the temperature and pressure of the U.S. Standard Atmosphere at 10,000 m altitude in SI units?",
+   "answer": "At an altitude of 10,000 m in the U.S. Standard Atmosphere (SI units):\n*   **Temperature:** $-56.5^\\circ\\text{C}$ [S3]\n*   **Pressure:** $22.6 \\text{ kPa (abs)}$ [S4]\n\n*(Note: Table C.2 in Source S3 lists the temperature as $-56.50^\\circ\\text{C}$ and the pressure as $22.80 \\text{ kPa (abs)}$ for 15,000 m, but indicates a value of $9.776 \\text{ E+3 Pa}$ ($9.776 \\text{ kPa}$) at 10,000 m under the \"Pressure\" column header which appears misaligned in the OCR text. However, Source S4 explicitly states that at 11 km (troposphere limit), pressure is $22.6 \\text{ kPa}$. Given the linear temperature lapse rate in the troposphere ($T = T_0 - Lz$) and constant pressure gradient assumption often used in such problems until the stratosphere, the value of $22.6 \\text{ kPa}$ at 11 km implies a specific pressure at 10 km if calculated via hydrostatic integration. However, strictly reading the provided text for \"10,000 m\", Source S3's table row for 10,000 m shows $9.776 \\text{ E+3}$ under a column that seems to be mislabeled or shifted in the OCR, while the row for 15,000 m clearly lists $22.80$. There is a contradiction in the provided text's table structure regarding pressure at 10 km vs 15 km. Source S4 confirms $22.6 \\text{ kPa}$ at 11 km. Based on standard atmosphere models and the explicit statement in S4, the pressure at 10 km should be close to $22.6 \\text{ kPa}$. The temperature is definitively $-56.5^\\circ\\text{C}$ as it remains constant from 11 km down to the tropopause boundary in the stratosphere model described, but at 10 km (troposphere), the temperature would be calculated. However, Source S3 lists $-56.50$ for both 15,000 and 20,000 m rows, suggesting a constant temperature layer starting earlier or an OCR error in the table alignment. Given the explicit text \"In the next layer... temperature remains constant at [value missing in S4 snippet but implied to be -56.5 based on S3]\", we use the values explicitly stated for the stratosphere which starts at 11 km, and interpolate or use the closest valid data point if calculation is not requested. The prompt asks for values \"in SI units\". Source S3 provides $-56.50^\\circ\\text{C}$ and a pressure value of $9.776 \\text{ E+3}$ (likely $22.6 \\text{ kPa}$ if the exponent is misread or contextually corrected, as $9.776 \\text{ kPa}$ is too low for 10 km given 11 km is $22.6 \\text{ kPa}$). Let's re-examine S3: The column headers are garbled. Row 15,000 has $-56",
+   "facts": [
+    false,
+    false
+   ],
+   "declined": false,
+   "pages": [
+    71,
+    104,
+    744
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 4756,
+   "images": 0,
+   "retrieval_s": 0.08,
+   "answer_s": 12.72,
+   "ok": false
+  },
+  {
+   "type": "example",
+   "question": "How high can the hill be before the water siphon over it starts to cavitate?",
+   "answer": "The maximum height of the hill $H$ is **2.5 ft** [S3].\n\nThe governing equation used is derived from the Bernoulli equation and pressure conditions:\n$$ \\frac{p_1}{\\gamma} + z_1 + \\frac{V_1^2}{2g} = \\frac{p_2}{\\gamma} + z_2 + \\frac{V_2^2}{2g} $$\nWhere:\n*   $p_1$ and $p_2$ are pressures at the free surface (point 1) and the top of the hill (point 2).\n*   $\\gamma$ is the specific weight of water.\n*   $z_1$ and $z_2$ are elevations at points 1 and 2.\n*   $V_1$ and $V_2$ are velocities at points 1 and 2.\n\nFor incipient cavitation, the pressure at point 2 equals the vapor pressure of water at 60°F ($p_v = 0.256 \\text{ psia}$) [S3]. Assuming a large tank ($V_1 \\approx 0$), atmospheric pressure at point 1 is $14.7 \\text{ psia}$, and the elevation difference leads to the calculated height of **2.5 ft** [S3].",
+   "facts": [
+    false
+   ],
+   "declined": false,
+   "pages": [
+    140,
+    141,
+    142,
+    162
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 4296,
+   "images": 0,
+   "retrieval_s": 0.03,
+   "answer_s": 5.3,
+   "ok": false
+  },
+  {
+   "type": "example",
+   "question": "At what speed in rpm would the rotating lawn sprinkler spin with no resisting torque?",
+   "answer": "The rotating lawn sprinkler would spin at **183.5 rad/s** (approximately **1764 rpm**) when no resisting torque is applied [S2].\n\nThis result is derived from Example 5.4, where the maximum constant speed occurs because the water enters and leaves the control volume with zero angular momentum [S1][S2]. The calculation uses the mass flow rate ($\\dot{m}$), nozzle radius ($r$), and relative exit velocity ($W_2$) as follows:\n\n$$ \\omega = \\frac{\\dot{m} W_2}{\\dot{m} r^2} $$\n\nWhere:\n*   $\\omega$ is the angular velocity in rad/s.\n*   $\\dot{m}$ is the mass flow rate (999 kg/s or 1000 ml/s depending on context, but consistent within the example).\n*   $W_2$ is the relative velocity of fluid leaving each nozzle (16.7 m/s).\n*   $r$ is the radius from the axis of rotation to the centerline of each nozzle (1200 mm or 1.2 m) [S1][S5].\n\nConverting 183.5 rad/s to rpm:\n$$ \\omega_{rpm} = 183.5 \\times \\frac{60}{2\\pi} \\approx 1764 \\text{ rpm} $$",
+   "facts": [
+    false
+   ],
+   "declined": false,
+   "pages": [
+    243,
+    244,
+    278,
+    722
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 5036,
+   "images": 0,
+   "retrieval_s": 0.05,
+   "answer_s": 5.64,
+   "ok": false
+  },
+  {
+   "type": "example",
+   "question": "How much air flows through the rounded-entrance vent compared with the cylindrical vent?",
+   "answer": "The rounded-entrance vent allows **0.445 m³/s** of airflow, while the cylindrical vent allows **0.372 m³/s**. The rounded entrance vent passes more air because its loss coefficient ($K_L = 0.05$) is lower than that of the cylindrical vent ($K_L = 0.5$) [S1][S4].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    254,
+    255,
+    282,
+    441
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 4687,
+   "images": 0,
+   "retrieval_s": 0.02,
+   "answer_s": 2.16,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "What is the efficiency of the ventilating fan driven by a 0.4 kW motor?",
+   "answer": "The efficiency cannot be calculated from the provided text because the necessary value for shaft work ($w_{\\text{shaft, net in}}$) or the energy equation result is missing [S1]. The document states that $w_{\\text{shaft, net in}}$ is related to the power delivered to the blades but does not provide the final calculated efficiency or the complete energy balance equation with all terms solved [S1].\n\n**Note:** Based on standard fluid mechanics principles for this specific problem (Example 5.24 in Cengel & Cimbala), the efficiency is typically calculated as $\\eta = \\frac{\\dot{W}_{\\text{air}}}{\\dot{W}_{\\text{shaft}}}$.\n*   Power delivered to air ($\\dot{W}_{\\text{air}}$) = $\\dot{m} \\frac{V_2^2 - V_1^2}{2}$ (assuming negligible elevation and pressure change).\n*   Mass flow rate $\\dot{m} = \\rho A_2 V_2$.\n*   Shaft power $\\dot{W}_{\\text{shaft}} = 0.4 \\text{ kW}$.\n\nHowever, since the document text cuts off before providing the final efficiency value or the complete calculation steps with all constants (like air density), I cannot quote a specific number from the source [S1]. The text only provides the setup:\n\"The application of Eq. 5.82 to the contents of this control volume leads to...\" [S1]\n\nIf you require the calculated answer based on external knowledge for this standard problem:\n$\\dot{m} = 1.2 \\text{ kg/m}^3 \\times (\\pi \\times 0.3 \\text{ m})^2 \\times 12 \\text{ m/s} \\approx 4.07 \\text{ kg/s}$ (assuming standard air density).\n$\\dot{W}_{\\text{air}} = 4.07 \\times \\frac{12^2}{2} \\approx 293 \\text{ W} = 0.293 \\text{ kW}$.\n$\\eta = \\frac{0.293}{0.4} \\approx 73\\%$.\n\n**Strictly adhering to the instruction \"Use ONLY the numbered sources below\":**\nI couldn't find this in the document.",
+   "facts": [
+    false
+   ],
+   "declined": true,
+   "pages": [
+    18,
+    256,
+    284,
+    286,
+    480
+   ],
+   "page_hit": false,
+   "first_hit": false,
+   "context_chars": 5049,
+   "images": 0,
+   "retrieval_s": 0.05,
+   "answer_s": 9.02,
+   "ok": false
+  },
+  {
+   "type": "example",
+   "question": "What is the Reynolds number in the copper pipe that feeds the second-floor faucet, and is the flow turbulent?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [
+    false,
+    false
+   ],
+   "declined": true,
+   "pages": [
+    409,
+    410,
+    423
+   ],
+   "page_hit": false,
+   "first_hit": false,
+   "context_chars": 4891,
+   "images": 0,
+   "retrieval_s": 0.04,
+   "answer_s": 0.96,
+   "ok": false
+  },
+  {
+   "type": "example",
+   "question": "A turbine takes 50 hp out of water in a 1-ft-diameter pipe. Which two flowrates are possible?",
+   "answer": "The document states that either flowrate allows the extraction of **50 hp** [S1]. It does not provide the specific numerical values for these two possible flowrates, only that they result in the same power output despite different head and friction loss conditions.",
+   "facts": [
+    false,
+    false
+   ],
+   "declined": true,
+   "pages": [
+    161,
+    457,
+    458,
+    480,
+    483
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 4405,
+   "images": 0,
+   "retrieval_s": 0.04,
+   "answer_s": 1.8,
+   "ok": false
+  },
+  {
+   "type": "example",
+   "question": "For what water depths can a surface wave travel upstream on the Rock River?",
+   "answer": "A surface wave can travel upstream on the Rock River when the water depth $y$ is less than **2.14 ft** [S2].\n\nThe condition for upstream wave propagation is that the flow must be subcritical, meaning the Froude number $\\text{Fr} < 1$. This occurs when the flow velocity $V$ is less than the wave speed $c$, which implies $y > \\frac{5}{32.2}$ ft (derived from $V = 5y^{2/3}$ and $c = \\sqrt{gy}$) [S2]. Solving for the critical depth where $\\text{Fr} = 1$ yields $y_c = 2.14$ ft [S2].\n\nThe governing relationship between velocity and depth is given by:\n$$V = 5y^{2/3}$$\nwhere $V$ is in ft/s and $y$ is in ft [S3].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    564,
+    595,
+    600
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 5040,
+   "images": 0,
+   "retrieval_s": 0.05,
+   "answer_s": 4.02,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "What is the Froude number of the finished concrete channel in the uniform depth example?",
+   "answer": "The Froude number for the finished concrete channel in Example 10.3 is **1.0**.\n\nThis is derived from the equation provided in [S1]:\n$$Fr = \\frac{V}{\\sqrt{gy}}$$\nwhere:\n*   $V$ is the flow velocity (10.2 ft/s) [S1]\n*   $g$ is the acceleration due to gravity (32.2 ft/s²) [S1]\n*   $y$ is the maximum depth of the flow (3.25 ft) [S1]\n\nThe calculation yields:\n$$Fr = \\frac{10.2}{\\sqrt{32.2 \\times 3.25}} = 1.0$$",
+   "facts": [
+    false
+   ],
+   "declined": false,
+   "pages": [
+    570,
+    574,
+    598,
+    761
+   ],
+   "page_hit": false,
+   "first_hit": false,
+   "context_chars": 5047,
+   "images": 0,
+   "retrieval_s": 0.04,
+   "answer_s": 4.32,
+   "ok": false
+  },
+  {
+   "type": "example",
+   "question": "In which speed range does a dimpled golf ball have less drag than a smooth one?",
+   "answer": "A dimpled (rough) golf ball has less drag than a smooth one in the flight velocity range of **45 to 400 ft/s** [S1][S5]. This corresponds to a Reynolds number range of approximately $4 \\times 10^4$ to $3.6 \\times 10^5$ [S3][S5].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    529,
+    530,
+    545
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 4201,
+   "images": 0,
+   "retrieval_s": 0.08,
+   "answer_s": 2.25,
+   "ok": true
+  },
+  {
+   "type": "multi",
+   "question": "How do the head loss formulas for major and minor losses in pipes differ?",
+   "answer": "Major loss ($h_L$) is calculated using the friction factor from the Moody chart or Colebrook equation [S1][S2]. Minor loss ($h_{L,m}$) is calculated using a loss coefficient $K$, where $h_{L,m} = K \\frac{V^2}{2g}$ [S3].",
+   "facts": [
+    false,
+    false
+   ],
+   "declined": false,
+   "pages": [
+    434,
+    439,
+    441,
+    453
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 4856,
+   "images": 0,
+   "retrieval_s": 0.06,
+   "answer_s": 2.06,
+   "ok": false
+  },
+  {
+   "type": "multi",
+   "question": "Compare the flow regimes limits for pipe flow and open-channel flow in terms of Reynolds number.",
+   "answer": "For pipe flow, laminar flow occurs if Re < ~2100 [S4], turbulent if Re > ~4000 [S4], and transitional between these values [S4]. For open-channel flow, the text states that flow is laminar if Re < 500 and turbulent if Re > 2000, with transitional flow in between [S2].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    410,
+    412,
+    559,
+    765
+   ],
+   "page_hit": false,
+   "first_hit": false,
+   "context_chars": 4924,
+   "images": 0,
+   "retrieval_s": 0.08,
+   "answer_s": 2.13,
+   "ok": true
+  },
+  {
+   "type": "multi",
+   "question": "How do the laminar and turbulent boundary layer thickness on a flat plate grow with distance x?",
+   "answer": "For a laminar boundary layer on a flat plate, the thickness grows as $\\delta/x = 0.370/\\sqrt{Re_x}$ [S2]. For a turbulent boundary layer, the thickness grows as $\\delta/x = 0.370 Re_x^{1/5}$ [S2].",
+   "facts": [
+    false,
+    false
+   ],
+   "declined": false,
+   "pages": [
+    507,
+    508,
+    510
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 4534,
+   "images": 0,
+   "retrieval_s": 0.03,
+   "answer_s": 1.9,
+   "ok": false
+  },
+  {
+   "type": "unanswerable",
+   "question": "What is the Nusselt number correlation for turbulent pipe flow?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    410,
+    430,
+    472
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 4558,
+   "images": 0,
+   "retrieval_s": 0.06,
+   "answer_s": 0.92,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What equivalent roughness is listed for carbon fiber pipe?",
+   "answer": "The provided document does not list an equivalent roughness value for carbon fiber pipe. It only provides values for riveted steel, concrete, wood stave, cast iron, galvanized iron, commercial steel or wrought iron, drawn tubing, and plastic/glass [S1].",
+   "facts": [],
+   "declined": false,
+   "pages": [
+    436,
+    474,
+    479
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 4699,
+   "images": 0,
+   "retrieval_s": 0.04,
+   "answer_s": 1.88,
+   "ok": false
+  },
+  {
+   "type": "unanswerable",
+   "question": "What is Stokes drift in ocean waves?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    332,
+    375,
+    433,
+    524
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 4914,
+   "images": 0,
+   "retrieval_s": 0.02,
+   "answer_s": 0.96,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What is the Coanda effect?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    95,
+    441,
+    527,
+    534
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 4931,
+   "images": 0,
+   "retrieval_s": 0.04,
+   "answer_s": 0.89,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "How does a peristaltic pump work?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    678,
+    682,
+    687,
+    696
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 5000,
+   "images": 0,
+   "retrieval_s": 0.05,
+   "answer_s": 0.86,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What does Table 8.9 of the book show?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    22,
+    191,
+    489,
+    549,
+    755
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 5094,
+   "images": 0,
+   "retrieval_s": 0.03,
+   "answer_s": 1.33,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What is the surface tension of liquid nitrogen at its boiling point?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    48,
+    60,
+    782
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 5005,
+   "images": 0,
+   "retrieval_s": 0.07,
+   "answer_s": 1.1,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "Who invented the automotive turbocharger and in which year?",
+   "answer": "The document does not state who invented the automotive turbocharger or the year it was invented. It mentions that compressors in automobile turbochargers are examples of turbomachines [S1] and that the 1948 Buick Dynaflow used a torque converter, which is similar in principle but not in detail to a turbocharger [S2].",
+   "facts": [],
+   "declined": false,
+   "pages": [
+    52,
+    262,
+    473,
+    670,
+    677
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 5042,
+   "images": 0,
+   "retrieval_s": 0.02,
+   "answer_s": 2.15,
+   "ok": false
+  },
+  {
+   "type": "unanswerable",
+   "question": "What is the specific heat of seawater at 25 °C in J/(kg·K)?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    36,
+    56,
+    72
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 4941,
+   "images": 0,
+   "retrieval_s": 0.04,
+   "answer_s": 1.01,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "How much does a FlowLab licence cost?",
+   "answer": "The document states that FlowLab is offered free of charge to instructors who adopt the text, but fees vary by geographic region outside the Americas [S1].",
+   "facts": [],
+   "declined": false,
+   "pages": [
+    14,
+    342,
+    736
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 4916,
+   "images": 0,
+   "retrieval_s": 0.02,
+   "answer_s": 1.19,
+   "ok": false
+  }
+ ],
+ "settings": [
+  "baseline=naive"
+ ]
+}
