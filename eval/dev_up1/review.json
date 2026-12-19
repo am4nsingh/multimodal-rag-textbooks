@@ -1,0 +1,2343 @@
+{
+ "77": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "12.7"
+   ],
+   [
+    "3.1"
+   ]
+  ],
+  "question": "Three displacement vectors in a plane have magnitudes A = 10.0 cm, B = 7.0 cm and C = 8.0 cm and direction angles 35°, -110° and 30° with the horizontal. What is their sum R = A + B + C in component form?",
+  "evidence_pages": [
+   77
+  ],
+  "reason": "writer's result (1.5i + 10.5j) was wrong and the angles were missing; the book's example gives R = (12.7i + 3.1j) cm"
+ },
+ "843": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "one-fourth",
+    "one fourth",
+    "quarter",
+    "λ/4",
+    "\\lambda/4"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   843
+  ],
+  "reason": ""
+ },
+ "850": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "2A cos",
+    "2Acos",
+    "2A\\cos",
+    "2 A \\cos"
+   ],
+   [
+    "f2-f1/2",
+    "f1-f2/2",
+    "Δf/2"
+   ]
+  ],
+  "question": "When two sound waves of the same amplitude A but slightly different frequencies f1 and f2 are superimposed, what is the resulting sound as a function of time at a point?",
+  "evidence_pages": [
+   850
+  ],
+  "reason": "writer's key used angular frequencies; book writes 2A cos(2π f_avg t) cos(2π |f2-f1|/2 t)"
+ },
+ "568": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "positive"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   568
+  ],
+  "reason": ""
+ },
+ "703": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "p2-p1/R",
+    "P2-P1/R",
+    "ΔP/R",
+    "Δp/R",
+    "\\Delta P/R",
+    "\\Delta p/R"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   703
+  ],
+  "reason": "book writes Q = (p2 - p1)/R"
+ },
+ "298": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "0.45"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   298
+  ],
+  "reason": ""
+ },
+ "300": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "44"
+   ]
+  ],
+  "question": "What is the terminal velocity of an 85-kg skydiver falling in a spread-eagle position with a cross-sectional area of 0.70 m², a drag coefficient of 1.0 and air density 1.21 kg/m³?",
+  "evidence_pages": [
+   300
+  ],
+  "reason": "writer's area (4.0 m²) and result (15.5 m/s) were wrong; book gives 44 m/s"
+ },
+ "175": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "233"
+   ]
+  ],
+  "question": "A fireworks shell is launched at 70.0 m/s at an angle of 75° above the horizontal. What maximum height does it reach?",
+  "evidence_pages": [
+   175
+  ],
+  "reason": "added the angle so the question stands alone"
+ },
+ "84": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "AB cos φ",
+    "AB cos θ",
+    "AB cos \\varphi",
+    "AB cos \\theta",
+    "AB cos \\phi"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   84
+  ],
+  "reason": "key from the definition A·B = AB cos φ"
+ },
+ "249": {
+  "decision": "reject",
+  "key_facts": [],
+  "question": null,
+  "evidence_pages": [],
+  "reason": "end-of-chapter conceptual question; the book prints no answer"
+ },
+ "346": {
+  "decision": "reject",
+  "key_facts": [],
+  "question": null,
+  "evidence_pages": [],
+  "reason": "homework problem; writer gave no result"
+ },
+ "804": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "μA^2",
+    "μ A^2",
+    "\\mu A^2",
+    "\\mu A^{2}",
+    "mu A^2"
+   ],
+   [
+    "A^2",
+    "A2"
+   ],
+   [
+    "ω^2",
+    "ω2",
+    "\\omega^2"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   804
+  ],
+  "reason": "key from P_ave = (1/2) μ A² ω² v"
+ },
+ "819": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "20 kHz",
+    "20kHz",
+    "20,000 Hz",
+    "20 000 Hz"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   819
+  ],
+  "reason": ""
+ },
+ "641": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "35.0"
+   ]
+  ],
+  "question": "Halley's comet has a period of 75.3 years and a perihelion distance of 0.586 AU. What is its aphelion distance?",
+  "evidence_pages": [
+   641,
+   642
+  ],
+  "reason": "writer's result (0.914 AU) was wrong; book gives 35.0 AU on p.642"
+ },
+ "272": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "3.20",
+    "3.2"
+   ]
+  ],
+  "question": "What is the average acceleration of a soccer player who starts from rest and reaches 8.00 m/s in 2.50 s?",
+  "evidence_pages": [
+   272,
+   273
+  ],
+  "reason": "result printed on p.273"
+ },
+ "770": {
+  "decision": "reject",
+  "key_facts": [],
+  "question": null,
+  "evidence_pages": [],
+  "reason": "the only key is the symbol x; nothing to check"
+ },
+ "138": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "50 m",
+    "50m"
+   ]
+  ],
+  "question": "A cheetah at rest sees a gazelle run past at a constant 10 m/s and at that instant accelerates at 4 m/s² to catch it. How far do they both travel before the cheetah catches the gazelle?",
+  "evidence_pages": [
+   137,
+   138
+  ],
+  "reason": "writer's result (100 m) was wrong; book gives 50 m"
+ },
+ "193": {
+  "decision": "reject",
+  "key_facts": [],
+  "question": null,
+  "evidence_pages": [],
+  "reason": "writer's answer is a restatement; no result in the draft"
+ },
+ "649": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "mass"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   649
+  ],
+  "reason": "key 'mass' (book: 'mass—or energy')"
+ },
+ "550": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "dL/dt",
+    "d\\vec{L}/dt",
+    "dL = τ dt",
+    "dL=τdt",
+    "d\\vec{L} = \\vec{\\tau} dt",
+    "d\\vec{L}=\\vec{\\tau}dt"
+   ]
+  ],
+  "question": "How does the torque on a spinning top change its angular momentum vector?",
+  "evidence_pages": [
+   550
+  ],
+  "reason": "writer's answer was garbled; book: dL = τ dt"
+ },
+ "42": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "15.2"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   42
+  ],
+  "reason": ""
+ },
+ "503": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "Iα",
+    "I\\alpha",
+    "I α"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   503
+  ],
+  "reason": ""
+ },
+ "647": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "accretion disk",
+    "accretion disc"
+   ],
+   [
+    "X-ray",
+    "x ray"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   647
+  ],
+  "reason": ""
+ },
+ "355": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "7 J",
+    "7J",
+    "7.0 J"
+   ]
+  ],
+  "question": "A particle moves along the x-axis under a force F = -ax² with a = 3 N/m². What is the change in its potential energy as it moves from x = 1 m to x = 2 m?",
+  "evidence_pages": [
+   355
+  ],
+  "reason": "writer's question and result (2.0 J) did not match the example; book gives ΔU = 7 J"
+ },
+ "241": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "real"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   241
+  ],
+  "reason": ""
+ },
+ "103": {
+  "decision": "reject",
+  "key_facts": [],
+  "question": null,
+  "evidence_pages": [],
+  "reason": "homework page"
+ },
+ "228": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "weight"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   228
+  ],
+  "reason": ""
+ },
+ "545": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "work"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   545
+  ],
+  "reason": ""
+ },
+ "240": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "-kx",
+    "- k x",
+    "-k x"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   240
+  ],
+  "reason": "key from Hooke's law F = -kx"
+ },
+ "834": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "85 dB",
+    "85dB",
+    "85-dB"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   834
+  ],
+  "reason": "dropped the second key, which the question states"
+ },
+ "726": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "A cos",
+    "Acos",
+    "A\\cos"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   726
+  ],
+  "reason": "book: x(t) = A cos(ωt + φ)"
+ },
+ "191": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "106"
+   ],
+   [
+    "41.2"
+   ]
+  ],
+  "question": "A car travels east at 80.0 km/h and a truck travels south at 70.0 km/h. What is the velocity of the car relative to the truck (magnitude and direction)?",
+  "evidence_pages": [
+   191,
+   192
+  ],
+  "reason": "writer's answer was wrong; book gives 106 km/h at 41.2° north of east"
+ },
+ "666": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "yield",
+    "flow",
+    "deform continuously",
+    "cannot resist",
+    "do not resist",
+    "can't resist"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   666
+  ],
+  "reason": ""
+ },
+ "289": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "0.13"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   289
+  ],
+  "reason": ""
+ },
+ "297": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "v^2",
+    "v2"
+   ],
+   [
+    "ρ",
+    "\\rho",
+    "rho"
+   ],
+   [
+    "1/2",
+    "/2",
+    "half"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   297
+  ],
+  "reason": "key from F_D = (1/2) C ρ A v²"
+ },
+ "17": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "60,000",
+    "60 000",
+    "60000"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   17
+  ],
+  "reason": ""
+ },
+ "65": {
+  "decision": "reject",
+  "key_facts": [],
+  "question": null,
+  "evidence_pages": [],
+  "reason": "the vectors are defined in an earlier figure; not standalone (writer also confused R with S)"
+ },
+ "392": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "mv",
+    "m v",
+    "m\\vec{v}",
+    "m \\vec{v}",
+    "product of"
+   ]
+  ],
+  "question": "How is the linear momentum of an object defined?",
+  "evidence_pages": [
+   392
+  ],
+  "reason": "writer's question contained the answer"
+ },
+ "213": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "equal",
+    "same magnitude"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   213
+  ],
+  "reason": ""
+ },
+ "803": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "power per unit area",
+    "power/area",
+    "P/A"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   803
+  ],
+  "reason": ""
+ },
+ "280": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "440"
+   ],
+   [
+    "290"
+   ]
+  ],
+  "question": "A 100-kg crate rests on a floor with a coefficient of static friction of 0.45 and a coefficient of kinetic friction of 0.30. What is the maximum static friction force, and the kinetic friction force once the crate moves?",
+  "evidence_pages": [
+   280
+  ],
+  "reason": "writer's values (441 N, 331 N) were wrong; book gives 440 N and 290 N"
+ },
+ "398": {
+  "decision": "reject",
+  "key_facts": [],
+  "question": null,
+  "evidence_pages": [],
+  "reason": "the force function is not given; not standalone"
+ },
+ "785": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "4πr^2",
+    "4\\pi r^2",
+    "4πr2",
+    "4 \\pi r^{2}"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   785
+  ],
+  "reason": ""
+ },
+ "194": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "tangential"
+   ],
+   [
+    "centripetal"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   194
+  ],
+  "reason": ""
+ },
+ "745": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "2π√(I/κ)",
+    "2\\pi\\sqrt{I/\\kappa}",
+    "2\\pi\\sqrt{\\frac{I}{\\kappa}}"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   745
+  ],
+  "reason": ""
+ },
+ "378": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "constant"
+   ],
+   [
+    "reduc",
+    "decreas",
+    "less energy",
+    "efficien"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   378
+  ],
+  "reason": ""
+ },
+ "188": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "3.44",
+    "3.4"
+   ]
+  ],
+  "question": "A particle moves in a circle of radius 2.0 m with speed v(t) = (4.0 - 6.0/t²) m/s. What is the magnitude of its total acceleration at t = 2.0 s?",
+  "evidence_pages": [
+   188
+  ],
+  "reason": "speed function added; writer's result (√10) was wrong; book gives 3.44 m/s²"
+ },
+ "134": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "105"
+   ]
+  ],
+  "question": "A car travelling at 30.0 m/s brakes on wet concrete with an acceleration of -5.00 m/s², and the driver's reaction time is 0.500 s. What is the total stopping distance?",
+  "evidence_pages": [
+   134,
+   135
+  ],
+  "reason": "givens added"
+ },
+ "112": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "3.75"
+   ]
+  ],
+  "question": "In the book's example of Jill delivering flyers for her yard sale, what total distance does she travel during her 58-minute trip?",
+  "evidence_pages": [
+   112,
+   113,
+   114
+  ],
+  "reason": "writer's result (7 km) was wrong; book gives 3.75 km on p.114"
+ },
+ "635": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "2.65"
+   ]
+  ],
+  "question": "A 9000-kg Soyuz vehicle is in a circular orbit 4.00 × 10^5 m above Earth's surface (Earth radius 6.36 × 10^6 m, mass 5.96 × 10^24 kg). What is its total energy in orbit?",
+  "evidence_pages": [
+   635
+  ],
+  "reason": "writer's value (-3.8 × 10^10 J) was wrong; book gives E = -2.65 × 10^11 J"
+ },
+ "479": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "a_c^2+a_t^2",
+    "a_c^2 + a_t^2",
+    "a_{\\mathrm{c}}^{2}+a_{\\mathrm{t}}^{2}",
+    "a_{c}^{2}+a_{t}^{2}"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   479
+  ],
+  "reason": ""
+ },
+ "358": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "0.72"
+   ],
+   [
+    "0.54"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   358
+  ],
+  "reason": "writer gave 0.54 J as the energy; book: 0.72 J, a 0.54-J increase"
+ },
+ "789": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "twice",
+    "double",
+    "two times"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   789
+  ],
+  "reason": ""
+ },
+ "363": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "rotation",
+    "path"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   363
+  ],
+  "reason": ""
+ },
+ "837": {
+  "decision": "reject",
+  "key_facts": [],
+  "question": null,
+  "evidence_pages": [],
+  "reason": "answer must be read off a graph (Figure 17.15)"
+ },
+ "779": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "√F_T/μ",
+    "\\sqrt{F_T/\\mu}",
+    "√(F_T/μ)",
+    "√(T/μ)",
+    "\\sqrt{T/\\mu}",
+    "sqrt(F_T/μ)",
+    "sqrt(T/μ)",
+    "\\sqrt{\\frac{F_T}{\\mu}}",
+    "\\sqrt{\\frac{T}{\\mu}}"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   779,
+   780
+  ],
+  "reason": "book: v = √(F_T/μ)"
+ },
+ "860": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "faster than the speed of light",
+    "faster than light",
+    "exceeds the speed of light",
+    "greater than the speed of light"
+   ],
+   [
+    "cone"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   860
+  ],
+  "reason": ""
+ },
+ "497": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "magnitude",
+    "larger the force",
+    "size of the force",
+    "strength"
+   ],
+   [
+    "distance",
+    "lever arm",
+    "farther"
+   ],
+   [
+    "angle",
+    "perpendicular"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   497
+  ],
+  "reason": ""
+ },
+ "533": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "sinθ-μkcosθ",
+    "sin θ - μ_k cos θ",
+    "\\sin\\theta-\\mu_k\\cos\\theta",
+    "sinθ-μcosθ",
+    "\\sin\\theta - \\mu_{k}\\cos\\theta"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   533
+  ],
+  "reason": "writer's result (g/2 sin θ) was wrong; book: a = g(sin θ - μk cos θ)"
+ },
+ "681": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "undiminished"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   681
+  ],
+  "reason": ""
+ },
+ "748": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "b/2m",
+    "b/(2m)"
+   ],
+   [
+    "ω_0^2",
+    "ω0^2",
+    "\\omega_0^2",
+    "k/m"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   748
+  ],
+  "reason": ""
+ },
+ "224": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "mg",
+    "m g"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   224
+  ],
+  "reason": ""
+ },
+ "784": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "201.59",
+    "201.6",
+    "202",
+    "201"
+   ]
+  ],
+  "question": "A 2.00-m string of mass 0.070 kg is under a tension of 90.00 N and is driven by a vibrator at angular frequency 376.80 rad/s with amplitude 0.040 m. What time-averaged power is supplied to the wave?",
+  "evidence_pages": [
+   784,
+   785
+  ],
+  "reason": "givens added; writer's result (39.8 W) was wrong; book gives 201.59 W"
+ },
+ "540": {
+  "decision": "reject",
+  "key_facts": [],
+  "question": null,
+  "evidence_pages": [],
+  "reason": "writer's answer restates the method; no result"
+ },
+ "480": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "245.1"
+   ]
+  ],
+  "question": "A centrifuge of radius 20 cm slows from 10,000 rpm to rest in 30 s with constant angular acceleration. What is the magnitude of the total acceleration of a point at its tip at t = 29.0 s?",
+  "evidence_pages": [
+   480
+  ],
+  "reason": "writer asked about the end (t = 30 s) and gave 1.11 m/s²; book asks t = 29.0 s, 245.1 m/s²"
+ },
+ "695": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "Bernoulli"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   695
+  ],
+  "reason": ""
+ },
+ "702": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "0.653"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   702
+  ],
+  "reason": ""
+ },
+ "125": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "maximum velocity",
+    "velocity is maximum",
+    "maximum of the velocity",
+    "velocity has a maximum",
+    "velocity reaches its maximum",
+    "maximum speed",
+    "velocity is at a maximum"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   125
+  ],
+  "reason": ""
+ },
+ "79": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "158.1",
+    "158"
+   ],
+   [
+    "18.1"
+   ]
+  ],
+  "question": "Three dogs pull a toy: Astro with 160.0 N at 55° south of east, Balto with 200.0 N at 60° east of north, and Clifford with 140.0 N at 55° west of north. With what force (magnitude and direction) must a fourth dog pull so that the toy does not move?",
+  "evidence_pages": [
+   78,
+   79
+  ],
+  "reason": "givens added; writer's result (10.0 N) was wrong; book gives 158.1 N at 18.1° south of west"
+ },
+ "527": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "counter thrust",
+    "counter-thrust",
+    "counteract",
+    "counter"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   527
+  ],
+  "reason": ""
+ },
+ "356": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "108 kJ",
+    "1.08 × 10^5",
+    "108,000",
+    "108000",
+    "1.08 \\times 10^5",
+    "1.08×10^5",
+    "108 000"
+   ],
+   [
+    "35.3"
+   ]
+  ],
+  "question": "A 75-kg hiker climbs a hill whose summit is 147 m above its base and 195 m above sea level. Taking zero gravitational potential energy at the base, what is the potential energy of the hiker-Earth system at the summit and at sea level?",
+  "evidence_pages": [
+   356,
+   357
+  ],
+  "reason": "writer's values were wrong; book gives 108 kJ and -35.3 kJ"
+ },
+ "94": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "8.3"
+   ],
+   [
+    "13.2"
+   ],
+   [
+    "19.4"
+   ]
+  ],
+  "question": "A particle with charge ζ moving with velocity u = -5.0i - 2.0j + 3.5k enters a magnetic field B = 7.2i - j - 2.4k. What is the magnetic force F = ζ u × B on it?",
+  "evidence_pages": [
+   94
+  ],
+  "reason": "writer's vectors and result were wrong; book gives F = ζ(8.3i + 13.2j + 19.4k)"
+ },
+ "742": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "9.8281",
+    "9.828",
+    "9.83"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   742
+  ],
+  "reason": "book gives 9.8281 m/s²"
+ },
+ "676": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "8800"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   676
+  ],
+  "reason": ""
+ },
+ "93": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "AyBz-AzBy",
+    "A_yB_z-A_zB_y",
+    "A_y B_z - A_z B_y"
+   ],
+   [
+    "AxBy-AyBx",
+    "A_xB_y-A_yB_x",
+    "A_x B_y - A_y B_x"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   93
+  ],
+  "reason": ""
+ },
+ "844": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "v/4L",
+    "v/(4L)",
+    "\\frac{v}{4L}"
+   ],
+   [
+    "odd",
+    "1, 3, 5",
+    "1,3,5"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   844
+  ],
+  "reason": "writer's formula was wrong; book: f_n = n v/(4L), n = 1, 3, 5, ..."
+ },
+ "705": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "6.25"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   705
+  ],
+  "reason": ""
+ },
+ "569": {
+  "decision": "reject",
+  "key_facts": [],
+  "question": null,
+  "evidence_pages": [],
+  "reason": "writer's answer is a restatement; no result"
+ },
+ "548": {
+  "decision": "reject",
+  "key_facts": [],
+  "question": null,
+  "evidence_pages": [],
+  "reason": "the spin rate is needed and then the answer is trivial"
+ },
+ "182": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "8000"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   182
+  ],
+  "reason": ""
+ },
+ "66": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "x_e - x_b",
+    "xe-xb"
+   ],
+   [
+    "y_e - y_b",
+    "ye-yb"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   66
+  ],
+  "reason": ""
+ },
+ "335": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "76"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   335
+  ],
+  "reason": ""
+ },
+ "100": {
+  "decision": "reject",
+  "key_facts": [],
+  "question": null,
+  "evidence_pages": [],
+  "reason": "homework page"
+ },
+ "281": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "118"
+   ],
+   [
+    "3.10",
+    "3.1"
+   ]
+  ],
+  "question": "A 20.0-kg crate on a floor has coefficients of static and kinetic friction 0.700 and 0.600. A horizontal force of 180.0 N is applied. What is the kinetic friction force on the moving crate, and its acceleration?",
+  "evidence_pages": [
+   281
+  ],
+  "reason": "writer's value (117.6 N) was not the book's; book gives 118 N and 3.10 m/s²"
+ },
+ "864": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "shock wave"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   864
+  ],
+  "reason": ""
+ },
+ "393": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "27"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   393
+  ],
+  "reason": ""
+ },
+ "470": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "-0.3",
+    "0.3",
+    "−0.3"
+   ]
+  ],
+  "question": "A wind turbine rotating counterclockwise at 9.0 rad/s slows uniformly to rest in 30.0 s. What is its average angular acceleration?",
+  "evidence_pages": [
+   470,
+   471
+  ],
+  "reason": "writer's function and result were wrong; book gives -0.3 rad/s²"
+ },
+ "142": {
+  "decision": "reject",
+  "key_facts": [],
+  "question": null,
+  "evidence_pages": [],
+  "reason": "writer's question did not match the example and lacked its givens"
+ },
+ "643": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "12.5"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   643
+  ],
+  "reason": ""
+ },
+ "237": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "3930",
+    "3.93 × 10^3",
+    "3.93×10^3"
+   ]
+  ],
+  "question": "A 70.0-kg tightrope walker stands in the middle of a wire that sags 5.0° below the horizontal on each side. What is the tension in the wire?",
+  "evidence_pages": [
+   237,
+   238,
+   239
+  ],
+  "reason": "sag angle added; writer's 686 N was the weight; book gives 3930 N"
+ },
+ "22": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "observ"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   22
+  ],
+  "reason": ""
+ },
+ "738": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "shadow"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   738
+  ],
+  "reason": ""
+ },
+ "831": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "one quarter",
+    "one-quarter",
+    "1/4",
+    "quarter",
+    "one-fourth",
+    "one fourth",
+    "four times"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   831
+  ],
+  "reason": ""
+ },
+ "235": {
+  "decision": "reject",
+  "key_facts": [],
+  "question": null,
+  "evidence_pages": [],
+  "reason": "writer's answer is a restatement; no result"
+ },
+ "333": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "4.0 kJ",
+    "4 kJ",
+    "4000",
+    "4,000",
+    "4 000",
+    "4.0 × 10^3",
+    "4.0×10^3",
+    "4.0 \\times 10^{3}",
+    "4.0\\times10^{3}",
+    "4.0 x 10^3",
+    "4 × 10^3",
+    "4×10^3",
+    "4 \\times 10^{3}",
+    "4\\times10^{3}",
+    "4 x 10^3"
+   ]
+  ],
+  "question": "What is the kinetic energy of an 80-kg athlete running at 10 m/s?",
+  "evidence_pages": [
+   333
+  ],
+  "reason": "book prints 4.0 kJ (part a of the example)"
+ },
+ "733": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "-kx",
+    "- k x",
+    "-k x"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   733
+  ],
+  "reason": ""
+ },
+ "716": {
+  "decision": "reject",
+  "key_facts": [],
+  "question": null,
+  "evidence_pages": [],
+  "reason": "homework page"
+ },
+ "141": {
+  "decision": "reject",
+  "key_facts": [],
+  "question": null,
+  "evidence_pages": [],
+  "reason": "writer's answer is a method, not a result"
+ },
+ "206": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "gravit"
+   ],
+   [
+    "calculus"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   206
+  ],
+  "reason": ""
+ },
+ "245": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "equal",
+    "same"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   245
+  ],
+  "reason": ""
+ },
+ "87": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "116"
+   ]
+  ],
+  "question": "What is the angle between the force vectors F1 = (10.0i - 20.4j + 2.0k) N and F2 = (-15.0i - 6.2k) N?",
+  "evidence_pages": [
+   87
+  ],
+  "reason": "givens added; writer's result (120°) was wrong; book gives 116.0°"
+ },
+ "115": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "dx/dt",
+    "derivative",
+    "\\frac{dx}{dt}"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   115
+  ],
+  "reason": ""
+ },
+ "538": {
+  "decision": "reject",
+  "key_facts": [],
+  "question": null,
+  "evidence_pages": [],
+  "reason": "writer's answer is a restatement; no result"
+ },
+ "483": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "rotational inertia",
+    "resist",
+    "resistance"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   483
+  ],
+  "reason": ""
+ },
+ "129": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "10.0"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   129
+  ],
+  "reason": ""
+ },
+ "773": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "0.25"
+   ]
+  ],
+  "question": "A transverse wave is described by y(x, t) = (0.2 m) sin((6.28 m^-1)x - (1.57 s^-1)t). What is its speed?",
+  "evidence_pages": [
+   773,
+   774
+  ],
+  "reason": "writer's wave function and result (1.67) were wrong; book gives 0.25 m/s"
+ },
+ "787": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "in phase"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   787
+  ],
+  "reason": ""
+ },
+ "856": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "167"
+   ],
+   [
+    "136"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   856,
+   857
+  ],
+  "reason": "writer's values (165.6, 136) were not the book's; book: shifts of 17.0 Hz and 14.0 Hz, i.e. 167 Hz and 136 Hz"
+ },
+ "267": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "825"
+   ]
+  ],
+  "question": "A 75.0-kg man stands on a bathroom scale in an elevator that accelerates upward at 1.20 m/s². What does the scale read?",
+  "evidence_pages": [
+   267,
+   268,
+   269
+  ],
+  "reason": "writer's acceleration (2.0 m/s²) and result were wrong; book gives 825 N"
+ },
+ "730": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "negative"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   730
+  ],
+  "reason": ""
+ },
+ "167": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "derivative",
+    "dv/dt",
+    "d\\vec{v}/dt",
+    "\\frac{d\\vec{v}}{dt}"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   167
+  ],
+  "reason": ""
+ },
+ "713": {
+  "decision": "reject",
+  "key_facts": [],
+  "question": null,
+  "evidence_pages": [],
+  "reason": "homework problem"
+ },
+ "242": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "net force"
+   ],
+   [
+    "action-reaction",
+    "action–reaction",
+    "third law",
+    "reaction pair"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   242
+  ],
+  "reason": ""
+ },
+ "811": {
+  "decision": "reject",
+  "key_facts": [],
+  "question": null,
+  "evidence_pages": [],
+  "reason": "homework problem"
+ },
+ "263": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "108"
+   ],
+   [
+    "132"
+   ]
+  ],
+  "question": "A 15.0-kg traffic light hangs from two wires that make angles of 30° and 45° with the horizontal. What is the tension in each wire?",
+  "evidence_pages": [
+   263,
+   264,
+   265
+  ],
+  "reason": "angles added; writer's result (12.2 N each) was wrong; book gives 108 N and 132 N"
+ },
+ "781": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "√(B/ρ)",
+    "\\sqrt{B/\\rho}",
+    "\\sqrt{\\frac{B}{\\rho}}",
+    "√B/ρ",
+    "sqrt(B/ρ)",
+    "√(K/ρ)",
+    "\\sqrt{K/\\rho}",
+    "\\sqrt{\\frac{K}{\\rho}}",
+    "sqrt(K/ρ)",
+    "√K/ρ"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   781
+  ],
+  "reason": "book: v = √(B/ρ)"
+ },
+ "551": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "same direction",
+    "direction of the torque",
+    "direction of the applied torque"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   551
+  ],
+  "reason": ""
+ },
+ "640": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "radial"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   640
+  ],
+  "reason": ""
+ },
+ "466": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "counterclockwise",
+    "counter-clockwise",
+    "anticlockwise"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   466
+  ],
+  "reason": ""
+ },
+ "825": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "5120"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   825
+  ],
+  "reason": ""
+ },
+ "813": {
+  "decision": "reject",
+  "key_facts": [],
+  "question": null,
+  "evidence_pages": [],
+  "reason": "homework problem"
+ },
+ "661": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "1 day",
+    "one day",
+    "24 h",
+    "24 hours",
+    "23.9",
+    "sidereal day"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   661
+  ],
+  "reason": ""
+ },
+ "724": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "mass"
+   ],
+   [
+    "force constant",
+    "spring constant"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   724
+  ],
+  "reason": ""
+ },
+ "493": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "1/3m_rL^2",
+    "1/3 m_r L^2",
+    "m_rL^2/3",
+    "\\frac{1}{3}m_{r}L^{2}",
+    "1/3 m L^2",
+    "1/3mL^2"
+   ],
+   [
+    "(L+R)^2",
+    "(L + R)^2"
+   ]
+  ],
+  "question": "A thin uniform rod of mass m_r and length L is attached at one end to the edge of a thin uniform disk of mass m_d and radius R, so the disk's centre is a distance L + R from the rod's other end. What is the moment of inertia of the object about an axis through that other end, perpendicular to the plane?",
+  "evidence_pages": [
+   493,
+   494
+  ],
+  "reason": "writer's result missed the parallel-axis term; book: (1/3)m_r L² + (1/2)m_d R² + m_d(L + R)²"
+ },
+ "646": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "tidal locking",
+    "tidally locked",
+    "locking",
+    "synchron"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   646
+  ],
+  "reason": ""
+ },
+ "653": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "X-ray"
+   ],
+   [
+    "lensing"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   653
+  ],
+  "reason": ""
+ },
+ "572": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "shorter",
+    "5.0 cm string",
+    "5 cm string"
+   ],
+   [
+    "277",
+    "0.277"
+   ]
+  ],
+  "question": "In the book's example, a 42.0-g pan hangs from a 5.0-cm string and a 10.0-cm string, each of which snaps at a tension of 2.80 N. Mass is added to the pan until one string snaps. Which string snaps first, and what added mass makes it snap?",
+  "evidence_pages": [
+   572,
+   573,
+   574
+  ],
+  "reason": "writer's answer was wrong; book: the shorter string, m = 0.277 kg"
+ },
+ "468": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "rα",
+    "r\\alpha",
+    "r α",
+    "αr",
+    "\\alpha r"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   468
+  ],
+  "reason": ""
+ },
+ "361": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "4.0 × 10^20",
+    "4.0×10^20",
+    "4.0 \\times 10^{20}",
+    "4.0\\times10^{20}",
+    "4.0 x 10^20",
+    "4 × 10^20",
+    "4×10^20",
+    "4 \\times 10^{20}",
+    "4\\times10^{20}",
+    "4 x 10^20"
+   ]
+  ],
+  "question": "According to the book's table of typical energies, how much energy is used in the world each year?",
+  "evidence_pages": [
+   361
+  ],
+  "reason": "writer's value (5.7 × 10^40 J) was wrong; Table 8.1 gives 4.0 × 10^20 J"
+ },
+ "544": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "increase"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   544
+  ],
+  "reason": ""
+ },
+ "73": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "A_x^2+A_y^2+A_z^2",
+    "Ax^2+Ay^2+Az^2",
+    "A_{x}^{2}+A_{y}^{2}+A_{z}^{2}"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   73
+  ],
+  "reason": ""
+ },
+ "374": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "cos"
+   ],
+   [
+    "√k/m",
+    "\\sqrt{k/m}",
+    "√(k/m)",
+    "ωt",
+    "\\omega t",
+    "\\sqrt{\\frac{k}{m}}"
+   ]
+  ],
+  "question": "A mass on a spring has potential energy U(x) = (1/2)kx² and starts from rest at its maximum displacement. What position function x(t) follows from conservation of mechanical energy?",
+  "evidence_pages": [
+   374
+  ],
+  "reason": "book derives x(t) = ±√(2E/k) cos(√(k/m) t); writer had sin"
+ },
+ "826": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "dm/dt",
+    "time derivative",
+    "derivative of the mass",
+    "rate of change of mass",
+    "rate of change of the mass"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   826
+  ],
+  "reason": ""
+ },
+ "177": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "3.79"
+   ]
+  ],
+  "question": "A tennis ball is hit at 30 m/s at 45° above the horizontal and is caught on its way down by a spectator 10 m above the point where it was hit. How long is the ball in the air?",
+  "evidence_pages": [
+   177,
+   178
+  ],
+  "reason": "angle added"
+ },
+ "113": {
+  "decision": "reject",
+  "key_facts": [],
+  "question": null,
+  "evidence_pages": [],
+  "reason": "same example as p.112 (Jill's trip), already in the set"
+ },
+ "67": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "-4.0",
+    "−4.0",
+    "4.0"
+   ],
+   [
+    "2.9"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   67
+  ],
+  "reason": ""
+ },
+ "83": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "0.800",
+    "0.80",
+    "0.7998"
+   ],
+   [
+    "0.600",
+    "0.60",
+    "0.5999"
+   ],
+   [
+    "0.020",
+    "0.02",
+    "0.0200"
+   ]
+  ],
+  "question": "A convoy's velocity is v = (4.000i + 3.000j + 0.100k) km/h. What is the unit vector of its direction of motion?",
+  "evidence_pages": [
+   83
+  ],
+  "reason": "writer's velocity and result were wrong; book divides by 5.001 km/h"
+ },
+ "162": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "12,509",
+    "12509",
+    "12 509",
+    "1.25 × 10^4",
+    "1.25×10^4",
+    "1.25 \\times 10^{4}",
+    "1.25\\times10^{4}",
+    "1.25 x 10^4"
+   ]
+  ],
+  "question": "A satellite in a circular orbit of radius 6770 km moves from the point (0, 6770 km) to the point at -45° from the x-axis on the same orbit. What is the magnitude of its displacement?",
+  "evidence_pages": [
+   162
+  ],
+  "reason": "givens added; writer's value (1.2 × 10^5 km) was wrong; book gives 12,509 km"
+ },
+ "725": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "2π/T",
+    "2\\pi/T",
+    "\\frac{2\\pi}{T}"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   725
+  ],
+  "reason": ""
+ },
+ "71": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "r cos",
+    "rcos",
+    "r\\cos"
+   ],
+   [
+    "r sin",
+    "rsin",
+    "r\\sin"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   71
+  ],
+  "reason": ""
+ },
+ "588": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "7.5"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   588
+  ],
+  "reason": ""
+ },
+ "498": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "r_⊥F",
+    "r⊥F",
+    "r_{\\perp}F",
+    "r_\\perp F",
+    "F r_⊥",
+    "Fr_⊥",
+    "F r_\\perp",
+    "lever arm"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   498
+  ],
+  "reason": ""
+ },
+ "510": {
+  "decision": "reject",
+  "key_facts": [],
+  "question": null,
+  "evidence_pages": [],
+  "reason": "writer gave no result"
+ },
+ "362": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "zero",
+    "=0"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   362
+  ],
+  "reason": ""
+ },
+ "873": {
+  "decision": "reject",
+  "key_facts": [],
+  "question": null,
+  "evidence_pages": [],
+  "reason": "homework page"
+ },
+ "118": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "9.5"
+   ]
+  ],
+  "question": "A particle's position is x(t) = (3.0 m/s)t + (0.50 m/s³)t³. What is its average velocity between t = 1.0 s and t = 3.0 s?",
+  "evidence_pages": [
+   118
+  ],
+  "reason": "writer's function and result were wrong; book gives 9.5 m/s"
+ },
+ "616": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "1.9"
+   ]
+  ],
+  "question": "The Milky Way and Andromeda galaxies each have a mass of about 800 billion solar masses (1 solar mass = 2.0 × 10^30 kg) and are 2.5 million light-years apart (1 ly = 9.5 × 10^15 m). What is the acceleration of the Milky Way due to Andromeda?",
+  "evidence_pages": [
+   616
+  ],
+  "reason": "givens added; writer's value (1.5 × 10^-15) was wrong; book gives 1.9 × 10^-13 m/s²"
+ },
+ "634": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "one-half",
+    "half",
+    "1/2"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   634
+  ],
+  "reason": ""
+ },
+ "689": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "970"
+   ]
+  ],
+  "question": "A woman floats in fresh water with 97.0% of her volume submerged. What is her average density?",
+  "evidence_pages": [
+   689
+  ],
+  "reason": "writer's value (0.99 kg/m³) was wrong; book gives 970 kg/m³"
+ },
+ "315": {
+  "decision": "reject",
+  "key_facts": [],
+  "question": null,
+  "evidence_pages": [],
+  "reason": "homework problem"
+ },
+ "123": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "20 - 10t",
+    "20-10t",
+    "(20 m/s²) - (10 m/s³)t",
+    "20 m/s^2 - 10 m/s^3 t"
+   ]
+  ],
+  "question": "A particle's velocity is v(t) = (20 m/s²)t - (5 m/s³)t². What is the functional form of its acceleration?",
+  "evidence_pages": [
+   123,
+   124
+  ],
+  "reason": "writer's velocity function was wrong; book: a(t) = (20 m/s²) - (10 m/s³)t"
+ },
+ "665": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "height"
+   ],
+   [
+    "850"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   665
+  ],
+  "reason": ""
+ },
+ "29": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "19.3"
+   ],
+   [
+    "Pg",
+    "petagram"
+   ]
+  ],
+  "question": "Restate the mass 1.93 × 10^13 kg using a metric prefix so that the number is between one and 1000.",
+  "evidence_pages": [
+   29
+  ],
+  "reason": "writer's question had a garbled number"
+ },
+ "835": {
+  "decision": "edit",
+  "key_facts": [
+   [
+    "87"
+   ]
+  ],
+  "question": "A sound wave in air (density 1.29 kg/m³, sound speed 331 m/s) has a pressure amplitude of 0.656 Pa. What is its sound intensity level in decibels?",
+  "evidence_pages": [
+   835,
+   836
+  ],
+  "reason": "writer's 17.3 dB was wrong; book gives 87 dB"
+ },
+ "771": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "constant"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   771
+  ],
+  "reason": ""
+ },
+ "207": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "external"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   207
+  ],
+  "reason": ""
+ },
+ "810": {
+  "decision": "reject",
+  "key_facts": [],
+  "question": null,
+  "evidence_pages": [],
+  "reason": "homework problem"
+ },
+ "44": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "sign"
+   ],
+   [
+    "magnitude",
+    "size"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   44
+  ],
+  "reason": ""
+ },
+ "443": {
+  "decision": "reject",
+  "key_facts": [],
+  "question": null,
+  "evidence_pages": [],
+  "reason": "the question contains its answer"
+ },
+ "554": {
+  "decision": "keep",
+  "key_facts": [
+   [
+    "dL/dt",
+    "d\\vec{L}/dt",
+    "time derivative",
+    "rate of change",
+    "\\frac{d\\vec{L}}{dt}"
+   ]
+  ],
+  "question": null,
+  "evidence_pages": [
+   554
+  ],
+  "reason": ""
+ }
+}
