@@ -15,6 +15,7 @@ REPEAT=${REPEAT:-3}
 PLAIN="--set generation.answer_style=[]"
 OFF="--set retrieval.exact_references=false --set retrieval.whole_examples=false --set retrieval.table_rows=false"
 
+mode=$1; [ $# -gt 0 ] && shift
 case "$mode" in
   dev)     PDF=sample.pdf; SETS="book:eval/questions_book.json book_hard:eval/questions_book_hard.json" ;;
   heldout) PDF=books/university-physics-volume-1.pdf; SETS="heldout:eval/heldout/questions_heldout.json" ;;
@@ -22,7 +23,6 @@ case "$mode" in
   *) echo "usage: run_ladder.sh dev|heldout|heldout_setup"; exit 1 ;;
 esac
 mkdir -p logs
-mode=$1; shift
 
 while read -r rung args; do
   [ -z "$rung" ] && continue
