@@ -24,8 +24,8 @@ while read -r variant args; do
     --name "$name" --repeat "$REPEAT" $args \
     > "logs/dev2_${variant}.out" 2>&1 || echo "FAILED $variant"
 done <<LIST
-full
-naive       --baseline naive
+full        --set generation.answer_style=[]
+naive       --baseline naive --set generation.answer_style=[]
 printed     --set generation.answer_style=["printed_result"]
 quote       --set generation.answer_style=["quote_first"]
 answer9b    --set models.answer_llm=qwen3.5:latest

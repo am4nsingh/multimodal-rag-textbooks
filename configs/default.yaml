@@ -74,9 +74,10 @@ agent:
   trust_rerank_score: 0.8
 
 generation:
-  # Extra answer rules from src/generation/qa.py ANSWER_RULES, e.g.
-  # [printed_result, quote_first]. Off until measured on the development sets.
-  answer_style: []
+  # Extra answer steps and rules from src/generation/qa.py (ANSWER_STEPS, ANSWER_RULES).
+  # "calculator": the model writes the sum as code, code works it out (+7 of 134 on the
+  # second development set over 3 runs). [] gives the plain answer step.
+  answer_style: [calculator]
   temperature: 0.1
   max_tokens: 768
   num_ctx: 8192

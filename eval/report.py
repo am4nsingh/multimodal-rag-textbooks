@@ -36,6 +36,7 @@ RUNGS = [
     ("L3_words", "+ word search (hybrid)"),
     ("L4_reranker", "+ reranker and exact look-ups"),
     ("L5_full", "+ table rows and whole examples (full pipeline)"),
+    ("L6_calc", "+ calculator (model writes the sum, code works it out)"),
 ]
 # heldout: the one out-of-the-box run (commit a911a96, before book profiles existed).
 # heldout_setup: the same frozen questions after the open book got its profile.
