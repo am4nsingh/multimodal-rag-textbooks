@@ -350,14 +350,16 @@
   "decision": "keep",
   "key_facts": [
    [
-    "real"
+    "real",
+    "accelerates or rotates",
+    "accelerate or rotate"
    ]
   ],
   "question": null,
   "evidence_pages": [
    241
   ],
-  "reason": ""
+  "reason": "question asks for two conditions; p241 gives both 'all forces are real' and, as the crucial factor, 'whether it accelerates or rotates relative to a known inertial frame'; either is accepted (fixed after the dev2 failure review)"
  },
  "103": {
   "decision": "reject",
@@ -398,14 +400,16 @@
    [
     "-kx",
     "- k x",
-    "-k x"
+    "-k x",
+    "-kΔx",
+    "-k\\Delta x"
    ]
   ],
   "question": null,
   "evidence_pages": [
    240
   ],
-  "reason": "key from Hooke's law F = -kx"
+  "reason": "key from Hooke's law F = -kx; the book also writes Hooke's law as F = -kΔx; accepted (fixed after the dev2 failure review)"
  },
  "834": {
   "decision": "keep",
@@ -671,14 +675,15 @@
   "key_facts": [
    [
     "3.44",
-    "3.4"
+    "3.4",
+    "3.47"
    ]
   ],
   "question": "A particle moves in a circle of radius 2.0 m with speed v(t) = (4.0 - 6.0/t²) m/s. What is the magnitude of its total acceleration at t = 2.0 s?",
   "evidence_pages": [
    188
   ],
-  "reason": "speed function added; writer's result (√10) was wrong; book gives 3.44 m/s²"
+  "reason": "speed function added; writer's result (√10) was wrong; book gives 3.44 m/s²; the book rounds a_c to 3.1 before combining and prints 3.44; the unrounded 3.47 is also right (fixed after the dev2 failure review)"
  },
  "134": {
   "decision": "edit",
@@ -864,14 +869,17 @@
     "sin θ - μ_k cos θ",
     "\\sin\\theta-\\mu_k\\cos\\theta",
     "sinθ-μcosθ",
-    "\\sin\\theta - \\mu_{k}\\cos\\theta"
+    "\\sin\\theta - \\mu_{k}\\cos\\theta",
+    "g\\sin\\theta-\\mu_kg\\cos\\theta",
+    "g sin θ - μ_k g cos θ",
+    "gsinθ-μkgcosθ"
    ]
   ],
   "question": null,
   "evidence_pages": [
    533
   ],
-  "reason": "writer's result (g/2 sin θ) was wrong; book: a = g(sin θ - μk cos θ)"
+  "reason": "writer's result (g/2 sin θ) was wrong; book: a = g(sin θ - μk cos θ); g sin θ - μk g cos θ, the same result multiplied out, accepted (fixed after the dev2 failure review)"
  },
  "681": {
   "decision": "keep",
@@ -1049,7 +1057,11 @@
     "108 000"
    ],
    [
-    "35.3"
+    "35.3",
+    "3.53 × 10^4",
+    "3.53\\times10^4",
+    "3.53×10^4",
+    "3.53 \\times 10^{4}"
    ]
   ],
   "question": "A 75-kg hiker climbs a hill whose summit is 147 m above its base and 195 m above sea level. Taking zero gravitational potential energy at the base, what is the potential energy of the hiker-Earth system at the summit and at sea level?",
@@ -1057,7 +1069,7 @@
    356,
    357
   ],
-  "reason": "writer's values were wrong; book gives 108 kJ and -35.3 kJ"
+  "reason": "writer's values were wrong; book gives 108 kJ and -35.3 kJ; -3.53 × 10^4 J, the same value in joules, accepted (fixed after the dev2 failure review)"
  },
  "94": {
   "decision": "edit",

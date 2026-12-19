@@ -344,7 +344,9 @@
   "question": "According to the book, what two conditions must be met for a frame of reference to be considered inertial?",
   "key_facts": [
    [
-    "real"
+    "real",
+    "accelerates or rotates",
+    "accelerate or rotate"
    ]
   ],
   "evidence_pages": [
@@ -388,7 +390,9 @@
    [
     "-kx",
     "- k x",
-    "-k x"
+    "-k x",
+    "-kΔx",
+    "-k\\Delta x"
    ]
   ],
   "evidence_pages": [
@@ -663,7 +667,8 @@
   "key_facts": [
    [
     "3.44",
-    "3.4"
+    "3.4",
+    "3.47"
    ]
   ],
   "evidence_pages": [
@@ -878,7 +883,10 @@
     "sin θ - μ_k cos θ",
     "\\sin\\theta-\\mu_k\\cos\\theta",
     "sinθ-μcosθ",
-    "\\sin\\theta - \\mu_{k}\\cos\\theta"
+    "\\sin\\theta - \\mu_{k}\\cos\\theta",
+    "g\\sin\\theta-\\mu_kg\\cos\\theta",
+    "g sin θ - μ_k g cos θ",
+    "gsinθ-μkgcosθ"
    ]
   ],
   "evidence_pages": [
@@ -1067,7 +1075,11 @@
     "108 000"
    ],
    [
-    "35.3"
+    "35.3",
+    "3.53 × 10^4",
+    "3.53\\times10^4",
+    "3.53×10^4",
+    "3.53 \\times 10^{4}"
    ]
   ],
   "evidence_pages": [

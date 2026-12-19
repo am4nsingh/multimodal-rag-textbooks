@@ -45,8 +45,10 @@ def plain(text: str) -> str:
     s = text.translate(_SUBSCRIPTS)
     s = re.sub(r"\\(?:d|t)?frac", r"\\frac", s)
     s = re.sub(r"\\(?:left|right|mathrm|text|mathbf|mathit|operatorname|quad|qquad|"
-               r"displaystyle|,|;|!|:)", "", s)
+               r"displaystyle|,|;|!|:)", " ", s)
     s = re.sub(r"\\tag\{[^}]*\}", "", s)
+    # Vector marks, like the bold above: F and \vec{F} are the same symbol here.
+    s = re.sub(r"\\(?:vec|overrightarrow|hat|boldsymbol|bm)(?![A-Za-z])", " ", s)
     for _ in range(6):  # nested fractions, innermost first
         s, n = re.subn(r"\\frac\s*\{([^{}]*)\}\s*\{([^{}]*)\}", r"\1/\2", s)
         s, m = re.subn(r"\\sqrt\s*\{([^{}]*)\}", r"√\1", s)
@@ -65,14 +67,67 @@ def plain(text: str) -> str:
     return s.replace("l/d", "ℓ/d")
 
 
+# One number: plain digits, or digits with thousands commas (108,000).
+_ONE_NUMBER = r"\d{1,3}(?:,\d{3})+(?:\.\d+)?(?![\d,])|\d+(?:\.\d+)?"
+
+
+def _raw_numbers_text(answer: str) -> str:
+    """The answer with LaTeX spacing taken out of numbers: 108{,}000, 108\\,000, 12.\\overline{7}.
+
+    Other LaTeX commands become spaces, so \\approx6894 still shows its number.
+    """
+    s = answer.replace("$", "").replace("{,}", ",")
+    s = re.sub(r"(?<=\d)\\[,;!: ](?=\d{3})", "", s)
+    s = re.sub(r"\\(?:overline|bar|dot)\{(\d+)\}", r"\1", s)
+    return re.sub(r"\\[A-Za-z]+|\\.", " ", s)
+
+
+# Digits right after a letter are a label, not a value: [S1], v_2, x10.
+_NOT_A_VALUE = r"(?<![A-Za-z\u0370-\u03ff_\d.])"
+
+
+def _rounding_unit(key: str) -> float:
+    """Half of this is how far an answer may be from the key and still round to it.
+
+    The unit of the key's last significant digit: 3.44 -> 0.01, 440 -> 10 (the book rounded
+    to two figures), 3930 -> 10. A key with one significant figure and zeros (100, 4000) is
+    taken as exact, since there the zeros are usually not rounding.
+    """
+    if "." in key:
+        return 10.0 ** -len(key.split(".")[1])
+    digits = key.replace(",", "")
+    zeros = len(digits) - len(digits.rstrip("0"))
+    return 10.0 ** zeros if zeros and len(digits) - zeros >= 2 else 1.0
+
+
+def _has_number(answer: str, key: str) -> bool:
+    """A number in the answer rounds to the key, the way the book rounded it.
+
+    441 N matches a printed 440 N and 9.8281 matches 9.83, but 9.800 does not match 9.83 and
+    0.0125 does not match 0.012. Signs are ignored, as before.
+    """
+    k = float(key.replace(",", ""))
+    unit = _rounding_unit(key)
+    for m in re.finditer(rf"{_NOT_A_VALUE}(?:{_ONE_NUMBER})", _raw_numbers_text(answer)):
+        if abs(float(m.group().replace(",", "")) - k) * 2 < unit * (1 - 1e-9):
+            return True
+    return False
+
+
 def has_fact(answer: str, alternatives: List[str]) -> bool:
-    """One of the accepted spellings occurs (numbers must not be part of a longer number)."""
+    """One of the accepted spellings occurs. A key that is one number matches a number in
+    the answer that rounds to it; a list of numbers ("1, 3, 5") matches with any spacing."""
     text = plain(answer)
     for alt in alternatives:
         a = plain(alt)
-        if re.fullmatch(r"[\d.,]+", a):
-            # Look in the raw text so that digits of neighbouring numbers do not merge.
-            if re.search(rf"(?<![\d.]){re.escape(alt)}(?!\d)", answer.replace("$", "")):
+        if re.fullmatch(_ONE_NUMBER, a):
+            if _has_number(answer, a):
+                return True
+        elif re.fullmatch(r"[\d.,]+", a):
+            # A list of numbers: look in the raw text, commas spaced any way, so that digits
+            # of neighbouring numbers do not merge.
+            raw = re.sub(r"\s*,\s*", ",", _raw_numbers_text(answer))
+            if re.search(rf"{_NOT_A_VALUE}{re.escape(a)}(?!\d)", raw):
                 return True
         elif a in text:
             return True
@@ -128,6 +183,10 @@ def evaluate(chain, questions: List[Dict[str, Any]], show=print) -> Dict[str, An
             "retrieval_s": round(t1 - t0, 2), "answer_s": round(t2 - t1, 2),
             "ok": gave_up if q.get("unanswerable") else bool(facts) and all(facts),
         }
+        if prep.calculation:
+            row["calculation"] = prep.calculation
+        if prep.evidence:
+            row["evidence"] = prep.evidence
         rows.append(row)
         show(f"{'ok ' if row['ok'] else 'BAD'} {row['type']:12} {row['retrieval_s']:4.1f}+"
              f"{row['answer_s']:4.1f}s {q['question'][:80]}")
