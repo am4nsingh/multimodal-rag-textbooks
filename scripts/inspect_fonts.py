@@ -47,9 +47,11 @@ def collect(pdf_path: str, max_pages: int):
             item = self.cur_item._objs.pop()
             name = (font.fontname or "").split("+")[-1]
             glyph, text = font._glyph_names.get(cid) or f"code{cid}", item.get_text()
-            known = glyph in MATHPI or text in FONT_MAPS.get(name, {})
-            # These maths fonts store ordinary Unicode values, so they need no table.
-            plain = name in ("Symbol", "SymbolPS", "CoreTTI")
+            table = FONT_MAPS.get(name) or FONT_MAPS.get(name.rstrip("0123456789"), {})
+            known = glyph in MATHPI or text in table
+            # These maths fonts store ordinary Unicode values, so they need no table (TeX
+            # fonts: only their "(cid:N)" characters need one).
+            plain = name in ("Symbol", "SymbolPS", "CoreTTI") or name.startswith(("CM", "EU", "MS"))
             suspicious = text.startswith("(cid:") or (
                 is_math_font(name) and not plain and text.isascii() and not text.isspace())
             if suspicious and not known:

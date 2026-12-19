@@ -1,0 +1,14 @@
+# Benjamin Crowell, "Simple Nature" (scripts/get_open_book.py), a test-set book.
+# Set up only from checks of how the pages are read, never from the test questions:
+#  * scripts/inspect_fonts.py: typeset with LaTeX; maths in Computer Modern and AMS fonts,
+#    so equations have real characters to check against (no drawn maths). 66 symbols came
+#    out as "(cid:N)"; they were added to src/retriever/glyph_maps.py from the contact sheet.
+#  * no PDF bookmarks at all: sections come from the numbered headings ("1.1 Mass"), and
+#    homework from the printed headings "Problems" and "Exercises" at the end of a chapter
+#    (scripts/inspect_page.py, pages 47 and 55);
+#  * worked examples (pages 64 and 74): the name is printed first, then "example 3" on its
+#    own line, numbered within the chapter; the question and the answer each start with
+#    "▷". Nothing marks the end, so the default end rule stays.
+example_title: '^example\s+(\d{1,3})$'
+example_title_before: true
+problem_headings: '^(problems|exercises)$'

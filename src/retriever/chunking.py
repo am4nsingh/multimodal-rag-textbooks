@@ -12,7 +12,7 @@ Rules, in plain words:
 """
 
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from typing import Callable, List, Sequence, Tuple
 
 from langchain_text_splitters import RecursiveCharacterTextSplitter
@@ -53,6 +53,15 @@ def _example_title(unit: List[Block]) -> str:
             and len(unit[1].text) < 80:
         first = f"{first} {unit[1].text}"
     return first
+
+
+def _is_name_line(prev: Block, label: Block) -> bool:
+    """A short line just before an example's number, on the same page, that is not the
+    end of a sentence."""
+    text = prev.text.strip()
+    return (prev.kind in ("text", "heading") and prev.page == label.page
+            and (prev.section, prev.role) == (label.section, label.role)
+            and 0 < len(text) < 80 and "\n" not in text and not text.endswith((".", ":", ";")))
 
 
 def _block_refs(b: Block, example=EXAMPLE_TITLE) -> List[str]:
@@ -131,8 +140,17 @@ def build_chunks(blocks: Sequence[Block], parent_size: int = 2000, child_size: i
     units: List[List[Block]] = []
     for b in flow:
         prev = units[-1][-1] if units else None
-        if prev is None or (b.section, b.role) != (prev.section, prev.role) \
-                or (b.kind != "equation" and example_re.match(b.text)):
+        starts_example = b.kind != "equation" and bool(example_re.match(b.text))
+        if starts_example and profile.example_title_before and prev is not None \
+                and _is_name_line(prev, b):
+            # "The speed of sound" / "example 3": the name joins its example, after the
+            # number, as in books that print "EXAMPLE 9.6" / name.
+            units[-1].pop()
+            if not units[-1]:
+                units.pop()
+            units.append([b, replace(prev, kind="heading")])
+            continue
+        if prev is None or (b.section, b.role) != (prev.section, prev.role) or starts_example:
             units.append([])
         units[-1].append(b)
 

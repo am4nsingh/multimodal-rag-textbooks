@@ -1,0 +1,15 @@
+# OpenStax "University Physics Volume 2" (scripts/get_open_book.py), a test-set book.
+# Set up only from checks of how the pages are read, never from the test questions:
+#  * scripts/inspect_fonts.py: every symbol is decoded; the fonts on pages 101-120 are the
+#    same text fonts as Volume 1 (IBM Plex Sans, Mulish, DejaVu), with no maths fonts, so
+#    formulas are drawn as shapes, as in Volume 1;
+#  * bookmarks: the same layout as Volume 1 (chapter > "n.m Section", "Chapter Review");
+#  * heading counts in the pypdf text of the whole book: 160 "EXAMPLE n.n", 148
+#    "Significance", 32 each of "Conceptual Questions" / "Problems" / "Additional Problems",
+#    26 "Answer Key" (Volume 1: 217 / 202 / 34 / 33).
+# So it gets the same settings as configs/books/university-physics-volume-1.yaml.
+example_end: '^Significance\b'
+problem_titles: '^((review |lab )?problems|exercises|answers|answer key)\b'
+problem_headings: '^(conceptual questions|problems|additional problems|challenge problems)$'
+unchecked_equations: true
+drawn_math: true

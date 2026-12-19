@@ -7,6 +7,8 @@ development book; another book gets its own file ``configs/books/<pdf file name>
 
   example_title        regex for the first line of a worked example; group 1 is its number
   example_end          regex for the paragraph that ends an example ("(Ans)", "Significance")
+  example_title_before the example's name is printed on its own line *before* the line that
+                       matches example_title ("The speed of sound" / "example 3")
   problem_titles       regex for bookmark titles whose pages are homework
   problem_headings     regex for printed headings that start homework *inside* a section
                        (e.g. "Conceptual Questions" inside "Chapter Review"); homework then
@@ -44,6 +46,7 @@ class BookProfile:
     problem_headings: str = ""
     unchecked_equations: bool = False
     drawn_math: bool = False
+    example_title_before: bool = False
 
     def is_default(self) -> bool:
         return self == BookProfile()
@@ -52,7 +55,10 @@ class BookProfile:
         """Short id of the settings ('' for the defaults, so existing caches stay valid)."""
         if self.is_default():
             return ""
-        raw = json.dumps(asdict(self), sort_keys=True).encode()
+        settings = asdict(self)
+        if not self.example_title_before:  # added later: keeps the earlier profiles' ids
+            del settings["example_title_before"]
+        raw = json.dumps(settings, sort_keys=True).encode()
         return hashlib.sha256(raw).hexdigest()[:8]
 
     def compiled(self, name: str, flags: int = 0) -> Optional["re.Pattern[str]"]:

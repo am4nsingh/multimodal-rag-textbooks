@@ -121,3 +121,24 @@ class TestExamples:
         assert parts and all(c.title == "EXAMPLE 9.6 Colliding Carts" for c in parts)
         assert all(c.example == "9.6" for c in parts)
         assert "0.997" in parts[-1].content
+
+    def test_name_printed_before_the_number(self):
+        crowell = BookProfile(example_title=r"^example\s+(\d{1,3})$", example_title_before=True)
+        before = "the same laws of physics apply in all inertial frames of reference. " * 3
+        blocks = [Block("text", before, 64, section="1.2"),
+                  Block("text", "The speed of sound", 64, section="1.2"),
+                  Block("text", "example 3", 64, section="1.2"),
+                  Block("text", "▷ The speed of sound in air is only 340 m/s, so why no "
+                        "sonic booms? ▷ The air moves with the Earth.", 64, section="1.2")]
+        parts = [c for c in build_chunks(blocks, 400, 150, 0, crowell) if c.title]
+        assert parts and parts[0].title == "example 3 The speed of sound"
+        assert parts[0].example == "3" and "340 m/s" in parts[0].content
+        rest = [c for c in build_chunks(blocks, 400, 150, 0, crowell) if not c.title]
+        assert all("The speed of sound" not in c.content for c in rest)
+
+    def test_new_setting_keeps_earlier_profile_ids(self):
+        # The id of configs/books/university-physics-volume-1.yaml before
+        # example_title_before existed: its parse folder and index must stay valid.
+        from src.retriever.book_profile import PROFILE_DIR
+        assert load_profile(str(PROFILE_DIR / "university-physics-volume-1.pdf")).key() \
+            == "5b036f4b"

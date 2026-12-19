@@ -57,6 +57,13 @@ class TestSymbolFonts:
         # The same code can mean another symbol elsewhere: the glyph name decides.
         assert decode_glyph("MathematicalPi-One", "H11002", "(cid:2)") == "−"
 
+    def test_tex_fonts_any_point_size(self):
+        assert decode_glyph("CMMI10", "code46", "(cid:46)") == "▷"
+        assert decode_glyph("CMMI8", "code96", "(cid:96)") == "ℓ"
+        assert decode_glyph("CMEX10", "code90", "(cid:90)") == "∫"
+        assert decode_glyph("MSBM10", "code126", "(cid:126)") == "ℏ"
+        assert decode_glyph("CMSY10", "code1", "·") == "·"  # characters with Unicode kept
+
     def test_ordinary_fonts_untouched_and_unknown_codes_dropped(self):
         assert decode_glyph("Times-Roman", "one", "1") == "1"
         assert decode_glyph("Mystery", None, "(cid:77)") == ""

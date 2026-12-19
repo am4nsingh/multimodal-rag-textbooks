@@ -65,7 +65,28 @@ _SYMBOL_ITALIC = {
     "r": "ρ", "t": "τ", "w": "ω",
 }
 
+# TeX's Computer Modern and AMS maths fonts (books typeset with LaTeX, such as Crowell's
+# "Simple Nature"). Most of their characters carry Unicode values; these are the ones that
+# came out as "(cid:N)", read off the contact sheet of scripts/inspect_fonts.py. N is the
+# position in the font's standard TeX encoding (OML, OMS, OMX, msam, msbm).
+def _cids(table: Dict[int, str]) -> Dict[str, str]:
+    return {f"(cid:{n})": v for n, v in table.items()}
+
+
+_CM_MATH_ITALIC = _cids({15: "ϵ", 46: "▷", 47: "◁", 63: "⋆", 91: "♭", 92: "♮", 93: "♯",
+                         96: "ℓ", 126: ""})  # 126: the arrow drawn over a vector
+_CM_SYMBOLS = _cids({13: "○", 28: "≪", 29: "≫", 48: "′", 54: "/", 104: "⟨", 105: "⟩",
+                     106: "|", 107: "‖"})
+_CM_LARGE = _cids({0: "(", 1: ")", 2: "[", 3: "]", 12: "|", 13: "‖", 16: "(", 17: ")",
+                   18: "(", 19: ")", 20: "[", 21: "]", 26: "{", 27: "}", 32: "(", 33: ")",
+                   34: "[", 35: "]", 40: "{", 41: "}", 80: "∑", 82: "∫", 88: "∑", 90: "∫",
+                   104: "[", 105: "]", 112: "√", 113: "√", 114: "√", 115: "√"})
+_AMS_A = _cids({8: "↻", 9: "↺", 38: "≳", 46: "≲"})
+_AMS_B = _cids({126: "ℏ", 127: "ℏ"})
+_CALLIGRAPHIC = _cids({69: "ℰ", 79: "𝒪", 80: "𝒫", 102: "f"})
+
 # Keyed by font name without the subset prefix; inner keys are the extracted characters.
+# A name that is not listed is also tried without its point size ("CMMI10" -> "CMMI").
 FONT_MAPS: Dict[str, Dict[str, str]] = {
     "PBB": _BRACKETS, "Grk": GRK, "Optr": _OPERATORS, "Fancy": _SCRIPT,
     "Rads": _ROOT, "ISUIP": _SUM, "SymbolItalic": _SYMBOL_ITALIC,
@@ -73,11 +94,16 @@ FONT_MAPS: Dict[str, Dict[str, str]] = {
     # Subsets in sample.pdf that lost their original font name.
     "HANRKP": _BRACKETS, "IQIOUN": _BRACKETS, "QSEZHV": _BRACKETS, "HADUKL": _BRACKETS,
     "FBTAOD": GRK, "SOGLJC": GRK, "NUXQRI": GRK, "LMGOTL": _SCRIPT, "WOBTXW": _OPERATORS,
+    "CMMI": _CM_MATH_ITALIC, "CMMIB": _CM_MATH_ITALIC, "EURM": _CM_MATH_ITALIC,
+    "CMSY": _CM_SYMBOLS, "CMBSY": _CM_SYMBOLS, "CMEX": _CM_LARGE,
+    "MSAM": _AMS_A, "MSBM": _AMS_B, "DutchCalligraphic-Regular": _CALLIGRAPHIC,
+    "LINE": _cids({0: "", 8: "", 24: "", 26: ""}),  # strokes that cross out cancelled units
 }
 
 # Fonts that only ever draw mathematics: used to recognise formula lines.
 MATH_FONT_HINTS = ("MathematicalPi", "MathPi", "PBB", "Grk", "Optr", "Rads", "ISUIP", "Fancy",
-                   "Symbol", "CoreTTI")
+                   "Symbol", "CoreTTI", "CMMI", "CMSY", "CMEX", "CMBSY", "EURM", "MSAM",
+                   "MSBM")
 
 
 def decode_glyph(font: str, glyph_name: Optional[str], text: str) -> str:
@@ -85,6 +111,8 @@ def decode_glyph(font: str, glyph_name: Optional[str], text: str) -> str:
     if glyph_name and glyph_name in MATHPI:
         return MATHPI[glyph_name]
     table = FONT_MAPS.get(font)
+    if table is None:
+        table = FONT_MAPS.get(font.rstrip("0123456789"))
     if table is not None:
         return table.get(text, text)
     if text.startswith("(cid:"):
