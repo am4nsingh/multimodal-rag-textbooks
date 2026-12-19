@@ -7,8 +7,10 @@ from unittest.mock import MagicMock, patch
 from langchain_core.documents import Document
 from langchain_core.messages import AIMessage, HumanMessage
 from PIL import Image
+import pytest
 
-from src.generation.qa import NOT_FOUND, MultimodalQAChain, build_context, condense_question
+from src.generation.qa import (NOT_FOUND, QA_PROMPT, MultimodalQAChain, answer_part,
+                               build_context, condense_question, make_qa_prompt)
 
 
 def _docs():
@@ -82,6 +84,30 @@ class TestQAChain:
         chain.source_ids = ["abc"]
         chain.retrieve("q")
         retriever.retrieve.assert_called_once_with("q", source_ids=["abc"])
+
+
+class TestAnswerStyle:
+    def _system(self, prompt):
+        return prompt.format_messages(question="q", context="C", chat_history=[])[0].content
+
+    def test_rules_are_added_only_when_asked(self):
+        assert self._system(make_qa_prompt()) == self._system(QA_PROMPT)
+        assert "printed in that source" not in self._system(QA_PROMPT)
+        assert "printed in that source" in self._system(make_qa_prompt(["printed_result"]))
+        with pytest.raises(ValueError):
+            make_qa_prompt(["no_such_rule"])
+
+    def test_quote_first_scores_only_the_answer(self):
+        assert answer_part("Evidence: [S1] v = 3 m/s\n**Answer:** 4 m/s [S1]") == "4 m/s [S1]"
+        assert answer_part("no parts at all") == "no parts at all"
+        retriever = MagicMock()
+        retriever.retrieve.return_value = [Document(page_content="v = 3 m/s")]
+        text_llm = MagicMock()
+        text_llm.stream.return_value = iter(["Evidence: v = 3 m/s [S1]\n", "Answer: 3 m/s"])
+        chain = MultimodalQAChain(retriever, text_llm, None, answer_style=["quote_first"])
+        prep = chain.prepare("speed?")
+        assert chain.generate(prep) == "3 m/s"
+        assert prep.evidence.startswith("Evidence:")
 
 
 class TestCondense:

@@ -71,6 +71,9 @@ agent:
   trust_rerank_score: 0.8
 
 generation:
+  # Extra answer rules from src/generation/qa.py ANSWER_RULES, e.g.
+  # [printed_result, quote_first]. Off until measured on the development sets.
+  answer_style: []
   temperature: 0.1
   max_tokens: 768
   num_ctx: 8192
