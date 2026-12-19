@@ -17,8 +17,11 @@ while read -r variant args; do
   [ -z "$variant" ] && continue
   if [ $# -gt 0 ] && [[ " $* " != *" $variant "* ]]; then continue; fi
   echo "== $variant $(date +%H:%M)"
+  # quick_eval adds _r<i> only when repeating; keep the suffix for a single run too, so
+  # report.py finds it and a later REPEAT=3 run skips it and adds r2 and r3.
+  name="dev2_${variant}"; [ "$REPEAT" -eq 1 ] && name="${name}_r1"
   PYTHONIOENCODING=utf-8 "$PY" -m src.evaluation.quick_eval --pdf "$PDF" --questions "$QUESTIONS" \
-    --name "dev2_${variant}" --repeat "$REPEAT" $args \
+    --name "$name" --repeat "$REPEAT" $args \
     > "logs/dev2_${variant}.out" 2>&1 || echo "FAILED $variant"
 done <<LIST
 full
@@ -26,5 +29,6 @@ naive       --baseline naive
 printed     --set generation.answer_style=["printed_result"]
 quote       --set generation.answer_style=["quote_first"]
 answer9b    --set models.answer_llm=qwen3.5:latest
+calc        --set generation.answer_style=["calculator"]
 LIST
 echo "== done $(date +%H:%M)"

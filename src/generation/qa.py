@@ -20,6 +20,7 @@ from typing import Any, Dict, Iterator, List, Optional, Sequence
 from langchain_core.documents import Document
 from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
 
+from src.generation import calculator
 from src.retriever.parsing import pages_from_metadata
 
 logger = logging.getLogger(__name__)
@@ -43,13 +44,17 @@ ANSWER_RULES = {
         "of the sources that answer the question, copied word for word with their source "
         "ids. Then a line 'Answer:' followed by the answer."),
 }
+# Optional steps (not prompt rules), switched on the same way:
+#   calculator  the model writes the calculation first; it is worked out exactly and the
+#               results go into the answer prompt (src/generation/calculator.py)
+ANSWER_STEPS = {"calculator"}
 
 
 def make_qa_prompt(answer_style: Sequence[str] = ()) -> ChatPromptTemplate:
-    unknown = set(answer_style) - set(ANSWER_RULES)
+    unknown = set(answer_style) - set(ANSWER_RULES) - ANSWER_STEPS
     if unknown:
         raise ValueError(f"Unknown generation.answer_style: {sorted(unknown)}")
-    extra = "".join(ANSWER_RULES[name] + "\n" for name in answer_style)
+    extra = "".join(ANSWER_RULES[name] + "\n" for name in answer_style if name in ANSWER_RULES)
     return ChatPromptTemplate.from_messages([
         ("system",
          "You are a precise technical assistant answering questions about a document.\n"
@@ -165,6 +170,7 @@ class PreparedAnswer:
     messages: list = field(default_factory=list)
     used_vision: bool = False
     evidence: str = ""  # the whole quote-first reply, when that style is on
+    calculation: Optional[str] = None  # the calculator's lines and results, once run
 
 
 class MultimodalQAChain:
@@ -206,10 +212,35 @@ class MultimodalQAChain:
         docs = self.retrieve(standalone)
         return self.prepare_from_docs(question, docs, chat_history, standalone)
 
+    def _complete(self, prep: PreparedAnswer, messages: list) -> str:
+        """One whole reply from the model that will write the answer."""
+        if prep.images and self.vision_llm is not None:
+            return str(self.vision_llm.bind(images=prep.images).invoke(messages))
+        return str(self.text_llm.invoke(messages))
+
+    def calculate(self, prep: PreparedAnswer) -> None:
+        """The calculator step, for questions that give numbers to work with. Once per
+        answer; on any failure the answer goes on without it."""
+        if prep.calculation is not None:
+            return
+        prep.calculation = ""
+        if not calculator.needs_calculation(prep.question):
+            return
+        try:
+            reply = self._complete(prep, calculator.calculator_messages(prep.messages, prep.question))
+        except Exception as e:
+            logger.warning("Calculator step failed (%s); answering without it", e)
+            return
+        lines = calculator.run(calculator.extract_code(reply))
+        prep.calculation = calculator.format_results(lines)
+        prep.messages = calculator.with_results(prep.messages, lines)
+
     def stream_answer(self, prep: PreparedAnswer) -> Iterator[str]:
         if not prep.docs:
             yield NOT_FOUND
             return
+        if "calculator" in self.answer_style:
+            self.calculate(prep)
         if prep.images and self.vision_llm is not None:
             emitted = False
             try:
