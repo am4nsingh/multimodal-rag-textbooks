@@ -14,6 +14,7 @@ Answers are scored with the current answer keys, so a key fix applies to every r
 
     python eval/report.py            # development and held-out sets
     python eval/report.py --sets dev
+    python eval/report.py --sets test test_up2 test_sn
     python eval/report.py --variants # candidate changes on the second development set
                                      # (eval/run_variants.sh), each against the full pipeline
 """
@@ -40,12 +41,17 @@ RUNGS = [
 ]
 # heldout: the one out-of-the-box run (commit a911a96, before book profiles existed).
 # heldout_setup: the same frozen questions after the open book got its profile.
+# test: the test set's one run on two unseen books (eval/run_testset.sh), each book alone
+# and both together.
 SETS = {"dev": ["book", "book_hard"], "heldout": ["heldout"],
-        "heldout_setup": ["heldout_setup"]}
+        "heldout_setup": ["heldout_setup"],
+        "test_up2": ["test_up2"], "test_sn": ["test_sn"], "test": ["test_up2", "test_sn"]}
 QUESTIONS = {"book": "eval/questions_book.json", "book_hard": "eval/questions_book_hard.json",
              "heldout": "eval/heldout/questions_heldout.json",
              "heldout_setup": "eval/heldout/questions_heldout.json",
-             "dev2": "eval/dev_up1/questions_dev_up1.json"}
+             "dev2": "eval/dev_up1/questions_dev_up1.json",
+             "test_up2": "eval/testset/questions_up2.json",
+             "test_sn": "eval/testset/questions_sn.json"}
 VARIANTS = [
     ("naive", "Naive RAG (for scale)"),
     ("full", "Full pipeline"),
