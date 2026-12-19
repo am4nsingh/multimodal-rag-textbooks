@@ -51,6 +51,7 @@ VARIANTS = [
     ("printed", "+ give the book's printed result"),
     ("quote", "+ quote the evidence, then answer"),
     ("answer9b", "+ 9B answer model (qwen3.5:latest)"),
+    ("calc1", "+ calculator, first version (no math. prefix, 'rounded sensibly')"),
     ("calc", "+ calculator (model writes the sum, code works it out)"),
 ]
 

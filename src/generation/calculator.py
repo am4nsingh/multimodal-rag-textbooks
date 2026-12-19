@@ -27,9 +27,13 @@ FUNCTIONS: Dict[str, Callable] = {
     "sinh": math.sinh, "cosh": math.cosh, "tanh": math.tanh,
     "exp": math.exp, "log": math.log, "ln": math.log, "log10": math.log10,
     "radians": math.radians, "degrees": math.degrees, "abs": abs, "hypot": math.hypot,
-    "min": min, "max": max,
+    "min": min, "max": max, "round": lambda x, n=0: round(x, int(n)),
+    # numpy spellings
+    "arcsin": math.asin, "arccos": math.acos, "arctan": math.atan, "arctan2": math.atan2,
 }
 CONSTANTS = {"pi": math.pi, "e": math.e}
+# Models often write math.sqrt or np.pi; the prefix is accepted and ignored.
+MODULES = {"math", "np", "numpy"}
 _BINARY = {ast.Add: operator.add, ast.Sub: operator.sub, ast.Mult: operator.mul,
            ast.Div: operator.truediv, ast.Pow: operator.pow, ast.Mod: operator.mod}
 _UNARY = {ast.USub: operator.neg, ast.UAdd: operator.pos}
@@ -44,6 +48,7 @@ INSTRUCTION = (
     "- Use only + - * / ** ( ), names assigned above, pi, and sqrt, sin, cos, tan, asin, "
     "acos, atan, atan2, exp, log, log10, radians, degrees, abs, hypot. Angles are in "
     "radians: sin(radians(35)).\n"
+    "- Do not define functions or lambdas; write each value out.\n"
     "- Name each result after what it is.\n"
     "Example:\n```python\nmass_kg = 2.0\nspeed_m_s = 3.0\n"
     "kinetic_energy_J = 0.5 * mass_kg * speed_m_s**2\n```\n\n"
@@ -57,10 +62,13 @@ def needs_calculation(question: str) -> bool:
     q = re.sub(r"(?i)\b(?:equations?|eqs?\.?|examples?|figures?|figs?\.?|tables?|sections?|"
                r"chapters?|problems?|appendix)\s*[A-Z]?\d+(?:\.\d+)*[a-z]?", " ", question)
     return len(_GIVEN_NUMBER.findall(q)) >= 2
+
+
 RESULTS_NOTE = (
     "\n\nCalculator results, worked out exactly from the calculation below. Use these "
-    "numbers for any value you report (rounded sensibly, with units) instead of doing the "
-    "arithmetic yourself:\n{results}"
+    "numbers for any value you report instead of doing the arithmetic yourself; give them "
+    "with units, to three significant figures (more only if the given values have more):"
+    "\n{results}"
 )
 
 
@@ -86,6 +94,9 @@ def _eval(node: ast.AST, names: Dict[str, float]) -> float:
         if node.id in CONSTANTS:
             return CONSTANTS[node.id]
         raise CalculationError(f"unknown name {node.id}")
+    if isinstance(node, ast.Attribute) and isinstance(node.value, ast.Name) \
+            and node.value.id in MODULES and node.attr in CONSTANTS:
+        return CONSTANTS[node.attr]
     if isinstance(node, ast.BinOp) and type(node.op) in _BINARY:
         left, right = _eval(node.left, names), _eval(node.right, names)
         if isinstance(node.op, ast.Pow) and abs(right) > 1000:
@@ -93,9 +104,15 @@ def _eval(node: ast.AST, names: Dict[str, float]) -> float:
         return float(_BINARY[type(node.op)](left, right))
     if isinstance(node, ast.UnaryOp) and type(node.op) in _UNARY:
         return _UNARY[type(node.op)](_eval(node.operand, names))
-    if isinstance(node, ast.Call) and isinstance(node.func, ast.Name) \
-            and node.func.id in FUNCTIONS and not node.keywords:
-        return float(FUNCTIONS[node.func.id](*(_eval(a, names) for a in node.args)))
+    if isinstance(node, ast.Call) and not node.keywords:
+        f = node.func
+        if isinstance(f, ast.Attribute) and isinstance(f.value, ast.Name) \
+                and f.value.id in MODULES:
+            name = f.attr
+        else:
+            name = f.id if isinstance(f, ast.Name) else ""
+        if name in FUNCTIONS:
+            return float(FUNCTIONS[name](*(_eval(a, names) for a in node.args)))
     raise CalculationError(f"not allowed: {ast.dump(node)[:60]}")
 
 

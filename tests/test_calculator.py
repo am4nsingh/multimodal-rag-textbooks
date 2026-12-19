@@ -19,6 +19,9 @@ def test_arithmetic_and_functions():
     assert round(v["v"], 1) == 106.3 and round(v["theta"], 1) == 41.2
     assert math.isclose(values("g = 4 * pi**2 * 0.75 / 1.7357**2")["g"], 9.8281, rel_tol=1e-4)
     assert values("Fx, Fy = 3.0, 4.0\nF = hypot(Fx, Fy)")["F"] == 5.0
+    v = values("a = math.sqrt(16.0)\nb = np.pi\nc = round(2.346, 2)\nd = np.arctan2(1, 1)")
+    assert v["a"] == 4.0 and v["b"] == math.pi and v["c"] == 2.35 and v["d"] == math.pi / 4
+    assert values("x = os.system(1)")["x"] is None  # only the maths modules
 
 
 def test_nothing_but_arithmetic_runs():
