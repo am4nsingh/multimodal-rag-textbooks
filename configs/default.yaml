@@ -19,6 +19,9 @@ models:
   text_llm: "qwen3.5:4b"
   vision_llm: "qwen3.5:4b"
   grader_llm: "qwen3.5:4b"
+  # Model that writes the answers; empty = text_llm / vision_llm. Changing it does not
+  # rebuild the index.
+  answer_llm: ""
   # ColPali vision retriever
   # colpali-v1.2 (~3B params, ~6 GB fp16) fits 8 GB VRAM
   # vidore/colqwen2.5-v0.2 is stronger but needs ~9 GB+

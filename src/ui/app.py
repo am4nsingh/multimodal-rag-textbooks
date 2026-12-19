@@ -96,7 +96,8 @@ def _build_session(config: dict, config_json: str, pdf_path: str, mode: str, use
     pipeline = get_hybrid_pipeline(config_json)
     pipeline.set_llm(text_llm)
     chain = MultimodalQAChain(
-        pipeline, text_llm, make_llm(config, "vision"), source_ids=[stats["source_id"]],
+        pipeline, make_llm(config, "answer"), make_llm(config, "answer_vision"),
+        source_ids=[stats["source_id"]],
         answer_style=config.get("generation", {}).get("answer_style") or (),
     )
     session.update(chain=chain, status=(

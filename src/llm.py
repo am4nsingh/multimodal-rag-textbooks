@@ -17,6 +17,7 @@ def make_llm(config: dict, role: str = "text"):
       - ``text``:   answer generation, query rewriting, table summaries
       - ``vision``: image summaries and answers that include images
       - ``grader``: short JSON-mode judgements (relevance grading)
+      - ``answer`` / ``answer_vision``: writing answers (``models.answer_llm`` if set)
 
     ``reasoning=False`` disables "thinking" output on hybrid-reasoning models
     (Qwen3.x, Gemma 4) so responses contain only the answer.
@@ -29,6 +30,10 @@ def make_llm(config: dict, role: str = "text"):
         "text": models["text_llm"],
         "vision": models["vision_llm"],
         "grader": models.get("grader_llm", models["text_llm"]),
+        # The model that writes answers; empty means the text/vision models. Separate so
+        # a different answer model can be tried without rebuilding the index.
+        "answer": models.get("answer_llm") or models["text_llm"],
+        "answer_vision": models.get("answer_llm") or models["vision_llm"],
     }[role]
 
     kwargs: dict = dict(

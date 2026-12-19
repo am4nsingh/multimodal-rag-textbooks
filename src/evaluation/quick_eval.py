@@ -175,7 +175,8 @@ def build_chain(config: Dict[str, Any], pdf: str, pipeline=None, baseline: str =
 
         retriever = NaiveRetriever(pipeline, pdf, stats["source_id"], baseline, text, vision)
     style = config.get("generation", {}).get("answer_style") or ()
-    return MultimodalQAChain(retriever, text, vision, source_ids=[stats["source_id"]],
+    return MultimodalQAChain(retriever, make_llm(config, "answer"),
+                             make_llm(config, "answer_vision"), source_ids=[stats["source_id"]],
                              answer_style=style), pipeline
 
 
