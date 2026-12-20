@@ -41,6 +41,7 @@ RUNGS = [
     ("L4_reranker", "+ reranker and exact look-ups"),
     ("L5_full", "+ table rows and whole examples (full pipeline)"),
     ("L6_calc", "+ calculator (model writes the sum, code works it out)"),
+    ("L7_units", "+ calculator with units, a unit check and stating the result"),
 ]
 # heldout: the one out-of-the-box run (commit a911a96, before book profiles existed).
 # heldout_setup: the same frozen questions after the open book got its profile.
@@ -66,6 +67,7 @@ VARIANTS = [
     ("answer9b", "+ 9B answer model (qwen3.5:latest)"),
     ("calc1", "+ calculator, first version (no math. prefix, 'rounded sensibly')"),
     ("calc", "+ calculator (model writes the sum, code works it out)"),
+    ("units", "+ calculator with units, a unit check and stating the result"),
 ]
 
 
