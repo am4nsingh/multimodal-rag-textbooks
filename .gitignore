@@ -84,3 +84,6 @@ private_keys/
 # Local only
 .git.broken/
 .claude/settings.local.json
+
+# Project notes, kept local
+docs/

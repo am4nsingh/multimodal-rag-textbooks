@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Runs the comparison in docs/RESULTS_AND_DECISIONS.md on both question sets.
+# Runs the settings comparison on both question sets.
 # Each line: name, then the settings that differ from configs/default.yaml.
 # About 14 minutes per line on an RTX 4060 laptop. Results: eval/runs/<set>_<name>.json
 cd "$(dirname "$0")/.."

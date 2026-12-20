@@ -17,8 +17,7 @@ defaults (`src/retriever/book_profile.py`), which fit the development book.
 
 ## Setting up a new book
 
-Use checks of how the pages are read, not test questions (see `docs/HOW_IT_WORKS.md`,
-"Using another book"):
+Use checks of how the pages are read, not test questions:
 
 1. `python scripts/inspect_fonts.py book.pdf`: unknown symbol fonts? Add them to
    `src/retriever/glyph_maps.py`. No maths fonts at all, but formulas on the page? The book
