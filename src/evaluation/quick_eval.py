@@ -31,7 +31,7 @@ import statistics
 import time
 import unicodedata
 from pathlib import Path
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, List, NamedTuple, Optional
 
 from src.config import load_config
 from src.generation.qa import NOT_FOUND
@@ -100,28 +100,178 @@ def _rounding_unit(key: str) -> float:
     return 10.0 ** zeros if zeros and len(digits) - zeros >= 2 else 1.0
 
 
-def _has_number(answer: str, key: str) -> bool:
+_SUPERSCRIPTS = str.maketrans("⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺", "0123456789-+")
+
+
+def _quantity_text(text: str) -> str:
+    """Text with numbers, powers of ten and units in one spelling.
+
+    ``8.24 \\times 10^{-8}\\,\\mathrm{N}``, ``8.24 × 10⁻⁸ N`` and ``8.24e-8 N`` all become
+    ``8.24 × 10^-8 N``; ``59.1^{\\circ}\\text{C}`` becomes ``59.1°C``.
+    """
+    s = text.replace("$", "").replace("{,}", ",")
+    s = re.sub(r"(?<=\d)\\[,;!: ](?=\d{3})", "", s)
+    s = re.sub(r"\\(?:overline|bar|dot)\{(\d+)\}", r"\1", s)
+    s = re.sub(r"[⁻⁺]?[⁰¹²³⁴⁵⁶⁷⁸⁹]+", lambda m: "^" + m.group().translate(_SUPERSCRIPTS), s)
+    s = re.sub(r"\^\s*\{?\s*\\circ\s*\}?|\\circ(?![A-Za-z])|\\degree(?![A-Za-z])", "°", s)
+    s = re.sub(r"\\times(?![A-Za-z])", "×", s)
+    s = re.sub(r"\\cdot(?![A-Za-z])", "·", s)
+    s = re.sub(r"\\(?:mu|micro)(?![A-Za-z])", "μ", s)
+    s = re.sub(r"\\Omega(?![A-Za-z])", "Ω", s)
+    s = re.sub(r"\\[A-Za-z]+|\\.", " ", s)
+    s = s.replace("}{", " ").replace("{", "").replace("}", "")  # \\frac{a}{3.7}: two numbers
+    s = s.replace("−", "-").replace("–", "-")
+    s = re.sub(r"μ\s+(?=[A-Za-zΩ])", "μ", s.replace("µ", "μ"))  # \mu\,\text{V}
+    s = re.sub(r"(?<=10)\*\*(?=[-+]?\d)", "^", s)  # 10**-6
+    return re.sub(r"°\s*([CF])(?![A-Za-z])", r"°\1", s)
+
+
+# A number: mantissa, then a power of ten (× 10^-6, e-6) or a bare power (10^8), then a unit.
+_MANTISSA = r"\d{1,3}(?:,\d{3})+(?:\.\d+)?(?![\d,])|\d+(?:\.\d+)?"
+_UNIT_ATOM = r"(?:°[CF]?|%|[A-Za-zμΩ]+(?:\^-?\d+)?)"
+_QUANTITY = re.compile(
+    rf"(?<![A-Za-z\u0370-\u03ff_\d.^])(?<!\^-)(?<!\^\+)(?P<m>{_MANTISSA})"
+    r"(?:\s*[×x·*]\s*10\s*\^\s*\(?\s*(?P<x>[-+]?\d+)\s*\)?"
+    r"|\s?E(?P<e1>[-+]?\d+)(?![A-Za-z])|e(?P<e2>[-+]?\d+)(?![A-Za-z])"
+    r"|\s*\^\s*\(?\s*(?P<p>[-+]?\d+)\s*\)?)?"
+    rf"(?:[ \t]*(?P<u>{_UNIT_ATOM}(?:[/·]{_UNIT_ATOM})*))?")
+_PREFIXES = {"p": 1e-12, "n": 1e-9, "μ": 1e-6, "u": 1e-6, "m": 1e-3, "c": 1e-2, "k": 1e3,
+             "M": 1e6, "G": 1e9}
+_UNITS = {"m", "g", "s", "A", "V", "W", "J", "N", "C", "Hz", "Pa", "Ω", "F", "H", "T", "K",
+          "eV", "L", "mol", "Wb", "rad", "h", "min", "°C", "°F", "°", "%"}
+_NO_PREFIX = {"h", "min", "°C", "°F", "°", "%", "rad", "mol"}
+
+
+def _unit(token: Optional[str]):
+    """(factor to SI, unit without prefixes) for units like mA, kJ, cm^3, g/cm^3, km/h; None
+    for anything else (a word after the number, or an unknown unit)."""
+    if not token:
+        return None
+    factor, parts, sign = 1.0, [], 1
+    for piece in re.split(r"(?=[/·])", token):
+        if piece.startswith("/"):
+            sign = -1  # J/kg·°C: everything after the slash divides
+        m = re.fullmatch(r"[/·]?(°[CF]?|%|[A-Za-zμΩ]+)(?:\^(-?\d+))?", piece)
+        if not m:
+            return None
+        name, power = m.group(1), int(m.group(2) or 1)
+        name = "h" if name == "hr" else name
+        if name in _UNITS:
+            scale = 1.0
+        elif name[0] in _PREFIXES and name[1:] in _UNITS - _NO_PREFIX:
+            scale, name = _PREFIXES[name[0]], name[1:]
+        else:
+            return None
+        factor *= scale ** (power * sign)
+        parts.append(("/" if sign < 0 else "") + name + (f"^{power}" if power != 1 else ""))
+    return factor, "".join(parts)
+
+
+class _Quantity(NamedTuple):
+    value: float                # as written, power of ten included
+    rounding: float             # unit of its last significant digit
+    unit: Optional[tuple]       # (factor to SI, unit without prefixes), or None
+    mantissa: Optional[float]   # the part before "× 10^n", if written that way
+    negative: bool
+    match: Any
+
+
+def _quantities(text: str) -> List[_Quantity]:
+    """Every number in the text."""
+    out = []
+    text = _quantity_text(text)
+    for m in _QUANTITY.finditer(text):
+        mantissa = m.group("m")
+        exponent = m.group("x") or m.group("e1") or m.group("e2")
+        if m.group("p") is not None and mantissa == "10":  # 10^8 is a power of ten
+            mantissa, exponent = "1", m.group("p")
+        power = int(exponent) if exponent else 0
+        if abs(power) > 300:
+            continue  # not a physical value
+        scale = 10.0 ** power
+        number = float(mantissa.replace(",", ""))
+        out.append(_Quantity(number * scale, _rounding_unit(mantissa) * scale,
+                             _unit(m.group("u")), number if exponent else None,
+                             bool(re.search(r"-\s*$", text[max(0, m.start() - 3):m.start()])),
+                             m))
+    return out
+
+
+class _Key(NamedTuple):
+    value: float
+    rounding: float
+    unit: Optional[tuple]
+    bare: bool                  # no power of ten and no unit, like 1.004
+    sign: Optional[str]         # "-" or "+" if the key states one
+
+
+def _numeric_key(key: str) -> Optional[_Key]:
+    """The key read as one number with an optional known unit, or None if it is not."""
+    text = _quantity_text(key).strip().rstrip(".")
+    sign = re.match(r"[-+]\s*", text)
+    text = text[sign.end():] if sign else text
+    found = _quantities(text)
+    if len(found) != 1:
+        return None
+    q = found[0]
+    if q.match.start() != 0 or q.match.end() != len(text):
+        return None
+    if q.match.group("u") and q.unit is None:
+        return None  # "4 nodes": a number and a word, matched as text
+    bare = q.mantissa is None and q.unit is None and q.match.group("p") is None
+    return _Key(q.value, q.rounding, q.unit, bare, sign.group().strip() if sign else None)
+
+
+def _close(a: float, k: float, rounding: float) -> bool:
+    return abs(a - k) * 2 < rounding * (1 - 1e-9)
+
+
+def _has_quantity(answer: str, key: _Key) -> bool:
     """A number in the answer rounds to the key, the way the book rounded it.
 
     441 N matches a printed 440 N and 9.8281 matches 9.83, but 9.800 does not match 9.83 and
-    0.0125 does not match 0.012. Signs are ignored, as before.
+    0.0125 does not match 0.012. Powers of ten are part of the number (7.94 × 10^-6 matches
+    7.9e-6, 0.180 does not match 180). A key with a unit needs a number with the same unit,
+    prefixes compared by value (37.7 mA matches 0.038 A); a key without a unit also matches
+    a number whose prefixed unit gives the same value (7.94 μV matches 7.9 × 10^-6). A bare
+    key such as 1.004 also matches the first part of 1.004 × 10^-6: question writers often
+    gave the power of ten as a key of its own. Signs are ignored unless the key has one
+    (-539 needs a minus, as when such keys were matched as text).
     """
-    k = float(key.replace(",", ""))
-    unit = _rounding_unit(key)
-    for m in re.finditer(rf"{_NOT_A_VALUE}(?:{_ONE_NUMBER})", _raw_numbers_text(answer)):
-        if abs(float(m.group().replace(",", "")) - k) * 2 < unit * (1 - 1e-9):
+    for q in _quantities(answer):
+        if key.sign == "-" and not q.negative:
+            continue
+        if key.bare and q.mantissa is not None and _close(q.mantissa, key.value, key.rounding):
+            return True
+        if key.unit is not None:
+            if q.unit is not None and q.unit[1] == key.unit[1] and _close(
+                    q.value * q.unit[0], key.value * key.unit[0], key.rounding * key.unit[0]):
+                return True
+        elif _close(q.value, key.value, key.rounding) or q.unit is not None and \
+                _close(q.value * q.unit[0], key.value, key.rounding):
             return True
     return False
 
 
+def _has_text(text: str, a: str) -> bool:
+    """The key's plain spelling occurs, but not starting after a decimal point or stopping
+    inside a decimal ("180kj" is not in "0.180kj"). Other digits next to it are allowed: in
+    plain text subscripts and exponents run together ("ε02qz", "v22")."""
+    before = r"(?<!\.)(?<!\.\d)(?<!\.\d\d)" if a[:1].isdigit() else ""
+    after = r"(?!\.\d)" if a[-1:].isdigit() else ""
+    return bool(re.search(before + re.escape(a) + after, text))
+
+
 def has_fact(answer: str, alternatives: List[str]) -> bool:
-    """One of the accepted spellings occurs. A key that is one number matches a number in
-    the answer that rounds to it; a list of numbers ("1, 3, 5") matches with any spacing."""
+    """One of the accepted spellings occurs. A key that is one number (with a power of ten or
+    a unit, if any) matches a number in the answer that rounds to it; a list of numbers
+    ("1, 3, 5") matches with any spacing."""
     text = plain(answer)
     for alt in alternatives:
         a = plain(alt)
-        if re.fullmatch(_ONE_NUMBER, a):
-            if _has_number(answer, a):
+        number = _numeric_key(alt)
+        if number is not None:
+            if _has_quantity(answer, number):
                 return True
         elif re.fullmatch(r"[\d.,]+", a):
             # A list of numbers: look in the raw text, commas spaced any way, so that digits
@@ -129,7 +279,7 @@ def has_fact(answer: str, alternatives: List[str]) -> bool:
             raw = re.sub(r"\s*,\s*", ",", _raw_numbers_text(answer))
             if re.search(rf"{_NOT_A_VALUE}{re.escape(a)}(?!\d)", raw):
                 return True
-        elif a in text:
+        elif a and _has_text(text, a):
             return True
     return False
 

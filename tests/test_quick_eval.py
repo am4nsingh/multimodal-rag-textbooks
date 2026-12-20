@@ -44,6 +44,49 @@ class TestFactMatching:
         assert not has_fact("T = 0.500 s [S5]", ["5.0"]) and not has_fact("v_4 = 2 m/s", ["4"])
         assert has_fact(r"1 psi \approx6894.76 Pa", ["6895"])
 
+    def test_powers_of_ten_and_units_are_numbers(self):
+        # A key with a power of ten or a unit is rounded like a bare number.
+        assert has_fact(r"$V = 7.94\,\mu\mathrm{V}$", ["7.9 μV"])
+        assert has_fact("V = 7.94 × 10⁻⁶ V", ["7.9e-6"])
+        assert has_fact(r"$F = 8.25 \times 10^{-8}\,\mathrm{N}$", ["8.25 × 10^-8"])
+        assert not has_fact(r"$F = 8.24 \times 10^{-8}\,\mathrm{N}$", ["8.25 × 10^-8"])
+        assert has_fact(r"emf $= 0.500\,\mathrm{V}$", ["0.50 V"])
+        assert has_fact("W = 1.80 × 10^5 J", ["180 kJ"]) and has_fact("W = 180,000 J", ["180 kJ"])
+        assert has_fact(r"$59.1^{\circ}\mathrm{C}$", ["59.1 °C"])
+        assert has_fact("rho = 2.70 g/cm^3", ["2700 kg/m^3"])
+
+    def test_prefixes_are_compared_by_value(self):
+        assert has_fact("I = 37.7 mA", ["0.038 A"])
+        assert has_fact(r"$7.94\,\mu\mathrm{V}$", ["7.9 × 10^-6"])  # key without a unit
+        assert has_fact("C = 7.55 × 10^-7 F", ["0.755 μF"])
+        assert has_fact("v = 0.454 mm/s", ["4.54 × 10^-4"])
+        assert not has_fact("I = 0.50 A", ["0.50 V"])  # another unit
+        assert not has_fact("d = 6.12 cm", ["6.02 cm"])
+
+    def test_bare_power_of_ten(self):
+        assert has_fact(r"on the order of $10^{8}\,\mathrm{m/s}$", ["10^8"])
+        assert has_fact("about 10⁸ m/s", ["10^{8}"])
+        assert not has_fact("108 m/s", ["10^8"])
+        assert not has_fact(r"$3.00 \times 10^{8}$ m/s", ["108"])
+
+    def test_no_match_inside_a_longer_number(self):
+        assert not has_fact(r"W = $0.180\,\mathrm{kJ}$", ["180 kJ"])
+        assert not has_fact(r"W = $0.180\,\mathrm{kJ}$", ["180 kj"])  # a unit as plain text
+        assert not has_fact("W = 1180 kJ", ["180 kJ"])
+        # Subscripts and exponents still sit next to digits in formula keys.
+        assert has_fact(r"$E = \frac{1}{4\pi\varepsilon_0}\frac{2qz}{(z^2+d^2)}$", ["2qz"])
+        assert has_fact(r"$C = 4\pi\varepsilon_0 R_1 \quad (8.4)$", ["4πε0R1"])
+
+    def test_bare_key_matches_the_first_part_of_a_power_of_ten(self):
+        # Writers often gave 1.004 and 10^-6 as two keys.
+        assert has_fact(r"$1.004 \times 10^{-6}$ m^2/s", ["1.004"])
+        assert has_fact(r"$\frac{\varepsilon / D}{3.7}$", ["3.7"])
+
+    def test_signs(self):
+        assert has_fact("f = -2.4 N", ["2.4"])  # ignored when the key has none
+        assert has_fact("V = −539.4 V", ["-539"])
+        assert not has_fact("V = 539.4 V", ["-539"])  # the key asks for the minus
+
     def test_number_lists_with_any_spacing(self):
         assert has_fact(r"$f_n = n\frac{v}{4L}, \ n = 1 , 3 , 5 , \ldots$", ["1, 3, 5"])
         assert has_fact("n = 1,3,5,...", ["1, 3, 5"])
