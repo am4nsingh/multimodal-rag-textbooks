@@ -45,13 +45,16 @@ RUNGS = [
 # and both together.
 SETS = {"dev": ["book", "book_hard"], "heldout": ["heldout"],
         "heldout_setup": ["heldout_setup"],
-        "test_up2": ["test_up2"], "test_sn": ["test_sn"], "test": ["test_up2", "test_sn"]}
+        "test_up2": ["test_up2"], "test_sn": ["test_sn"], "test": ["test_up2", "test_sn"],
+        "dev3_up2": ["dev3_up2"], "dev3_sn": ["dev3_sn"], "dev3": ["dev3_up2", "dev3_sn"]}
 QUESTIONS = {"book": "eval/questions_book.json", "book_hard": "eval/questions_book_hard.json",
              "heldout": "eval/heldout/questions_heldout.json",
              "heldout_setup": "eval/heldout/questions_heldout.json",
              "dev2": "eval/dev_up1/questions_dev_up1.json",
              "test_up2": "eval/testset/questions_up2.json",
-             "test_sn": "eval/testset/questions_sn.json"}
+             "test_sn": "eval/testset/questions_sn.json",
+             "dev3_up2": "eval/dev3/questions_dev3_up2.json",
+             "dev3_sn": "eval/dev3/questions_dev3_sn.json"}
 VARIANTS = [
     ("naive", "Naive RAG (for scale)"),
     ("full", "Full pipeline"),

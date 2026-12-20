@@ -1,0 +1,1200 @@
+[
+ {
+  "type": "concept",
+  "drawn_page": 887,
+  "question": "Why can we not observe double-slit-style interference for macroscopic objects like two people with energies of many joules, and what order of magnitude is the wavelength of such objects?",
+  "key_facts": [
+   [
+    "10^-34",
+    "10^{-34}",
+    "10−34",
+    "1e-34"
+   ]
+  ],
+  "evidence_pages": [
+   887
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 740,
+  "question": "A solenoid has 1000 turns of wire wound on a cylindrical core 10 cm long and carries 1.0 A. What is the magnetic field inside if the core is air, and what is it if the core is iron with relative permeability mu/mu_0 = 4,000?",
+  "key_facts": [
+   [
+    "0.013"
+   ],
+   [
+    "52 T",
+    "52"
+   ]
+  ],
+  "evidence_pages": [
+   740
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "equation",
+  "drawn_page": 693,
+  "question": "In the book's units (Coulomb constant k, speed of light c), how does the magnetic field's energy dU_m in a small volume dv depend on the field strength B?",
+  "key_facts": [
+   [
+    "c^2/(8πk)",
+    "c^2/8πk",
+    "\\frac{c^2}{8\\pi k}",
+    "c^{2}/8\\pi k"
+   ]
+  ],
+  "evidence_pages": [
+   693
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "concept",
+  "drawn_page": 884,
+  "question": "In 1924 Bohr and collaborators proposed that the detections of a single photon by two separated cameras (each with a 50% chance) are independent. What probability would that give for both cameras detecting a photon, and what physical principle would this violate in an individual event?",
+  "key_facts": [
+   [
+    "1/4",
+    "0.25",
+    "one quarter",
+    "one-quarter"
+   ],
+   [
+    "conservation of energy",
+    "energy conservation",
+    "energy"
+   ]
+  ],
+  "evidence_pages": [
+   884
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 119,
+  "question": "Water fills a U-shaped tube of constant cross-section A to a total length L of filled tube, and oscillates back and forth. Assuming all the water moves with the same velocity as the surface, and with water density rho, what is its period of oscillation?",
+  "key_facts": [
+   [
+    "2π√(L/2g)",
+    "2\\pi\\sqrt{\\frac{L}{2g}}",
+    "2πsqrt(L/2g)",
+    "2 pi sqrt(L/2g)",
+    "sqrt(L/2g)",
+    "\\sqrt{\\frac{L}{2g}}"
+   ]
+  ],
+  "evidence_pages": [
+   119
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "concept",
+  "drawn_page": 972,
+  "question": "What two properties does the book say the time evolution of the wavefunction, governed by the Schrodinger equation, has when it is described as deterministic and unitary?",
+  "key_facts": [
+   [
+    "probability"
+   ],
+   [
+    "information"
+   ]
+  ],
+  "evidence_pages": [
+   972
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 161,
+  "question": "Cindy rappels down a cliff at constant speed, hopping off the rock face with her feet on the cliff as she pushes off. Which force is the only unbalanced horizontal force on her, and what does it do to her motion?",
+  "key_facts": [
+   [
+    "normal"
+   ],
+   [
+    "accelerat"
+   ]
+  ],
+  "evidence_pages": [
+   161
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "equation",
+  "drawn_page": 184,
+  "question": "For a driven damped oscillator with large quality factor Q and natural frequency omega_o, what is the approximate full width at half maximum of the resonance curve of energy versus driving frequency?",
+  "key_facts": [
+   [
+    "ωo/Q",
+    "ω_o/Q",
+    "\\omega_o/Q",
+    "\\frac{\\omega_o}{Q}",
+    "omega_o/Q",
+    "ω0/Q"
+   ]
+  ],
+  "evidence_pages": [
+   184
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 262,
+  "question": "In the book's wrench example, a force F is applied at distance r from the axis, making an angle theta with the line joining the axis to the point of application. Write the magnitude of the torque in terms of r, |F| and theta.",
+  "key_facts": [
+   [
+    "r|F|sinθ",
+    "r|F| sin θ",
+    "r|F|\\sin\\theta",
+    "rFsin"
+   ]
+  ],
+  "evidence_pages": [
+   262
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "concept",
+  "drawn_page": 744,
+  "question": "Why does the book's one-dimensional chain-of-compass-needles model fail as an explanation of real ferromagnetism, and what kind of theory is needed for a full explanation?",
+  "key_facts": [
+   [
+    "opposite",
+    "alternating"
+   ],
+   [
+    "quantum"
+   ]
+  ],
+  "evidence_pages": [
+   744
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 870,
+  "question": "The probability distribution for the time t at which an atom decays has the form D(t) = k 0.5^(t/t_1/2), where t_1/2 is the half-life and k is a constant. Requiring that the atom is certain to decay eventually (the distribution integrates to 1 from t = 0 to infinity), what is k?",
+  "key_facts": [
+   [
+    "ln 2/t_{1/2}",
+    "ln2/t_1/2",
+    "\\frac{\\ln 2}{t_{1/2}}",
+    "ln 2/t_1/2",
+    "(ln 2)/t_1/2",
+    "0.693/t"
+   ]
+  ],
+  "evidence_pages": [
+   870
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "equation",
+  "drawn_page": 405,
+  "question": "In the book's relativistic units where distance and time are measured in the same units (c = 1), what formula gives the factor gamma in terms of velocity v?",
+  "key_facts": [
+   [
+    "1/√(1−v^2)",
+    "1/sqrt(1-v^2)",
+    "\\frac{1}{\\sqrt{1-v^2}}",
+    "1/√(1-v^2)",
+    "(1-v^2)^{-1/2}"
+   ]
+  ],
+  "evidence_pages": [
+   405
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "equation",
+  "drawn_page": 699,
+  "question": "What is the general result in the book for the magnetic field dB produced at displacement r by a short piece d-ell of a wire carrying current I (using Coulomb constant k and speed of light c)?",
+  "key_facts": [
+   [
+    "c^2r^3",
+    "c^2 r^3",
+    "c^{2}r^{3}",
+    "c²r³"
+   ],
+   [
+    "cross product",
+    "×",
+    "\\times"
+   ]
+  ],
+  "evidence_pages": [
+   699
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "concept",
+  "drawn_page": 60,
+  "question": "In a simple experiment, a 400-gram shoe and a 2-gram penny dropped side by side hit the floor together. Why is this result surprising to a physicist but not to a layperson's logic about same-material objects, and what does it suggest about the two kinds of mass?",
+  "key_facts": [
+   [
+    "different substances",
+    "different substance",
+    "different materials",
+    "different material"
+   ],
+   [
+    "inertial"
+   ]
+  ],
+  "evidence_pages": [
+   60,
+   61
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 938,
+  "question": "When a free neutron undergoes beta decay, why could it not decay only into a proton and an electron, and what particle must also be emitted to conserve angular momentum?",
+  "key_facts": [
+   [
+    "antineutrino",
+    "neutrino"
+   ],
+   [
+    "half-integer",
+    "half integer"
+   ]
+  ],
+  "evidence_pages": [
+   938
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "concept",
+  "drawn_page": 480,
+  "question": "What does the Greek word 'atom' literally mean, and which physicist showed experimentally in 1897 that the name was inappropriate?",
+  "key_facts": [
+   [
+    "unsplittable"
+   ],
+   [
+    "Thomson"
+   ]
+  ],
+  "evidence_pages": [
+   480
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 82,
+  "question": "A skater drops from rest through a height of 3 meters into a pool. Using conservation of energy with g of about 10 J/kg·m, what is his speed at the bottom, rounded to one significant figure?",
+  "key_facts": [
+   [
+    "8 m/s",
+    "8"
+   ]
+  ],
+  "evidence_pages": [
+   82
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "concept",
+  "drawn_page": 865,
+  "question": "Besides the average, the book describes another measure of a typical value that is not thrown off by one extremely rich resident in a town's income data. What is it called and how is it defined?",
+  "key_facts": [
+   [
+    "median"
+   ],
+   [
+    "50%",
+    "50 %",
+    "half",
+    "fifty"
+   ]
+  ],
+  "evidence_pages": [
+   865
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "concept",
+  "drawn_page": 434,
+  "question": "How was the bending of starlight by the sun's gravity first confirmed in 1919, and why did the observation have to be made at a particular time?",
+  "key_facts": [
+   [
+    "eclipse"
+   ],
+   [
+    "glare"
+   ]
+  ],
+  "evidence_pages": [
+   434
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "equation",
+  "drawn_page": 694,
+  "question": "By dimensional and proportionality arguments, what form does the magnetic field of a small square current loop (current I, area A) take at distance r in its own plane, with Coulomb constant k and speed of light c, and what is left to be determined?",
+  "key_facts": [
+   [
+    "c^2r^3",
+    "c^2 r^3",
+    "c^{2}r^{3}",
+    "c²r³"
+   ],
+   [
+    "unitless constant",
+    "dimensionless constant",
+    "unitless",
+    "dimensionless"
+   ]
+  ],
+  "evidence_pages": [
+   694
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "concept",
+  "drawn_page": 76,
+  "question": "What measurement did Joule try to make on his honeymoon at a waterfall in order to learn how kinetic energy depends on mass and velocity?",
+  "key_facts": [
+   [
+    "temperature"
+   ],
+   [
+    "heat"
+   ]
+  ],
+  "evidence_pages": [
+   76
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "equation",
+  "drawn_page": 705,
+  "question": "In the book's static-field Maxwell equations (with Coulomb constant k and speed of light c), what is the circulation of the magnetic field Gamma_B around a closed loop, and what is the circulation of the static electric field Gamma_E?",
+  "key_facts": [
+   [
+    "4πk/c^2",
+    "4\\pi k/c^2",
+    "\\frac{4\\pi k}{c^2}",
+    "4πk/c²",
+    "4 pi k/c^2"
+   ],
+   [
+    "I_through",
+    "Ithrough",
+    "I_{through}",
+    "current through"
+   ]
+  ],
+  "evidence_pages": [
+   705
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "concept",
+  "drawn_page": 701,
+  "question": "Why does the Biot-Savart law fail as a description of the magnetic field of a single moving charged particle, and for what kind of problems is it valid?",
+  "key_facts": [
+   [
+    "steady",
+    "static"
+   ],
+   [
+    "delay",
+    "speed of light",
+    "finite speed",
+    "time"
+   ]
+  ],
+  "evidence_pages": [
+   701
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "equation",
+  "drawn_page": 724,
+  "question": "In Maxwell's full equations as the book writes them, what new term appears in the equation for the circulation of the magnetic field (c^2 Gamma_B), beyond the current term 4 pi k I_through, and what does it mean physically?",
+  "key_facts": [
+   [
+    "∂ΦE/∂t",
+    "\\partial\\Phi_E",
+    "dΦE/dt",
+    "\\frac{\\partial \\Phi_E}{\\partial t}",
+    "rate of change of electric flux",
+    "changing electric flux",
+    "changing electric field"
+   ],
+   [
+    "curly magnetic",
+    "induce",
+    "induced magnetic"
+   ]
+  ],
+  "evidence_pages": [
+   724
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 64,
+  "question": "The speed of sound in air is only 340 m/s, yet because of the Earth's rotation most people are moving faster than that. Why don't we experience sonic booms all the time?",
+  "key_facts": [
+   [
+    "relative to the air",
+    "relative to air",
+    "with respect to the air"
+   ]
+  ],
+  "evidence_pages": [
+   64,
+   65
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 425,
+  "question": "In the twin paradox example, Alice stays on earth and Betty travels out and back. Using spacetime intervals with vectors (components in order (t, x)) a = (6, 1) for Alice, and b = (3, 2) and c = (3, -1) for the two legs of Betty's trip, what elapsed times do Alice and Betty experience?",
+  "key_facts": [
+   [
+    "5.9"
+   ],
+   [
+    "5.1"
+   ]
+  ],
+  "evidence_pages": [
+   425,
+   426
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "figure",
+  "drawn_page": 482,
+  "question": "In the book's figure comparing atomic masses to hydrogen's, what are the mass ratios of helium, neon, and scandium atoms to a hydrogen atom, and what does the caption note about them?",
+  "key_facts": [
+   [
+    "3.97"
+   ],
+   [
+    "20.01"
+   ],
+   [
+    "44.60",
+    "44.6"
+   ]
+  ],
+  "evidence_pages": [
+   482
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "concept",
+  "drawn_page": 973,
+  "question": "When solving the one-dimensional Schrodinger equation by the cut-and-paste method, what continuity conditions must be satisfied where the solutions for different regions of the potential are spliced together?",
+  "key_facts": [
+   [
+    "wavefunction",
+    "Ψ",
+    "psi"
+   ],
+   [
+    "derivative",
+    "slope",
+    "∂Ψ/∂x"
+   ]
+  ],
+  "evidence_pages": [
+   973
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 289,
+  "question": "In the book's discussion of precession, how often does the Earth's rotation axis precess, and what body exerts the torque that causes it?",
+  "key_facts": [
+   [
+    "26,000",
+    "26000",
+    "26 000"
+   ],
+   [
+    "moon"
+   ]
+  ],
+  "evidence_pages": [
+   289
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "equation",
+  "drawn_page": 380,
+  "question": "For a pulse of unit amplitude hitting the boundary between two strings, with reflected amplitude R and transmitted amplitude T, what relationship follows from requiring the string height to be continuous at the boundary?",
+  "key_facts": [
+   [
+    "1+R=T",
+    "1 + R = T",
+    "T=1+R",
+    "T = 1 + R"
+   ]
+  ],
+  "evidence_pages": [
+   380
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "equation",
+  "drawn_page": 903,
+  "question": "In the book's derivation of the uncertainty principle for an electron in a box (quantum dot) of length L in its ground state, what are the electron's wavelength and the resulting uncertainty in its momentum?",
+  "key_facts": [
+   [
+    "2L"
+   ],
+   [
+    "h/L"
+   ]
+  ],
+  "evidence_pages": [
+   903
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "equation",
+  "drawn_page": 596,
+  "question": "How does the book express the electric field in terms of the electric potential V in three dimensions, using a gradient?",
+  "key_facts": [
+   [
+    "−∇V",
+    "-∇V",
+    "-\\nabla V",
+    "-\\nabla{V}",
+    "-grad V",
+    "negative gradient"
+   ]
+  ],
+  "evidence_pages": [
+   596
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "figure",
+  "drawn_page": 443,
+  "question": "How does the amount by which the angle sum of a triangle deviates from 180 degrees depend on the triangle's size in a noneuclidean space, as illustrated by cutting an equilateral triangle into four smaller ones?",
+  "key_facts": [
+   [
+    "proportional"
+   ],
+   [
+    "area"
+   ]
+  ],
+  "evidence_pages": [
+   443
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 988,
+  "question": "The wavefunction e^x seems to be a state of definite momentum with imaginary eigenvalue under the momentum operator -i d/dx. How does the book resolve this paradox?",
+  "key_facts": [
+   [
+    "inner product",
+    "⟨Ψ|Ψ⟩",
+    "<Ψ|Ψ>"
+   ],
+   [
+    "infinite",
+    "undefined"
+   ]
+  ],
+  "evidence_pages": [
+   988
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "equation",
+  "drawn_page": 157,
+  "question": "For dry surfaces, what approximate equations does the book give for the maximum force of static friction and for the force of kinetic friction, in terms of the normal force F_n?",
+  "key_facts": [
+   [
+    "μsFn",
+    "\\mu_s F_n",
+    "μ_s F_n",
+    "mu_s F_n",
+    "\\mu_sF_n"
+   ],
+   [
+    "μkFn",
+    "\\mu_k F_n",
+    "μ_k F_n",
+    "mu_k F_n",
+    "\\mu_kF_n"
+   ]
+  ],
+  "evidence_pages": [
+   157
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 864,
+  "question": "A country wants to find very tall people for a basketball team from a pool of 10^8 people. On the graph of the height distribution, the tail above 225 cm is covered by about 35 rectangles, each representing a probability of 0.2 x 10^-7 per cm times 1 cm. What is the probability that a person is over 225 cm, and how many such people are expected in the pool?",
+  "key_facts": [
+   [
+    "70"
+   ],
+   [
+    "7×10^-7",
+    "7 \\times 10^{-7}",
+    "7x10^-7",
+    "7 x 10^-7",
+    "7e-7",
+    "7×10^{-7}"
+   ]
+  ],
+  "evidence_pages": [
+   864
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "concept",
+  "drawn_page": 675,
+  "question": "Why can magnetism, which is a relativistic effect, be strong enough in everyday life to lift a car with an electromagnet even though electrons drift through a wire at only centimeters per second?",
+  "key_facts": [
+   [
+    "neutral"
+   ],
+   [
+    "cancel"
+   ]
+  ],
+  "evidence_pages": [
+   675
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "concept",
+  "drawn_page": 994,
+  "question": "In the book's description of NMR (the basis of medical MRI scans) with a large DC magnetic field of about 3 T, how large is the difference in probability between a proton's spin-down and spin-up states once it reaches thermal equilibrium?",
+  "key_facts": [
+   [
+    "10^-5",
+    "10^{-5}",
+    "10−5",
+    "1e-5"
+   ]
+  ],
+  "evidence_pages": [
+   994
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "concept",
+  "drawn_page": 650,
+  "question": "Under what condition are Gauss' law and Coulomb's law mathematically equivalent, and why does the book say Gauss' law is more fundamental for later topics such as generators and radio antennas?",
+  "key_facts": [
+   [
+    "static",
+    "standing still",
+    "stand still"
+   ],
+   [
+    "valid"
+   ]
+  ],
+  "evidence_pages": [
+   650
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "concept",
+  "drawn_page": 15,
+  "question": "According to the book, under what conditions did physicists learn in the twentieth century that one chemical element could be transformed into another?",
+  "key_facts": [
+   [
+    "star"
+   ],
+   [
+    "bomb",
+    "nuclear"
+   ]
+  ],
+  "evidence_pages": [
+   15
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "concept",
+  "drawn_page": 63,
+  "question": "How does the book define an inertial frame of reference, and what is an example of a frame that is not inertial?",
+  "key_facts": [
+   [
+    "state of motion"
+   ],
+   [
+    "apparent reason",
+    "no reason",
+    "any reason"
+   ]
+  ],
+  "evidence_pages": [
+   63
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 640,
+  "question": "In a stereo crossover circuit, a woofer modeled as a resistor R is driven through a series inductor, with a capacitor in parallel with the woofer. At high frequencies, how does the power drawn by the woofer scale with angular frequency omega, compared with a woofer with only a series inductor?",
+  "key_facts": [
+   [
+    "ω^-4",
+    "ω^{-4}",
+    "\\omega^{-4}",
+    "ω−4",
+    "omega^-4",
+    "omega^{-4}"
+   ],
+   [
+    "ω^-2",
+    "ω^{-2}",
+    "\\omega^{-2}",
+    "ω−2",
+    "omega^-2",
+    "omega^{-2}"
+   ]
+  ],
+  "evidence_pages": [
+   640
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "equation",
+  "drawn_page": 333,
+  "question": "For a monoatomic ideal gas of n atoms, how many degrees of freedom share the kinetic energy, and what is the average kinetic energy in each according to the equipartition theorem (restricted form)?",
+  "key_facts": [
+   [
+    "3n"
+   ],
+   [
+    "1/2 kT",
+    "(1/2)kT",
+    "\\frac{1}{2}kT",
+    "kT/2",
+    "1/2kT",
+    "½kT"
+   ]
+  ],
+  "evidence_pages": [
+   333
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "concept",
+  "drawn_page": 778,
+  "question": "What does Fermat's principle of least time say about the path light takes between two points, and what does it imply about the angles for a reflected ray?",
+  "key_facts": [
+   [
+    "equal"
+   ]
+  ],
+  "evidence_pages": [
+   778
+  ],
+  "review": "dropped key: 'least time' is already in the question."
+ },
+ {
+  "type": "equation",
+  "drawn_page": 505,
+  "question": "In the book's argument about alpha particles scattered from gold versus copper nuclei at the same angle (momentum change proportional to Z/r), by what factor is the area of the 'dartboard ring' (and hence the scattering cross-section) for gold larger than for copper?",
+  "key_facts": [
+   [
+    "(Zgold/Zcopper)^2",
+    "(Z_gold/Z_copper)^2",
+    "(Z_{gold}/Z_{copper})^2",
+    "\\left(\\frac{Z_{gold}}{Z_{copper}}\\right)^2",
+    "square of"
+   ]
+  ],
+  "evidence_pages": [
+   505
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 998,
+  "question": "A digital signal uses square pulses lasting one microsecond to represent 1s. According to the classical frequency-time uncertainty relation discussed in the book, what is the minimum spread in the signal's frequency, and what term for a channel's speed does this explain?",
+  "key_facts": [
+   [
+    "1 MHz",
+    "1MHz",
+    "10^6 Hz"
+   ],
+   [
+    "bandwidth"
+   ]
+  ],
+  "evidence_pages": [
+   998
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 593,
+  "question": "In the book's example relating units of electric field, electric field was first defined in newtons per coulomb but a calculation gave volts per meter. How does the book show these units are consistent?",
+  "key_facts": [
+   [
+    "J = N·m",
+    "J=N·m",
+    "J = N m",
+    "J=Nm",
+    "force times distance",
+    "work equals force times distance",
+    "J = N * m"
+   ]
+  ],
+  "evidence_pages": [
+   593
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 430,
+  "question": "In the book's example of an unequal elastic collision, a 1-kg ball initially at rest is hit by an 8-kg ball moving at 0.9 m/s (same direction of motion before and after, velocities in the same frame). What are the two balls' velocities after the collision?",
+  "key_facts": [
+   [
+    "1.6"
+   ],
+   [
+    "0.7"
+   ]
+  ],
+  "evidence_pages": [
+   430
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "concept",
+  "drawn_page": 383,
+  "question": "How can an optical coating on glass be designed to produce a very weak reflected light wave, according to the analogy with waves on a rope with a middle segment?",
+  "key_facts": [
+   [
+    "destructive"
+   ],
+   [
+    "thickness",
+    "width"
+   ]
+  ],
+  "evidence_pages": [
+   383
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "concept",
+  "drawn_page": 164,
+  "question": "Under what conditions is the tension throughout a rope that passes over a pulley approximately the same on both sides?",
+  "key_facts": [
+   [
+    "negligible mass",
+    "massless",
+    "small mass",
+    "no mass"
+   ],
+   [
+    "friction"
+   ]
+  ],
+  "evidence_pages": [
+   164
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 112,
+  "question": "While water is being brought to a boil on a stove, why does the thermometer reading stick at 100 degrees C during boiling, and where does the burner's energy go?",
+  "key_facts": [
+   [
+    "electrical"
+   ],
+   [
+    "kinetic"
+   ]
+  ],
+  "evidence_pages": [
+   112
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 797,
+  "question": "A convenience store uses a diverging mirror of focal length 3.0 m, and the farthest wall is 7.0 m from the mirror. How far from the mirror is the image of that wall, and by what factor is the image reduced?",
+  "key_facts": [
+   [
+    "2.1"
+   ],
+   [
+    "0.3",
+    "70%",
+    "70 %"
+   ]
+  ],
+  "evidence_pages": [
+   797
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 437,
+  "question": "Show how the relativistic energy E = m gamma c^2 satisfies the correspondence principle: what is the kinetic energy in terms of gamma, and what does it reduce to at speeds small compared with c?",
+  "key_facts": [
+   [
+    "m(γ−1)c^2",
+    "m(γ-1)c^2",
+    "m(\\gamma-1)c^2",
+    "m(\\gamma - 1)c^2",
+    "mγc^2−mc^2",
+    "mγc^2 - mc^2"
+   ],
+   [
+    "1/2 mv^2",
+    "(1/2)mv^2",
+    "\\frac{1}{2}mv^2",
+    "½mv²",
+    "mv^2/2",
+    "1/2mv^2"
+   ]
+  ],
+  "evidence_pages": [
+   437
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 138,
+  "question": "Mr. Nelson's 1400-kg Nissan rear-ends Ms. Chang's stationary 2400-kg Cadillac, and the cars skid together with a joint velocity of 30 km/h immediately after impact. He claims he was going 55 km/h. What was his actual speed before the crash?",
+  "key_facts": [
+   [
+    "80"
+   ]
+  ],
+  "evidence_pages": [
+   138
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "concept",
+  "drawn_page": 775,
+  "question": "What two rules does the reflection of light from a mirror obey?",
+  "key_facts": [
+   [
+    "plane of incidence"
+   ],
+   [
+    "same angle",
+    "equal",
+    "same as"
+   ]
+  ],
+  "evidence_pages": [
+   775
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "concept",
+  "drawn_page": 189,
+  "question": "Below what value of the quality factor Q is a damped system overdamped and non-oscillating, and what Q are most cars' shock absorbers designed to have?",
+  "key_facts": [
+   [
+    "1/2",
+    "0.5",
+    "½"
+   ]
+  ],
+  "evidence_pages": [
+   189
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "concept",
+  "drawn_page": 774,
+  "question": "What experimental observation tells us that a beam of light has no electric charge?",
+  "key_facts": [
+   [
+    "deflect"
+   ]
+  ],
+  "evidence_pages": [
+   774
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "equation",
+  "drawn_page": 816,
+  "question": "When a diffraction situation is scaled up or down uniformly, on what unitless ratio of wavelength and obstacle dimension do the diffraction angles depend?",
+  "key_facts": [
+   [
+    "λ/d",
+    "\\lambda/d",
+    "\\frac{\\lambda}{d}",
+    "lambda/d",
+    "wavelength/d"
+   ]
+  ],
+  "evidence_pages": [
+   816
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 199,
+  "question": "A box is placed on a frictionless horizontal surface and topples over in a complicated tumbling motion, possibly bouncing. What can be said about the path of its center of mass, and why?",
+  "key_facts": [
+   [
+    "vertical",
+    "vertically",
+    "straight down",
+    "straight up and down"
+   ]
+  ],
+  "evidence_pages": [
+   199
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "unanswerable",
+  "question": "What causes a spinning baseball to curve in flight, a phenomenon known as the Magnus effect?",
+  "key_facts": [],
+  "evidence_pages": [],
+  "unanswerable": true,
+  "review": "kept"
+ },
+ {
+  "type": "unanswerable",
+  "question": "Why does a water droplet skitter across a very hot pan instead of boiling away immediately, known as the Leidenfrost effect?",
+  "key_facts": [],
+  "evidence_pages": [],
+  "unanswerable": true,
+  "review": "kept"
+ },
+ {
+  "type": "unanswerable",
+  "question": "What is the Mpemba effect, in which hot water is claimed to freeze faster than cold water?",
+  "key_facts": [],
+  "evidence_pages": [],
+  "unanswerable": true,
+  "review": "kept"
+ },
+ {
+  "type": "unanswerable",
+  "question": "What is the Josephson effect in superconductors?",
+  "key_facts": [],
+  "evidence_pages": [],
+  "unanswerable": true,
+  "review": "kept"
+ },
+ {
+  "type": "unanswerable",
+  "question": "What is the Casimir effect, the attraction between two uncharged metal plates in vacuum?",
+  "key_facts": [],
+  "evidence_pages": [],
+  "unanswerable": true,
+  "review": "kept"
+ },
+ {
+  "type": "unanswerable",
+  "question": "What is the Sagnac effect, and how is it used in ring laser gyroscopes?",
+  "key_facts": [],
+  "evidence_pages": [],
+  "unanswerable": true,
+  "review": "kept"
+ },
+ {
+  "type": "unanswerable",
+  "question": "What is the Seebeck effect, in which a temperature difference across a junction of two metals produces a voltage, used in thermocouples?",
+  "key_facts": [],
+  "evidence_pages": [],
+  "unanswerable": true,
+  "review": "kept"
+ },
+ {
+  "type": "unanswerable",
+  "question": "What was the Franck-Hertz experiment, and what did it show about atomic energy levels?",
+  "key_facts": [],
+  "evidence_pages": [],
+  "unanswerable": true,
+  "review": "kept"
+ },
+ {
+  "type": "unanswerable",
+  "question": "What is the Lamb shift in the hydrogen atom spectrum?",
+  "key_facts": [],
+  "evidence_pages": [],
+  "unanswerable": true,
+  "review": "kept"
+ },
+ {
+  "type": "unanswerable",
+  "question": "What does the Reynolds number tell you about a fluid flow, for example whether it is laminar or turbulent?",
+  "key_facts": [],
+  "evidence_pages": [],
+  "unanswerable": true,
+  "review": "kept"
+ }
+]

@@ -1,0 +1,1946 @@
+[
+ {
+  "type": "example",
+  "drawn_page": 496,
+  "question": "A silver ribbon has a cross section of 1.0 cm by 0.20 cm and carries a current of 100 A along its length. It lies in a uniform magnetic field of 1.5 T perpendicular to the ribbon face, and silver has 5.9 × 10^28 free electrons per cubic meter. What Hall potential appears between the edges of the ribbon?",
+  "key_facts": [
+   [
+    "7.9 × 10^-6",
+    "7.9×10^-6",
+    "7.9 \\times 10^{-6}",
+    "7.9 μV",
+    "7.9 µV",
+    "7.9e-6"
+   ]
+  ],
+  "evidence_pages": [
+   496
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "equation",
+  "drawn_page": 233,
+  "question": "In a uniform electric field E, a flat surface of area A has its unit normal tilted at angle theta from the field direction. What is the electric flux through it, and what are the SI units of electric flux?",
+  "key_facts": [
+   [
+    "EA cos",
+    "EAcos",
+    "E A cos",
+    "E·n̂ A",
+    "\\vec{E}\\cdot\\hat{n}A",
+    "E\\cdot\\hat{n}"
+   ],
+   [
+    "N·m^2/C",
+    "N m^2/C",
+    "N·m²/C",
+    "N\\cdot m^2/C",
+    "newton-meters squared per coulomb",
+    "newton meter squared per coulomb"
+   ]
+  ],
+  "evidence_pages": [
+   233
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "equation",
+  "drawn_page": 131,
+  "question": "Gas in a rigid vessel whose piston is clamped in place is slowly heated by a small amount of heat dQ. What does the first law of thermodynamics reduce to for the change dE_int of the gas, and why?",
+  "key_facts": [
+   [
+    "dE_int = dQ",
+    "dE_{int} = dQ",
+    "dEint = dQ",
+    "dEint=dQ",
+    "= dQ",
+    "equals dQ"
+   ],
+   [
+    "no work",
+    "zero work",
+    "does no work",
+    "dW = 0",
+    "W = 0",
+    "doesn't do work"
+   ]
+  ],
+  "evidence_pages": [
+   131
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "equation",
+  "drawn_page": 524,
+  "question": "For a circular loop of radius R carrying current I, consider one small current element I dl on the loop (dl perpendicular to the line to the field point). How large is the magnitude dB of the field it produces at a point on the loop's axis a distance y from the loop's center?",
+  "key_facts": [
+   [
+    "y^2+R^2",
+    "y^2 + R^2",
+    "y2+R2",
+    "R^2+y^2",
+    "y^{2}+R^{2}"
+   ],
+   [
+    "4π",
+    "4\\pi",
+    "4 pi",
+    "4pi"
+   ]
+  ],
+  "evidence_pages": [
+   524
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "equation",
+  "drawn_page": 249,
+  "question": "For a spherically symmetric charge distribution of radius R, what is the magnitude of the electric field at a point a distance r >= R from the center, and how does it compare with the field of a simpler source?",
+  "key_facts": [
+   [
+    "q_tot",
+    "q_{tot}",
+    "total charge",
+    "Q_tot",
+    "all the charge"
+   ],
+   [
+    "r^2",
+    "r²",
+    "r^{2}"
+   ],
+   [
+    "point charge"
+   ]
+  ],
+  "evidence_pages": [
+   249
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 479,
+  "question": "An alpha particle (charge 3.2 × 10^-19 C) moves through a uniform magnetic field of magnitude 1.5 T pointing along the positive z-axis. It moves in the positive x-direction with speed 5.0 × 10^4 m/s. What is the magnetic force on it (magnitude and direction)?",
+  "key_facts": [
+   [
+    "2.4 × 10^-14",
+    "2.4×10^-14",
+    "2.4 \\times 10^{-14}",
+    "2.4e-14"
+   ],
+   [
+    "-y",
+    "−y",
+    "negative y",
+    "- y",
+    "-j",
+    "−2.4 × 10^-14 N ĵ",
+    "\\hat{j}"
+   ]
+  ],
+  "evidence_pages": [
+   479,
+   480
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 526,
+  "question": "Two coaxial circular loops carry the same current of 0.010 A but in opposite directions. The first has radius 0.5 m and the second radius 1.0 m. A point P on the common axis lies 0.25 m from the plane of the first loop and 0.75 m from the plane of the second, between them. What is the magnitude of the net magnetic field at P?",
+  "key_facts": [
+   [
+    "5.77 × 10^-9",
+    "5.77×10^-9",
+    "5.77 \\times 10^{-9}",
+    "5.77e-9"
+   ]
+  ],
+  "evidence_pages": [
+   526
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "figure",
+  "drawn_page": 184,
+  "question": "What was a Leyden jar made of, and what modern device is it an early version of?",
+  "key_facts": [
+   [
+    "capacitor"
+   ],
+   [
+    "foil",
+    "metal foil",
+    "tin foil"
+   ],
+   [
+    "glass"
+   ]
+  ],
+  "evidence_pages": [
+   184
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "concept",
+  "drawn_page": 379,
+  "question": "In an ordinary conductor, roughly how fast do electrical signals propagate and roughly how fast do the individual charges drift on average (orders of magnitude), and why can the signal move so much faster than the charges?",
+  "key_facts": [
+   [
+    "10^8",
+    "10^{8}",
+    "10⁸"
+   ],
+   [
+    "10^-4",
+    "10^{-4}",
+    "10⁻⁴",
+    "10−4"
+   ]
+  ],
+  "evidence_pages": [
+   379
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 136,
+  "question": "A gasoline-air mixture at 20 °C, 1.00 × 10^5 N/m^2 and 240 cm^3 is compressed quasi-statically and adiabatically to 40 cm^3 in an engine cylinder, treated as an ideal diatomic gas (gamma = 1.4). What are the final pressure and temperature, and how much work is done by the mixture during the compression?",
+  "key_facts": [
+   [
+    "1.23 × 10^6",
+    "1.23×10^6",
+    "1.23 \\times 10^{6}",
+    "1.23e6"
+   ],
+   [
+    "600 K",
+    "600K",
+    "328 °C",
+    "328°C",
+    "328 C"
+   ],
+   [
+    "-63 J",
+    "−63 J",
+    "-63",
+    "−63"
+   ]
+  ],
+  "evidence_pages": [
+   136
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "concept",
+  "drawn_page": 676,
+  "question": "For a plane electromagnetic wave travelling along the x-axis in free space, what does Gauss's law applied to a small box imply about the x-component of the electric field, and which components of E are therefore nonzero?",
+  "key_facts": [
+   [
+    "perpendicular",
+    "transverse"
+   ],
+   [
+    "E_y",
+    "Ey",
+    "E_{y}",
+    "y-component",
+    "y and z",
+    "y- and z-"
+   ]
+  ],
+  "evidence_pages": [
+   676
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 194,
+  "question": "Three small charged objects sit as follows: q2 = -3e is at the origin, q1 = +2e is a distance d above it on the y-axis, and q3 = -5e is a distance 2d from it along the +x axis, with d = 2.0 × 10^-7 m (e = 1.602 × 10^-19 C). Treating q2 as the free test charge, what is the magnitude of the net electrostatic force on q2?",
+  "key_facts": [
+   [
+    "4.08 × 10^-14",
+    "4.08×10^-14",
+    "4.08 \\times 10^{-14}",
+    "4.08e-14"
+   ]
+  ],
+  "evidence_pages": [
+   195
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "figure",
+  "drawn_page": 345,
+  "question": "In the book's model of a cell membrane, which two ions diffuse across the semipermeable membrane, and what net charge does the exterior surface of the membrane acquire?",
+  "key_facts": [
+   [
+    "K+",
+    "K^+",
+    "potassium"
+   ],
+   [
+    "Cl",
+    "chloride"
+   ],
+   [
+    "positive",
+    "positively"
+   ]
+  ],
+  "evidence_pages": [
+   345
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "equation",
+  "drawn_page": 623,
+  "question": "For an underdamped series RLC circuit with inductance L, resistance R and capacitance C, what is the angular frequency omega' of the charge oscillations?",
+  "key_facts": [
+   [
+    "1/LC",
+    "\\frac{1}{LC}",
+    "1/(LC)"
+   ],
+   [
+    "R/2L",
+    "\\frac{R}{2L}",
+    "R/(2L)"
+   ]
+  ],
+  "evidence_pages": [
+   623
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 193,
+  "question": "In a classical model of the hydrogen atom, an electron (charge -e = -1.602 × 10^-19 C) orbits a proton at a distance of 5.29 × 10^-11 m. What is the magnitude of the electrostatic force on the electron?",
+  "key_facts": [
+   [
+    "8.25 × 10^-8",
+    "8.25×10^-8",
+    "8.25 \\times 10^{-8}",
+    "8.25e-8"
+   ]
+  ],
+  "evidence_pages": [
+   193
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "equation",
+  "drawn_page": 673,
+  "question": "In Maxwell's version of Ampère's law (the Ampère-Maxwell law), the line integral of B around a closed loop equals mu_0 times the enclosed current plus one more term. What is that additional term, and what physical source of magnetic field does it represent?",
+  "key_facts": [
+   [
+    "ε0μ0 dΦE/dt",
+    "ε0 μ0 dΦ_E/dt",
+    "\\epsilon_0\\mu_0\\frac{d\\Phi_E}{dt}",
+    "epsilon_0 mu_0 dPhi_E/dt",
+    "ε0μ0dΦE/dt"
+   ],
+   [
+    "changing electric field",
+    "changing electric flux",
+    "time-varying electric",
+    "varying electric",
+    "changing electric"
+   ]
+  ],
+  "evidence_pages": [
+   673
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 480,
+  "question": "An alpha particle (charge 3.2 × 10^-19 C) moves in the negative y-direction at 5.0 × 10^4 m/s through a uniform 1.5 T magnetic field pointing along +z. What is the magnetic force on it (magnitude and direction)?",
+  "key_facts": [
+   [
+    "2.4 × 10^-14",
+    "2.4×10^-14",
+    "2.4 \\times 10^{-14}",
+    "2.4e-14"
+   ],
+   [
+    "negative x",
+    "-x direction",
+    "−x direction",
+    "-x-direction",
+    "−x-direction",
+    "-\\hat{i}",
+    "−î",
+    "-î"
+   ]
+  ],
+  "evidence_pages": [
+   480
+  ],
+  "review": "dropped key: Wrong: the page prints -2.4e-14 N i-hat, the negative x-direction (the writer dropped the minus sign); and 'x' alone would match any answer. Replaced, see add_keys.; added key: The direction the page prints."
+ },
+ {
+  "type": "figure",
+  "drawn_page": 260,
+  "question": "In the Plimpton and Lawton experiment with two concentric conducting spherical shells, if the radial dependence of Coulomb's law were 1/r^(2+delta), what upper limit on delta did they conclude, and what upper limit do more recent measurements give?",
+  "key_facts": [
+   [
+    "2 × 10^-9",
+    "2×10^-9",
+    "2 \\times 10^{-9}"
+   ],
+   [
+    "3 × 10^-16",
+    "3×10^-16",
+    "3 \\times 10^{-16}"
+   ]
+  ],
+  "evidence_pages": [
+   260
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "equation",
+  "drawn_page": 132,
+  "question": "For an ideal gas, how is the molar heat capacity at constant pressure C_p related to the molar heat capacity at constant volume C_V, and how is C_V expressed in terms of the number d of degrees of freedom of a molecule?",
+  "key_facts": [
+   [
+    "C_V + R",
+    "CV + R",
+    "C_V+R",
+    "C_{V} + R",
+    "CV+R"
+   ],
+   [
+    "d/2 R",
+    "(d/2)R",
+    "dR/2",
+    "\\frac{d}{2}R",
+    "d R/2",
+    "(d/2) R"
+   ]
+  ],
+  "evidence_pages": [
+   132
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 429,
+  "question": "Three resistors of 1.00 Ω, 2.00 Ω and 2.00 Ω are connected in parallel to a 3.00 V source. What are the equivalent resistance, the total current supplied by the source, and the total power dissipated?",
+  "key_facts": [
+   [
+    "0.50 Ω",
+    "0.50 ohm",
+    "0.5 Ω",
+    "0.50Ω"
+   ],
+   [
+    "6.00 A",
+    "6.0 A",
+    "6 A"
+   ],
+   [
+    "18.00 W",
+    "18.0 W",
+    "18 W"
+   ]
+  ],
+  "evidence_pages": [
+   429,
+   430
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "figure",
+  "drawn_page": 259,
+  "question": "A positively charged object on an insulating rod is lowered into a cavity inside a neutral metal conductor and touches the inner surface of the cavity. Where does the net charge end up afterward?",
+  "key_facts": [
+   [
+    "outer surface",
+    "outside surface",
+    "outer",
+    "outside"
+   ]
+  ],
+  "evidence_pages": [
+   259
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "equation",
+  "drawn_page": 636,
+  "question": "In the expression v = V0 sin(omega t) for the voltage of a household ac outlet, what are the peak voltage V0 and the angular frequency omega for a typical US house?",
+  "key_facts": [
+   [
+    "170 V",
+    "170V",
+    "170"
+   ],
+   [
+    "120π",
+    "120\\pi",
+    "120 π",
+    "120pi"
+   ]
+  ],
+  "evidence_pages": [
+   636
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 204,
+  "question": "A straight line segment of length L carries uniform line charge density lambda. Using symmetry and integrating, what is the electric field a distance z above the midpoint of the segment?",
+  "key_facts": [
+   [
+    "λL",
+    "\\lambda L",
+    "lambda L"
+   ],
+   [
+    "z^2+L^2/4",
+    "z^2 + L^2/4",
+    "z^2+\\frac{L^2}{4}",
+    "z2+L2/4",
+    "z^{2}+\\frac{L^{2}}{4}"
+   ]
+  ],
+  "evidence_pages": [
+   205
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 151,
+  "question": "A lawn mower has an efficiency of 25.0% and an average power of 3.00 kW. What average work does it deliver in one minute, and what is the minimum heat it discharges into the air in that minute?",
+  "key_facts": [
+   [
+    "180 kJ",
+    "180 kj",
+    "1.8 × 10^5 J",
+    "1.80 × 10^5 J",
+    "180000 J"
+   ],
+   [
+    "540 kJ",
+    "540 kj",
+    "5.4 × 10^5 J",
+    "540000 J"
+   ]
+  ],
+  "evidence_pages": [
+   151,
+   152
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "figure",
+  "drawn_page": 187,
+  "question": "In the book's picture of a carbon atom, what particles make up the nucleus (and how many of each), and what surrounds the nucleus?",
+  "key_facts": [
+   [
+    "six protons",
+    "6 protons"
+   ],
+   [
+    "six neutrons",
+    "6 neutrons"
+   ]
+  ],
+  "evidence_pages": [
+   187
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "equation",
+  "drawn_page": 478,
+  "question": "The SI unit of magnetic field strength, the tesla, can be written in terms of newtons, amperes and meters. How, and how many tesla is the smaller unit called the gauss?",
+  "key_facts": [
+   [
+    "N/(A·m)",
+    "N/A·m",
+    "N/(A m)",
+    "N/(Am)",
+    "\\frac{1 N}{A \\cdot m}",
+    "N/A/m",
+    "newton per ampere-meter",
+    "newton per ampere meter"
+   ],
+   [
+    "10^-4",
+    "10^{-4}",
+    "10−4"
+   ]
+  ],
+  "evidence_pages": [
+   478
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 283,
+  "question": "A +3.0 nC charge Q starts at rest 10 cm from a +5.0 nC charge q fixed at the origin; the Coulomb repulsion accelerates Q away until it is 15 cm from q. What is the change in the potential energy of the two-charge system?",
+  "key_facts": [
+   [
+    "-4.5 × 10^-7",
+    "−4.5 × 10^-7",
+    "-4.5×10^-7",
+    "-4.5 \\times 10^{-7}",
+    "−4.5×10^-7",
+    "4.5 × 10^-7",
+    "4.5×10^-7"
+   ]
+  ],
+  "evidence_pages": [
+   284
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 647,
+  "question": "A series RLC circuit with R = 4.00 Ω, L = 3.00 × 10^-3 H and C = 8.00 × 10^-4 F is driven by an ac generator of frequency 200 Hz and amplitude 0.100 V. What are the impedance, the current amplitude, and the phase angle between the current and the emf?",
+  "key_facts": [
+   [
+    "4.87 Ω",
+    "4.87 ohm",
+    "4.87Ω",
+    "4.87"
+   ],
+   [
+    "2.05 × 10^-2",
+    "2.05×10^-2",
+    "2.05 \\times 10^{-2}",
+    "0.0205"
+   ],
+   [
+    "0.607"
+   ]
+  ],
+  "evidence_pages": [
+   647
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "figure",
+  "drawn_page": 579,
+  "question": "Why does cutting slots into a metal plate that swings through a magnetic field nearly eliminate the magnetic damping (eddy-current drag)?",
+  "key_facts": [
+   [
+    "cancel",
+    "opposite directions",
+    "in opposition",
+    "oppose each other"
+   ],
+   [
+    "limit the size",
+    "smaller",
+    "small loops",
+    "size of the current loops",
+    "small"
+   ]
+  ],
+  "evidence_pages": [
+   579
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 28,
+  "question": "Concrete blocks that cannot expand are heated from 5 °C to 38 °C. For concrete, Young's modulus is 20 × 10^9 N/m^2 and the linear expansion coefficient is 12 × 10^-6 per °C. What compressive stress F/A develops in the blocks?",
+  "key_facts": [
+   [
+    "7.9 × 10^6",
+    "7.9×10^6",
+    "7.9 \\times 10^{6}",
+    "7.9e6"
+   ]
+  ],
+  "evidence_pages": [
+   28
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 34,
+  "question": "A 0.250 kg quantity of 20.0 °C water is poured into a 0.500 kg aluminum pan at 150 °C on an insulated pad (specific heats: aluminum 900 J/kg·°C, water 4186 J/kg·°C; ignore losses and boiling). What is the final equilibrium temperature?",
+  "key_facts": [
+   [
+    "59.1 °C",
+    "59.1°C",
+    "59.1 C",
+    "59.1"
+   ]
+  ],
+  "evidence_pages": [
+   34
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "figure",
+  "drawn_page": 580,
+  "question": "At a recycling center, trash is dumped down a ramp over a powerful magnet. Which materials get slowed down and why, and does this work only for ferromagnetic metals?",
+  "key_facts": [
+   [
+    "eddy current",
+    "magnetic damping",
+    "magnetic drag",
+    "drag"
+   ],
+   [
+    "all metals",
+    "not just ferromagnetic",
+    "not only ferromagnetic"
+   ]
+  ],
+  "evidence_pages": [
+   580
+  ],
+  "review": "dropped key: 'metals' is already in the question."
+ },
+ {
+  "type": "concept",
+  "drawn_page": 152,
+  "question": "A refrigerator and a heat pump are both engines run in reverse. What does the refrigerator focus on, what does the heat pump focus on, and what does the device do with heats Qc and Qh and with the work W?",
+  "key_facts": [
+   [
+    "removing heat",
+    "remove heat",
+    "removes heat",
+    "heat removed",
+    "removal of heat",
+    "removing"
+   ],
+   [
+    "dumping heat",
+    "dump heat",
+    "dumps heat",
+    "heat dumped",
+    "dumping"
+   ]
+  ],
+  "evidence_pages": [
+   152
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "figure",
+  "drawn_page": 119,
+  "question": "On a pV diagram of a quasi-static process, how is the work done by a gas represented graphically, and what is its sign for expansion versus compression?",
+  "key_facts": [
+   [
+    "area under",
+    "area beneath",
+    "area below"
+   ],
+   [
+    "positive"
+   ],
+   [
+    "negative"
+   ]
+  ],
+  "evidence_pages": [
+   119
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 561,
+  "question": "A square coil with N = 200 turns and side length 0.25 m has a total resistance of 5.0 Ω. A uniform magnetic field perpendicular to the coil changes at the rate dB/dt = 0.040 T/s. What are the induced emf magnitude and the induced current?",
+  "key_facts": [
+   [
+    "0.50 V",
+    "0.5 V"
+   ],
+   [
+    "0.10 A",
+    "0.1 A"
+   ]
+  ],
+  "evidence_pages": [
+   561
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "equation",
+  "drawn_page": 521,
+  "question": "Two long straight parallel wires separated by distance r carry currents I1 and I2. What is the magnetic force per unit length between them, and is it attractive or repulsive when the currents flow in the same direction?",
+  "key_facts": [
+   [
+    "2πr",
+    "2\\pi r",
+    "2 π r",
+    "2pi r",
+    "2πr"
+   ]
+  ],
+  "evidence_pages": [
+   521
+  ],
+  "review": "dropped key: The question asks 'attractive or repulsive', so the key is in it."
+ },
+ {
+  "type": "example",
+  "drawn_page": 424,
+  "question": "A battery with emf 12.00 V drives a 0.500 Ω load. After the battery ages, its internal resistance has risen to 0.500 Ω. What are then the current, the terminal voltage and the power dissipated in the load?",
+  "key_facts": [
+   [
+    "12.00 A",
+    "12.0 A",
+    "12 A"
+   ],
+   [
+    "6.00 V",
+    "6.0 V",
+    "6 V"
+   ],
+   [
+    "72.00 W",
+    "72.0 W",
+    "72 W"
+   ]
+  ],
+  "evidence_pages": [
+   424
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "equation",
+  "drawn_page": 258,
+  "question": "What is the electric field of an infinite plane carrying uniform surface charge density sigma_0, and how does the field magnitude depend on the distance from the plane?",
+  "key_facts": [
+   [
+    "σ0/2ε0",
+    "\\frac{\\sigma_0}{2\\epsilon_0}",
+    "σ0/(2ε0)",
+    "sigma_0/2epsilon_0",
+    "σ/2ε0",
+    "sigma_0/(2 epsilon_0)",
+    "σ_0/2ε_0"
+   ],
+   [
+    "independent",
+    "does not depend",
+    "doesn't depend",
+    "not depend",
+    "constant"
+   ]
+  ],
+  "evidence_pages": [
+   258
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "figure",
+  "drawn_page": 378,
+  "question": "How is the direction of conventional current defined relative to the electric field, and in which direction do the electrons actually move in a metal carrying that current?",
+  "key_facts": [
+   [
+    "direction of the electric field",
+    "same direction as the electric field",
+    "along the electric field",
+    "direction positive",
+    "direction of the field",
+    "in the direction of E",
+    "positive charge"
+   ],
+   [
+    "opposite"
+   ]
+  ],
+  "evidence_pages": [
+   378
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 238,
+  "question": "A uniform electric field of magnitude 10 N/C is directed parallel to the yz-plane at 30° above the xy-plane. What is the electric flux through a flat surface of area 6.0 m^2 lying in the xz-plane, with its unit normal pointing in the +y direction (so the angle between field and normal is 30°)?",
+  "key_facts": [
+   [
+    "52 N",
+    "52"
+   ]
+  ],
+  "evidence_pages": [
+   239
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "equation",
+  "drawn_page": 422,
+  "question": "A battery has emf ε and internal resistance r and delivers current I to an external circuit. What is its terminal voltage?",
+  "key_facts": [
+   [
+    "ε − Ir",
+    "ε-Ir",
+    "ε − I r",
+    "\\epsilon - Ir",
+    "\\varepsilon - Ir",
+    "emf - Ir",
+    "emf − Ir",
+    "E - Ir",
+    "ε−Ir"
+   ]
+  ],
+  "evidence_pages": [
+   422
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 642,
+  "question": "An ac generator with an emf amplitude of 10 V at 60 Hz is connected in turn to a 10 μF capacitor and to a 15 mH inductor. What are the reactance and peak current in each case?",
+  "key_facts": [
+   [
+    "265 Ω",
+    "265 ohm",
+    "265Ω",
+    "265"
+   ],
+   [
+    "3.8 × 10^-2",
+    "3.8×10^-2",
+    "3.8 \\times 10^{-2}",
+    "0.038"
+   ],
+   [
+    "5.7 Ω",
+    "5.7 ohm",
+    "5.7Ω",
+    "5.7"
+   ],
+   [
+    "1.8 A",
+    "1.8"
+   ]
+  ],
+  "evidence_pages": [
+   643
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "figure",
+  "drawn_page": 558,
+  "question": "In Faraday's experiments with a bar magnet and a coil, what emf is induced when the magnet and coil are at rest relative to each other, and how does the emf depend on how fast the magnet moves?",
+  "key_facts": [
+   [
+    "no emf",
+    "zero",
+    "0",
+    "none"
+   ],
+   [
+    "greater",
+    "larger",
+    "bigger",
+    "increases",
+    "faster"
+   ]
+  ],
+  "evidence_pages": [
+   558
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "equation",
+  "drawn_page": 688,
+  "question": "For an electromagnetic wave striking a surface at normal incidence, how does the radiation pressure on a perfect reflector compare with that on a perfect absorber in terms of the wave's energy density u, and which experimenters confirmed radiation pressure in 1903?",
+  "key_facts": [
+   [
+    "2u",
+    "2 u",
+    "twice"
+   ],
+   [
+    "Nichols",
+    "Hull"
+   ]
+  ],
+  "evidence_pages": [
+   688
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "figure",
+  "drawn_page": 36,
+  "question": "In the phase diagram of water, what are the temperature and pressure of the critical point, and what is the substance called above it?",
+  "key_facts": [
+   [
+    "374 °C",
+    "374°C",
+    "374 C",
+    "374"
+   ],
+   [
+    "218 atm",
+    "218"
+   ],
+   [
+    "supercritical"
+   ]
+  ],
+  "evidence_pages": [
+   36
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 522,
+  "question": "Two long parallel wires each carry 5.0 mA in the same direction (out of the page). One is at (0, 3.0 cm) and the other at (4.0 cm, 0). What is the magnitude of the magnetic force per unit length between them, and is it attractive or repulsive?",
+  "key_facts": [
+   [
+    "1 × 10^-10",
+    "1×10^-10",
+    "1 \\times 10^{-10}",
+    "10^-10",
+    "1e-10"
+   ]
+  ],
+  "evidence_pages": [
+   522
+  ],
+  "review": "dropped key: The question asks 'attractive or repulsive', so the key is in it."
+ },
+ {
+  "type": "figure",
+  "drawn_page": 644,
+  "question": "In the phasor diagram of a series RLC circuit, how do the phases of the voltage across the resistor, the capacitor and the inductor compare with the current phasor?",
+  "key_facts": [
+   [
+    "lags",
+    "lag",
+    "behind"
+   ],
+   [
+    "leads",
+    "lead",
+    "ahead"
+   ],
+   [
+    "π/2",
+    "pi/2",
+    "90°",
+    "90 degrees",
+    "\\pi/2",
+    "\\frac{\\pi}{2}"
+   ]
+  ],
+  "evidence_pages": [
+   644
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "concept",
+  "drawn_page": 312,
+  "question": "How can a conductor be fixed at zero volts, and why is doing this to the metal case of an electrical appliance a useful safety measure?",
+  "key_facts": [
+   [
+    "earth",
+    "ground",
+    "grounding"
+   ]
+  ],
+  "evidence_pages": [
+   312
+  ],
+  "review": "dropped key: 'zero volts' is already in the question."
+ },
+ {
+  "type": "example",
+  "drawn_page": 531,
+  "question": "Use Ampère's law to evaluate the line integral of B around a closed loop through which currents of 7 A and 5 A pass downward and a current of 3 A passes upward (taking downward as the positive direction given by the right-hand rule). What is the value of the integral?",
+  "key_facts": [
+   [
+    "1.13 × 10^-5",
+    "1.13×10^-5",
+    "1.13 \\times 10^{-5}",
+    "1.13e-5"
+   ]
+  ],
+  "evidence_pages": [
+   532
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "figure",
+  "drawn_page": 658,
+  "question": "What distinguishes a step-up transformer in terms of its windings, and how low can the power losses of a good transformer be?",
+  "key_facts": [
+   [
+    "more turns in the secondary",
+    "secondary has more",
+    "N_S > N_P",
+    "Ns > Np",
+    "more turns",
+    "greater number of turns",
+    "secondary winding has more"
+   ],
+   [
+    "1%",
+    "1 %",
+    "one percent"
+   ]
+  ],
+  "evidence_pages": [
+   658
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "figure",
+  "drawn_page": 123,
+  "question": "In the book's sign convention for the first law of thermodynamics, what is the sign of W when work is done by the system and when work is done on the system?",
+  "key_facts": [
+   [
+    "W > 0",
+    "W>0",
+    "positive"
+   ],
+   [
+    "W < 0",
+    "W<0",
+    "negative"
+   ]
+  ],
+  "evidence_pages": [
+   123
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "figure",
+  "drawn_page": 51,
+  "question": "Why do the walls of a typical American house have a gap of about how many centimeters, and why does a double-pane window use a much smaller gap of about how many centimeters?",
+  "key_facts": [
+   [
+    "9 cm",
+    "3.5 in"
+   ],
+   [
+    "1 cm"
+   ],
+   [
+    "convection"
+   ]
+  ],
+  "evidence_pages": [
+   51
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "equation",
+  "drawn_page": 453,
+  "question": "When an initially uncharged capacitor C is charged through a resistor R by a battery of emf ε, the charge is q(t) = Cε(1 − e^(−t/RC)). What fraction of the maximum charge has accumulated after one time constant τ = RC?",
+  "key_facts": [
+   [
+    "0.632",
+    "63.2%",
+    "63.2 %",
+    "63%"
+   ]
+  ],
+  "evidence_pages": [
+   453
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 390,
+  "question": "A tungsten filament has a resistance of 0.350 Ω at 20 °C. Given tungsten's temperature coefficient of resistivity of 4.5 × 10^-3 per °C, what is its resistance when heated to 2850 °C?",
+  "key_facts": [
+   [
+    "4.8 Ω",
+    "4.8 ohm",
+    "4.8Ω",
+    "4.8"
+   ]
+  ],
+  "evidence_pages": [
+   391
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "equation",
+  "drawn_page": 105,
+  "question": "According to the kinetic theory chapter's key equations, what is the root-mean-square speed of gas molecules in terms of the universal gas constant R, the temperature T and the molar mass M?",
+  "key_facts": [
+   [
+    "3RT/M",
+    "\\frac{3RT}{M}",
+    "3 R T/M",
+    "3RT/(M)"
+   ]
+  ],
+  "evidence_pages": [
+   105
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 375,
+  "question": "A truck battery moves 720 C of charge in 4.00 s while starting an engine. What is the average current, and how long does it take for 1.00 C of charge to flow at that current?",
+  "key_facts": [
+   [
+    "180 A",
+    "180 C/s",
+    "180"
+   ],
+   [
+    "5.56 ms",
+    "5.56 × 10^-3",
+    "5.56×10^-3",
+    "5.56 \\times 10^{-3}",
+    "0.00556"
+   ]
+  ],
+  "evidence_pages": [
+   375
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "concept",
+  "drawn_page": 459,
+  "question": "According to the book's discussion of electric shock, what is the threshold of sensation for current through the body, what current is the maximum allowed by many safety rules, and above what current may death occur?",
+  "key_facts": [
+   [
+    "1 mA",
+    "1mA"
+   ],
+   [
+    "5 mA",
+    "5mA"
+   ],
+   [
+    "300 mA",
+    "300mA"
+   ]
+  ],
+  "evidence_pages": [
+   459
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 381,
+  "question": "Calculate the drift velocity of electrons in a 12-gauge copper wire (diameter 2.053 mm) carrying 20.0 A, assuming one free electron per copper atom. Copper has density 8.80 × 10^3 kg/m^3 and atomic mass 63.54 g/mol.",
+  "key_facts": [
+   [
+    "4.54 × 10^-4",
+    "4.54×10^-4",
+    "4.54 \\times 10^{-4}",
+    "4.54e-4"
+   ],
+   [
+    "8.34 × 10^28",
+    "8.34×10^28",
+    "8.34 \\times 10^{28}"
+   ]
+  ],
+  "evidence_pages": [
+   382
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 689,
+  "question": "Comet Halley was about 9.0 × 10^10 m from the Sun, whose average power output is 3.8 × 10^26 W. Assuming the comet reflects all the light, what is the radiation pressure on it, and what radiation force acts on a 10-kg chunk with cross-sectional area 4.0 × 10^-2 m^2?",
+  "key_facts": [
+   [
+    "2.5 × 10^-5",
+    "2.5×10^-5",
+    "2.5 \\times 10^{-5}",
+    "2.5e-5"
+   ],
+   [
+    "1.0 × 10^-6",
+    "1.0×10^-6",
+    "1.0 \\times 10^{-6}",
+    "1e-6",
+    "1 × 10^-6"
+   ]
+  ],
+  "evidence_pages": [
+   690
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "equation",
+  "drawn_page": 700,
+  "question": "In an electromagnetic plane wave, how are the speed of light c and the magnitudes of the electric field E and magnetic field B related, and what does this imply about the strength of B compared with E?",
+  "key_facts": [
+   [
+    "c = E/B",
+    "c=E/B",
+    "E/B",
+    "\\frac{E}{B}",
+    "B = E/c",
+    "B=E/c"
+   ],
+   [
+    "weak",
+    "much smaller",
+    "small"
+   ]
+  ],
+  "evidence_pages": [
+   700
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "concept",
+  "drawn_page": 699,
+  "question": "What wavelength ranges does the book give for visible light and for infrared radiation?",
+  "key_facts": [
+   [
+    "400 to 750",
+    "400-750",
+    "400 nm to 750 nm",
+    "400–750"
+   ],
+   [
+    "0.74",
+    "300 μm",
+    "300 µm",
+    "300 \\mu m"
+   ]
+  ],
+  "evidence_pages": [
+   699
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "concept",
+  "drawn_page": 588,
+  "question": "What technique do most modern hard drive readout devices use instead of magnetic induction, and what is that effect?",
+  "key_facts": [
+   [
+    "giant magnetoresistance",
+    "magnetoresistance",
+    "GMR"
+   ]
+  ],
+  "evidence_pages": [
+   588
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 376,
+  "question": "The charge that has moved through a wire cross-section is modeled as Q(t) = Q_M(1 − e^(−t/τ)). What is the current through the wire as a function of time?",
+  "key_facts": [
+   [
+    "Q_M/τ",
+    "\\frac{Q_M}{\\tau}",
+    "QM/τ",
+    "Q_M/\\tau",
+    "Q_M / τ",
+    "Q_M/tau"
+   ]
+  ],
+  "evidence_pages": [
+   376
+  ],
+  "review": "dropped key: The exponential factor is already in the question."
+ },
+ {
+  "type": "equation",
+  "drawn_page": 241,
+  "question": "What is the electric flux through a closed spherical surface centered on a point charge q, and how does it depend on the radius of the sphere?",
+  "key_facts": [
+   [
+    "q/ε0",
+    "q/\\epsilon_0",
+    "q/ε_0",
+    "\\frac{q}{\\epsilon_0}",
+    "q/epsilon_0",
+    "q/(ε0)"
+   ],
+   [
+    "independent",
+    "does not depend",
+    "doesn't depend",
+    "no dependence"
+   ]
+  ],
+  "evidence_pages": [
+   241
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 33,
+  "question": "10,000-kg truck descends 75.0 m (vertical) at constant speed, and 10% of its lost gravitational potential energy goes into 10 kg of brake material with specific heat 800 J/kg·°C. By how much does the brake temperature rise?",
+  "key_facts": [
+   [
+    "92 °C",
+    "92°C",
+    "92 C",
+    "92"
+   ]
+  ],
+  "evidence_pages": [
+   33
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "figure",
+  "drawn_page": 692,
+  "question": "According to the book's table of electromagnetic waves, how are radio waves produced, and what issue is listed for ultraviolet waves?",
+  "key_facts": [
+   [
+    "accelerating charges",
+    "accelerating charge",
+    "acceleration of charge"
+   ],
+   [
+    "ozone",
+    "cancer"
+   ]
+  ],
+  "evidence_pages": [
+   692
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 170,
+  "question": "A 4.00 kg steel object at 400 K is placed in thermal contact with an identical object at 300 K, thermally isolated from the environment (specific heat of steel 450 J/kg·K; final common temperature 350 K). What is the net entropy change of the two objects (and universe)?",
+  "key_facts": [
+   [
+    "37 J/K",
+    "37 J K",
+    "37"
+   ]
+  ],
+  "evidence_pages": [
+   170
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "concept",
+  "drawn_page": 286,
+  "question": "In the double-sum formula for the total electrostatic potential energy of N charges, why does a factor of 1/2 appear, and when is the potential energy of a pair of point charges positive versus negative?",
+  "key_facts": [
+   [
+    "twice",
+    "double",
+    "counted twice",
+    "each pair"
+   ]
+  ],
+  "evidence_pages": [
+   286
+  ],
+  "review": "dropped key: The question asks 'positive versus negative', so both keys are in it."
+ },
+ {
+  "type": "equation",
+  "drawn_page": 533,
+  "question": "In deriving the on-axis field of a solenoid with N turns, length L and current I, each thin slice of thickness dy is treated as a current loop. What current dI does such a slice carry?",
+  "key_facts": [
+   [
+    "NI/L",
+    "N I/L",
+    "\\frac{NI}{L}",
+    "(N/L)I",
+    "\\frac{N}{L} I",
+    "NI dy/L"
+   ]
+  ],
+  "evidence_pages": [
+   533
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 210,
+  "question": "Two infinite parallel planes carry uniform surface charge densities +σ and −σ (equal and opposite). What is the electric field between the planes and in the region outside them?",
+  "key_facts": [
+   [
+    "σ/ε0",
+    "\\frac{\\sigma}{\\epsilon_0}",
+    "sigma/epsilon_0",
+    "σ/ε_0",
+    "sigma/ε0"
+   ],
+   [
+    "zero",
+    "0",
+    "cancel"
+   ]
+  ],
+  "evidence_pages": [
+   210
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "concept",
+  "drawn_page": 168,
+  "question": "State one common form of the third law of thermodynamics, and what lowest temperature have physicists reached experimentally (and in what year)?",
+  "key_facts": [
+   [
+    "finite number of cooling steps",
+    "finite number of steps",
+    "cannot be reached",
+    "not reachable",
+    "cannot be attained"
+   ],
+   [
+    "10^-10",
+    "10^{-10}",
+    "1 × 10^-10",
+    "10−10"
+   ]
+  ],
+  "evidence_pages": [
+   168
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "equation",
+  "drawn_page": 261,
+  "question": "At a point just outside the surface of a conductor in electrostatic equilibrium with local surface charge density σ, what is the magnitude of the electric field, and in what direction does it point relative to the surface?",
+  "key_facts": [
+   [
+    "σ/ε0",
+    "\\frac{\\sigma}{\\epsilon_0}",
+    "sigma/epsilon_0",
+    "σ/ε_0"
+   ],
+   [
+    "perpendicular",
+    "normal"
+   ]
+  ],
+  "evidence_pages": [
+   261
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "concept",
+  "drawn_page": 698,
+  "question": "How do gamma rays differ from X-rays of the same frequency, and why is the name 'gamma rays' used?",
+  "key_facts": [
+   [
+    "source",
+    "origin"
+   ],
+   [
+    "nucleus",
+    "nuclear",
+    "nuclei"
+   ]
+  ],
+  "evidence_pages": [
+   698
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 383,
+  "question": "A 100-W lamp draws 0.87 A through a 10-gauge copper wire of diameter 2.588 mm (cross-sectional area 5.26 mm^2). What is the magnitude of the current density in the wire?",
+  "key_facts": [
+   [
+    "1.65 × 10^5",
+    "1.65×10^5",
+    "1.65 \\times 10^{5}",
+    "1.65e5",
+    "165000"
+   ]
+  ],
+  "evidence_pages": [
+   383
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "equation",
+  "drawn_page": 337,
+  "question": "How is the farad defined in terms of coulombs and volts, and what unit range do typical capacitance values cover?",
+  "key_facts": [
+   [
+    "1 C/1 V",
+    "coulomb per volt",
+    "C/V",
+    "1C/1V",
+    "\\frac{1 C}{1 V}"
+   ],
+   [
+    "picofarad",
+    "pF"
+   ],
+   [
+    "millifarad",
+    "mF"
+   ]
+  ],
+  "evidence_pages": [
+   337
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "equation",
+  "drawn_page": 616,
+  "question": "In an RL circuit with emf ε, resistance R and inductance L, the current rises toward ε/R with inductive time constant τ_L = L/R. After one time constant, what fraction of its final value has the current reached, and what fraction of its initial value is the magnitude of the induced voltage across the inductor?",
+  "key_facts": [
+   [
+    "0.63",
+    "63%",
+    "63 %"
+   ],
+   [
+    "0.37",
+    "37%",
+    "37 %"
+   ]
+  ],
+  "evidence_pages": [
+   616
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 347,
+  "question": "Three capacitors of 1.000 μF, 5.000 μF and 8.000 μF are connected in series. What is the equivalent capacitance of the combination?",
+  "key_facts": [
+   [
+    "0.755 μF",
+    "0.755 µF",
+    "0.755 uF",
+    "0.755 \\mu F",
+    "0.755"
+   ]
+  ],
+  "evidence_pages": [
+   347
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "equation",
+  "drawn_page": 201,
+  "question": "Two equal charges +q are separated by distance d. What is the electric field at a point on the perpendicular bisector a height z above their midpoint (formula in terms of q, z and d)?",
+  "key_facts": [
+   [
+    "2qz",
+    "2 q z"
+   ],
+   [
+    "z^2+(d/2)^2",
+    "z^2 + (d/2)^2",
+    "z²+(d/2)²",
+    "z^2+\\left(\\frac{d}{2}\\right)^2",
+    "z^2+(\\frac{d}{2})^2",
+    "z^2 + \\left(\\frac{d}{2}\\right)^2",
+    "z2+(d/2)2"
+   ]
+  ],
+  "evidence_pages": [
+   201
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 622,
+  "question": "An LC circuit has L = 2.0 × 10^-2 H and C = 8.0 × 10^-6 F, and the capacitor initially holds charge q0 = 1.2 × 10^-5 C. What are the angular frequency of oscillation, the maximum current, and the time for the capacitor to become fully discharged for the first time?",
+  "key_facts": [
+   [
+    "2.5 × 10^3",
+    "2.5×10^3",
+    "2.5 \\times 10^{3}",
+    "2500"
+   ],
+   [
+    "3.0 × 10^-2",
+    "3.0×10^-2",
+    "3.0 \\times 10^{-2}",
+    "0.030",
+    "0.03"
+   ],
+   [
+    "6.3 × 10^-4",
+    "6.3×10^-4",
+    "6.3 \\times 10^{-4}",
+    "0.00063"
+   ]
+  ],
+  "evidence_pages": [
+   622
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 695,
+  "question": "How far apart are the hot spots (antinodes of the standing wave) in a microwave oven operating at 2.45 GHz? Use c = 3.00 × 10^8 m/s.",
+  "key_facts": [
+   [
+    "6.02 cm",
+    "6.02cm",
+    "0.0602 m",
+    "6.02"
+   ]
+  ],
+  "evidence_pages": [
+   695
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "equation",
+  "drawn_page": 448,
+  "question": "Two batteries with the same emf ε but internal resistances r1 and r2 are connected in parallel across a load resistance R. What is the equivalent internal resistance of the pair, and what current flows through the load?",
+  "key_facts": [
+   [
+    "1/r1+1/r2",
+    "1/r_1+1/r_2",
+    "\\frac{1}{r_1}+\\frac{1}{r_2}",
+    "r1r2/(r1+r2)",
+    "1/r_{1}+1/r_{2}"
+   ],
+   [
+    "ε/(r_eq+R)",
+    "ε/(req+R)",
+    "\\frac{\\varepsilon}{r_{eq}+R}",
+    "\\frac{\\epsilon}{r_{eq}+R}",
+    "emf/(r_eq+R)",
+    "ε/(r_{eq}+R)"
+   ]
+  ],
+  "evidence_pages": [
+   448
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "concept",
+  "drawn_page": 523,
+  "question": "Even if two current-carrying wires produce magnetic fields of different strength at each other's locations, how do the magnetic forces the wires exert on each other compare?",
+  "key_facts": [
+   [
+    "equal in magnitude",
+    "equal magnitude",
+    "same magnitude"
+   ],
+   [
+    "opposite"
+   ]
+  ],
+  "evidence_pages": [
+   523
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "example",
+  "drawn_page": 262,
+  "question": "Two large conducting parallel plates carry equal and opposite charges with surface charge density of magnitude 6.81 × 10^-7 C/m^2, separated by 6.50 mm. What is the electric field between the plates?",
+  "key_facts": [
+   [
+    "7.69 × 10^4",
+    "7.69×10^4",
+    "7.69 \\times 10^{4}",
+    "7.69e4",
+    "76900"
+   ]
+  ],
+  "evidence_pages": [
+   263
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "equation",
+  "drawn_page": 560,
+  "question": "What is the SI unit of magnetic flux in terms of tesla and meters, and how does Faraday's law read for a coil of N tightly wound turns, each threaded by flux Φ_m?",
+  "key_facts": [
+   [
+    "T·m^2",
+    "T m^2",
+    "T\\cdot m^2",
+    "T·m²",
+    "tesla meter squared",
+    "T.m^2",
+    "T m²"
+   ],
+   [
+    "-N dΦ",
+    "−N dΦ",
+    "-N\\frac{d\\Phi",
+    "N dΦ_m/dt",
+    "N dΦm/dt",
+    "-N d\\Phi_m/dt",
+    "N\\frac{d\\Phi_m}{dt}",
+    "−N dΦm/dt",
+    "-N dPhi"
+   ]
+  ],
+  "evidence_pages": [
+   560
+  ],
+  "review": "kept"
+ },
+ {
+  "type": "concept",
+  "drawn_page": 682,
+  "question": "For a dipole (half-wave) antenna, what is the total length of its two conducting wires relative to the wavelength, and in which directions is the radiated intensity strongest and zero?",
+  "key_facts": [
+   [
+    "perpendicular",
+    "at right angles"
+   ]
+  ],
+  "evidence_pages": [
+   682
+  ],
+  "review": "dropped key: 'half' (half-wave) and 'zero' are already in the question."
+ },
+ {
+  "type": "unanswerable",
+  "question": "What is Snell's law of refraction, relating the angles of incidence and refraction at an interface between two media?",
+  "key_facts": [],
+  "evidence_pages": [],
+  "unanswerable": true,
+  "review": "kept"
+ },
+ {
+  "type": "unanswerable",
+  "question": "What does Heisenberg's uncertainty principle say about the product of the uncertainties in a particle's position and momentum?",
+  "key_facts": [],
+  "evidence_pages": [],
+  "unanswerable": true,
+  "review": "kept"
+ },
+ {
+  "type": "unanswerable",
+  "question": "What is the de Broglie wavelength of a particle with momentum p?",
+  "key_facts": [],
+  "evidence_pages": [],
+  "unanswerable": true,
+  "review": "kept"
+ },
+ {
+  "type": "unanswerable",
+  "question": "What is the energy of the ground state of the hydrogen atom in the Bohr model, in electron-volts?",
+  "key_facts": [],
+  "evidence_pages": [],
+  "unanswerable": true,
+  "review": "kept"
+ },
+ {
+  "type": "unanswerable",
+  "question": "What is the half-life of carbon-14, which is used in radiocarbon dating?",
+  "key_facts": [],
+  "evidence_pages": [],
+  "unanswerable": true,
+  "review": "kept"
+ },
+ {
+  "type": "unanswerable",
+  "question": "What is total internal reflection, and what is the critical angle at which it begins?",
+  "key_facts": [],
+  "evidence_pages": [],
+  "unanswerable": true,
+  "review": "kept"
+ },
+ {
+  "type": "unanswerable",
+  "question": "According to special relativity, what happens to the rate of a clock moving at a speed close to the speed of light as seen by a stationary observer?",
+  "key_facts": [],
+  "evidence_pages": [],
+  "unanswerable": true,
+  "review": "kept"
+ },
+ {
+  "type": "unanswerable",
+  "question": "What is the Doppler effect for light, and what does the redshift of distant galaxies tell us about the universe?",
+  "key_facts": [],
+  "evidence_pages": [],
+  "unanswerable": true,
+  "review": "kept"
+ },
+ {
+  "type": "unanswerable",
+  "question": "What does Malus's law say about the intensity of polarized light passing through a second polarizing filter?",
+  "key_facts": [],
+  "evidence_pages": [],
+  "unanswerable": true,
+  "review": "kept"
+ },
+ {
+  "type": "unanswerable",
+  "question": "How does a p-n junction diode work, and why does it let current flow in only one direction?",
+  "key_facts": [],
+  "evidence_pages": [],
+  "unanswerable": true,
+  "review": "kept"
+ }
+]
