@@ -27,7 +27,7 @@ python -c "import json,hashlib,sys;q=json.load(open(sys.argv[1],encoding='utf-8'
 ```
 
 **This is the second version, written by Claude Sonnet.** A first version, drafted by a
-small local model (gemma4:e4b) and frozen earlier the same day (commit 816a588), was
+small local model (gemma4:e4b) and frozen earlier the same day (commit a86b833), was
 replaced at the user's request before it was ever run: the user had meant Sonnet to write
 it. Nothing was run on either version. The first version's drafts and review are in the
 git history.
