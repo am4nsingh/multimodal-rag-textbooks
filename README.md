@@ -9,9 +9,9 @@ Physics Volume 1*), it answers **36.7 of 40** questions correctly (mean of 3 run
 declines all 8 questions the book cannot answer, in about 10 s per question. A plain
 "naive RAG" with the same model gets 32.3 of 40 on the same questions. On 40 questions that
 difference is not statistically significant. On a final test set of 145 questions about two
-more unseen books, written by another model and run once, it gets **124 (86 %)** as first
-scored, **126 (87 %)** after a scorer fix (one of those two is a wrong answer the scorer
-still passes), against naive RAG's 118, and declines all 20 unanswerable questions. Where the pipeline clearly pays
+more unseen books, written by another model and run once, it gets **124 (86 %)** against
+naive RAG's 118, and declines all 20 unanswerable
+questions. Where the pipeline clearly pays
 off is books whose PDF text is hard to read (maths in symbol fonts, drawn formulas,
 tables). How every number was measured, and what was tried and dropped:
 [docs/RESULTS_AND_DECISIONS.md](docs/RESULTS_AND_DECISIONS.md).
