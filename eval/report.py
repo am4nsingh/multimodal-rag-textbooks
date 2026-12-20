@@ -99,6 +99,9 @@ def questions(set_name: str) -> List[Dict]:
 def verdict(scorer, q: Dict, answer: str) -> bool:
     if q.get("unanswerable"):
         return scorer.declined(answer)
+    if scorer is quick_eval:
+        return bool(q["key_facts"]) and all(
+            quick_eval.has_fact(answer, a, q["key_facts"], q["question"]) for a in q["key_facts"])
     return bool(q["key_facts"]) and all(scorer.has_fact(answer, a) for a in q["key_facts"])
 
 

@@ -82,6 +82,24 @@ class TestFactMatching:
         assert has_fact(r"$1.004 \times 10^{-6}$ m^2/s", ["1.004"])
         assert has_fact(r"$\frac{\varepsilon / D}{3.7}$", ["3.7"])
 
+    def test_the_stated_result_counts(self):
+        keys = [["39.2"]]
+        q = "Two blocks of 2.0 kg and 4.0 kg; what force moves them at constant speed?"
+        # Right value only in the working, a different one stated: wrong.
+        wrong = "The force must be **136 N**.\n\nWorking: f = 39.2 N, then ..."
+        assert not has_fact(wrong, keys[0], keys, q)
+        # ... or after a revision.
+        assert not has_fact("F = 19.6 N.\n\nWait, F = 39.2 N.", keys[0], keys, q)
+        # Result at the end, nothing else stated: right.
+        right = "Using F = 2μmg [S1]:\n\nWith μ = 0.400 and g = 9.80 m/s²: F = 39.2 N."
+        assert has_fact(right, keys[0], keys, q)
+        # Values the question gives do not count as a different result.
+        assert has_fact("The blocks of 2.0 kg and 4.0 kg need a force.\n\nF = 39.2 N",
+                        keys[0], keys, q)
+        # Another part's key is not a conflict either.
+        two = [["5.17"], ["19.6"]]
+        assert has_fact("The flowrates are 5.17 ft^3/s\n\nand later 19.6 ft^3/s.", two[1], two)
+
     def test_signs(self):
         assert has_fact("f = -2.4 N", ["2.4"])  # ignored when the key has none
         assert has_fact("V = −539.4 V", ["-539"])

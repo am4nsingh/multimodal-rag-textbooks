@@ -117,6 +117,11 @@ def _close(a: float, k: float, rounding: float) -> bool:
     return abs(a - k) * 2 < rounding * (1 - 1e-9)
 
 
+def _matches(text: str, key: _Key) -> list:
+    """The numbers in the text that match the key (see _has_quantity)."""
+    return [q for q in _quantities(text) if _quantity_matches(q, key)]
+
+
 def _has_quantity(answer: str, key: _Key) -> bool:
     """A number in the answer rounds to the key, the way the book rounded it.
 
@@ -129,19 +134,19 @@ def _has_quantity(answer: str, key: _Key) -> bool:
     gave the power of ten as a key of its own. Signs are ignored unless the key has one
     (-539 needs a minus, as when such keys were matched as text).
     """
-    for q in _quantities(answer):
-        if key.sign == "-" and not q.negative:
-            continue
-        if key.bare and q.mantissa is not None and _close(q.mantissa, key.value, key.rounding):
-            return True
-        if key.unit is not None:
-            if q.unit is not None and q.unit[1] == key.unit[1] and _close(
-                    q.value * q.unit[0], key.value * key.unit[0], key.rounding * key.unit[0]):
-                return True
-        elif _close(q.value, key.value, key.rounding) or q.unit is not None and \
-                _close(q.value * q.unit[0], key.value, key.rounding):
-            return True
-    return False
+    return bool(_matches(answer, key))
+
+
+def _quantity_matches(q, key: _Key) -> bool:
+    if key.sign == "-" and not q.negative:
+        return False
+    if key.bare and q.mantissa is not None and _close(q.mantissa, key.value, key.rounding):
+        return True
+    if key.unit is not None:
+        return q.unit is not None and q.unit[1] == key.unit[1] and _close(
+            q.value * q.unit[0], key.value * key.unit[0], key.rounding * key.unit[0])
+    return _close(q.value, key.value, key.rounding) or q.unit is not None and \
+        _close(q.value * q.unit[0], key.value, key.rounding)
 
 
 def _has_text(text: str, a: str) -> bool:
@@ -153,17 +158,89 @@ def _has_text(text: str, a: str) -> bool:
     return bool(re.search(before + re.escape(a) + after, text))
 
 
-def has_fact(answer: str, alternatives: List[str]) -> bool:
+# A paragraph that revisits the answer: what follows is not the stated result.
+_REVISION = re.compile(r"[\s*_>(]*(?:note|wait|correction|however|alternatively|actually|hmm|"
+                       r"let me|let's|let us|re-?evaluat|re-?read|double[- ]check|if we)",
+                       re.I)
+
+
+def kept_text(answer: str) -> str:
+    """The answer up to its first paragraph that revisits it ("Wait, ...", "*Note: ...")."""
+    paragraphs = [p for p in re.split(r"\n\s*\n", answer.strip()) if p.strip()]
+    kept = []
+    for i, p in enumerate(paragraphs):
+        if i and _REVISION.match(p):
+            break
+        kept.append(p)
+    return "\n\n".join(kept)
+
+
+def result_text(answer: str) -> str:
+    """Where an answer states its result. The answer is cut at its first paragraph that
+    revisits it ("Wait, ...", "*Note: ...", "Let me re-check"). Of the rest: the first
+    paragraph, and what it introduces if it ends with a colon (a list, an equation), bold
+    text, and lines that say "answer"."""
+    paragraphs = [p for p in re.split(r"\n\s*\n", answer.strip()) if p.strip()]
+    kept = []
+    for i, p in enumerate(paragraphs):
+        if i and _REVISION.match(p):
+            break
+        kept.append(p)
+    if not kept:
+        return ""
+    parts, i = [kept[0]], 0
+    while parts[-1].rstrip().rstrip("*").endswith(":") and i + 1 < len(kept):
+        i += 1
+        parts.append(kept[i])
+    text = "\n\n".join(kept)
+    parts += re.findall(r"\*\*(.+?)\*\*", text, re.S)
+    parts += [line for line in text.splitlines() if re.search(r"(?i)\banswer\b", line)]
+    return "\n\n".join(parts)
+
+
+def _stated_number(answer: str, alternatives: List[str], keys: List[List[str]],
+                   question: str) -> bool:
+    """A numeric key counts where the answer states its result (result_text). Found only in
+    the working, it still counts, unless the stated result gives another value in the same
+    unit (or any value with a unit, when the working's number has none) that matches none of
+    the question's keys and is not a value the question gives: "the force is 136 N" with 39.2 N only in
+    the working is a wrong answer. Nothing after a "Wait, ..." paragraph counts."""
+    numbers = [k for k in map(_numeric_key, alternatives) if k is not None]
+    stated = result_text(answer)
+    if any(_has_quantity(stated, k) for k in numbers):
+        return True
+    all_keys = [k for fact in keys for k in map(_numeric_key, fact) if k is not None]
+    given = _quantities(question)
+
+    def is_given(q) -> bool:  # restated from the question: same value, same or no unit
+        return any(_close(q.value * q.unit[0], g.value * g.unit[0], q.rounding * q.unit[0])
+                   if g.unit and g.unit[1] == q.unit[1] else
+                   g.unit is None and _close(q.value, g.value, q.rounding) for g in given)
+
+    claims = [q for q in _quantities(stated) if q.unit is not None
+              and not any(_quantity_matches(q, k) for k in all_keys) and not is_given(q)]
+    for k in numbers:
+        for q in _matches(kept_text(answer), k):
+            if not any(q.unit is None or c.unit[1] == q.unit[1] for c in claims):
+                return True
+    return False
+
+
+def has_fact(answer: str, alternatives: List[str],
+             keys: Optional[List[List[str]]] = None, question: str = "") -> bool:
     """One of the accepted spellings occurs. A key that is one number (with a power of ten or
-    a unit, if any) matches a number in the answer that rounds to it; a list of numbers
+    a unit, if any) matches a number in the answer that rounds to it, where the answer states
+    it (see _stated_number; ``keys`` are all the question's facts, ``question`` its text);
+    a list of numbers
     ("1, 3, 5") matches with any spacing."""
     text = plain(answer)
+    if any(_numeric_key(alt) is not None for alt in alternatives) and \
+            _stated_number(answer, alternatives, keys or [alternatives], question):
+        return True
     for alt in alternatives:
         a = plain(alt)
-        number = _numeric_key(alt)
-        if number is not None:
-            if _has_quantity(answer, number):
-                return True
+        if _numeric_key(alt) is not None:
+            continue
         elif re.fullmatch(r"[\d.,]+", a):
             # A list of numbers: look in the raw text, commas spaced any way, so that digits
             # of neighbouring numbers do not merge.
@@ -213,7 +290,8 @@ def evaluate(chain, questions: List[Dict[str, Any]], show=print) -> Dict[str, An
         answer = chain.generate(prep)
         t2 = time.perf_counter()
         pages = sorted({p for d in docs for p in pages_from_metadata(d.metadata)})
-        facts = [has_fact(answer, alts) for alts in q.get("key_facts", [])]
+        facts = [has_fact(answer, alts, q["key_facts"], q["question"])
+                 for alts in q.get("key_facts", [])]
         gave_up = declined(answer)
         row = {
             "type": q.get("type", ""), "question": q["question"], "answer": answer,

@@ -65,6 +65,12 @@ _UNITS = {"m", "g", "s", "A", "V", "W", "J", "N", "C", "Hz", "Pa", "Ω", "F", "H
 _NO_PREFIX = {"h", "min", "°C", "°F", "°", "%", "rad", "mol"}
 
 
+# Units with two common spellings, compared as one.
+_SAME_UNIT = {"N/m^2": "Pa", "J/s": "W", "N·m": "J", "kg·m^2/s^2": "J", "C/s": "A", "W/A": "V",
+              "J/C": "V", "V/A": "Ω", "C/V": "F", "Wb/m^2": "T", "N/C": "V/m", "1/s": "Hz",
+              "s^-1": "Hz"}
+
+
 def unit_of(token: Optional[str]):
     """(factor to SI, unit without prefixes) for units like mA, kJ, cm^3, g/cm^3, km/h; None
     for anything else (a word after the number, or an unknown unit)."""
@@ -85,9 +91,12 @@ def unit_of(token: Optional[str]):
             scale, name = _PREFIXES[name[0]], name[1:]
         else:
             return None
+        if name == "g":  # SI mass is the kilogram: 7.86 g/cm^3 is 7860 kg/m^3
+            scale, name = scale * 1e-3, "kg"
         factor *= scale ** (power * sign)
         parts.append(("/" if sign < 0 else "") + name + (f"^{power}" if power != 1 else ""))
-    return factor, "".join(parts)
+    base = "".join(parts)
+    return factor, _SAME_UNIT.get(base, base)
 
 
 class Quantity(NamedTuple):
