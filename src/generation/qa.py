@@ -171,6 +171,8 @@ class PreparedAnswer:
     used_vision: bool = False
     evidence: str = ""  # the whole quote-first reply, when that style is on
     calculation: Optional[str] = None  # the calculator's lines and results, once run
+    calculation_lines: list = field(default_factory=list)
+    steps: List[str] = field(default_factory=list)  # extra model calls, for the evaluation
 
 
 class MultimodalQAChain:
@@ -226,13 +228,27 @@ class MultimodalQAChain:
         prep.calculation = ""
         if not calculator.needs_calculation(prep.question):
             return
+        request = calculator.calculator_messages(prep.messages, prep.question)
         try:
-            reply = self._complete(prep, calculator.calculator_messages(prep.messages, prep.question))
+            reply = self._complete(prep, request)
         except Exception as e:
             logger.warning("Calculator step failed (%s); answering without it", e)
             return
         lines = calculator.run(calculator.extract_code(reply))
+        problems = calculator.unit_problems(lines)
+        if problems:  # a value used without converting its unit: one more try
+            prep.steps.append(f"unit retry ({len(problems)})")
+            try:
+                again = calculator.run(calculator.extract_code(self._complete(
+                    prep, calculator.retry_messages(request, reply, problems))))
+                if any(x.value is not None for x in again) and \
+                        len(calculator.unit_problems(again)) < len(problems):
+                    lines = again
+                    prep.steps.append("retry used")
+            except Exception as e:
+                logger.warning("Calculator retry failed (%s); keeping the first", e)
         prep.calculation = calculator.format_results(lines)
+        prep.calculation_lines = lines
         prep.messages = calculator.with_results(prep.messages, lines)
 
     def stream_answer(self, prep: PreparedAnswer) -> Iterator[str]:
@@ -280,7 +296,25 @@ class MultimodalQAChain:
             text = "".join(self.stream_answer(prep)).strip()
         if "quote_first" in self.answer_style:
             prep.evidence, text = text, answer_part(text)
-        return text
+        return self._states_results(prep, text)
+
+    def _states_results(self, prep: PreparedAnswer, text: str) -> str:
+        """If the answer states none of the calculation's results, the model writes it once
+        more with the results listed. (Only here, for whole answers: a streamed answer is
+        already on screen.)"""
+        finals = calculator.final_values(prep.calculation_lines)
+        if not finals or calculator.states_any(text, finals):
+            return text
+        prep.steps.append("answer rewritten")
+        try:
+            again = self._complete(
+                prep, calculator.rewrite_messages(prep.messages, text, finals)).strip()
+        except Exception as e:
+            logger.warning("Rewriting the answer failed (%s); keeping the first", e)
+            return text
+        if "quote_first" in self.answer_style:
+            again = answer_part(again)
+        return again or text
 
     # -- Runnable-style entry points --
 
