@@ -43,7 +43,7 @@ RUNGS = [
     ("L6_calc", "+ calculator (model writes the sum, code works it out)"),
     ("L7_units", "+ calculator with units, a unit check and stating the result"),
 ]
-# heldout: the one out-of-the-box run (commit a911a96, before book profiles existed).
+# heldout: the one out-of-the-box run (commit 71b7063, before book profiles existed).
 # heldout_setup: the same frozen questions after the open book got its profile.
 # test: the test set's one run on two unseen books (eval/run_testset.sh), each book alone
 # and both together.
