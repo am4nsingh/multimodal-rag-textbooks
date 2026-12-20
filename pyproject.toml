@@ -10,7 +10,7 @@ readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.10"
 authors = [
-    {name = "Aman Singh", email = "amansingh03245@gmail.com"},
+    {name = "Aman Singh"},
 ]
 
 dependencies = [
