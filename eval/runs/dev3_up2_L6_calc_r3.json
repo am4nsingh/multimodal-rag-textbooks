@@ -1,0 +1,2344 @@
+{
+ "summary": {
+  "correct": 0.741,
+  "facts": 0.813,
+  "declined_unanswerable": 1.0,
+  "wrongly_declined": 0.0,
+  "page_hit": 1.0,
+  "first_source_hit": 0.894,
+  "context_chars": 8385.695,
+  "retrieval_s": 4.409,
+  "answer_s": 8.808,
+  "by_type": {
+   "example": "17/33",
+   "equation": "22/24",
+   "figure": "15/16",
+   "concept": "9/12",
+   "unanswerable": "10/10"
+  }
+ },
+ "rows": [
+  {
+   "type": "example",
+   "question": "A silver ribbon has a cross section of 1.0 cm by 0.20 cm and carries a current of 100 A along its length. It lies in a uniform magnetic field of 1.5 T perpendicular to the ribbon face, and silver has 5.9 × 10^28 free electrons per cubic meter. What Hall potential appears between the edges of the ribbon?",
+   "answer": "The Hall potential is $7.94\\,\\mu\\mathrm{V}$ [S1].\n\nThe governing equation for the Hall potential is:\n$$V ={\\frac{I B l}{n e A}}{\\mathrm{~11.29~}} \\tag{11.29}$$\nwhere $I$ is the current, $B$ is the magnetic field magnitude, $l$ is the width of the ribbon, $n$ is the number of charge carriers per volume, $e$ is the elementary charge, and $A$ is the cross-sectional area [S3].",
+   "facts": [
+    false
+   ],
+   "declined": false,
+   "pages": [
+    493,
+    494,
+    495,
+    496
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7521,
+   "images": 2,
+   "retrieval_s": 2.31,
+   "answer_s": 8.52,
+   "ok": false,
+   "calculation": "width_cm = 1.0\nthickness_cm = 0.20\ncurrent_A = 100.0\nB_T = 1.5\nn_electrons_per_m3 = 5.9e28 = 5.9e+28\nwidth_m = width_cm / 100.0 = 0.01\nthickness_m = thickness_cm / 100.0 = 0.002\narea_m2 = width_m * thickness_m = 2e-05\nV_Hall_V = (current_A * B_T * width_m) / (n_electrons_per_m3 * 1.602e-19 * area_m2) = 7.935e-06"
+  },
+  {
+   "type": "equation",
+   "question": "In a uniform electric field E, a flat surface of area A has its unit normal tilted at angle theta from the field direction. What is the electric flux through it, and what are the SI units of electric flux?",
+   "answer": "The electric flux $\\Phi$ through the surface is given by:\n$$ \\Phi = EA\\cos\\theta $$\nwhere $E$ is the magnitude of the uniform electric field, $A$ is the area of the flat surface, and $\\theta$ is the angle between the electric field direction and the unit normal to the surface [S1].\n\nThe SI unit of electric flux is newton-meters squared per coulomb ($\\mathrm{N \\cdot m^2/C}$) [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    233,
+    236,
+    237,
+    238,
+    239,
+    240
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8514,
+   "images": 2,
+   "retrieval_s": 2.93,
+   "answer_s": 5.66,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "Gas in a rigid vessel whose piston is clamped in place is slowly heated by a small amount of heat dQ. What does the first law of thermodynamics reduce to for the change dE_int of the gas, and why?",
+   "answer": "For a gas in a rigid vessel with a clamped piston, the first law reduces to $dE_{\\text{int}} = dQ$ because no work is done ($dW = 0$) as the volume does not change [S3].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    122,
+    123,
+    131,
+    132,
+    133,
+    134,
+    135
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 8982,
+   "images": 0,
+   "retrieval_s": 2.88,
+   "answer_s": 6.78,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "For a circular loop of radius R carrying current I, consider one small current element I dl on the loop (dl perpendicular to the line to the field point). How large is the magnitude dB of the field it produces at a point on the loop's axis a distance y from the loop's center?",
+   "answer": "The magnitude $dB$ of the magnetic field produced by a current element $I \\, dl$ at a point on the loop's axis a distance $y$ from the center is given by Equation 12.13:\n\n$$d B ={\\frac{\\mu_{0}}{4 \\pi}}{\\frac{I d l}{y^{2}+ R^{2}}} \\tag{12.13}$$\n\nwhere $\\mu_0$ is the permeability of free space, $I$ is the current, $dl$ is the length of the current element, $R$ is the radius of the loop, and $y$ is the distance from the center of the loop to the point $P$.",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    490,
+    523,
+    524,
+    525,
+    526
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9303,
+   "images": 2,
+   "retrieval_s": 4.31,
+   "answer_s": 8.97,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "For a spherically symmetric charge distribution of radius R, what is the magnitude of the electric field at a point a distance r >= R from the center, and how does it compare with the field of a simpler source?",
+   "answer": "For a spherically symmetric charge distribution of radius $R$, the magnitude of the electric field at a point a distance $r \\ge R$ from the center is given by:\n\n$$E_{\\mathrm{out}}={\\frac{1}{4 \\pi \\varepsilon_{0}}}{\\frac{q_{\\mathrm{tot}}}{r^{2}}} \\tag{6.9}$$\n\nwhere $q_{\\mathrm{tot}}$ is the total charge in the sphere, $\\varepsilon_0$ is the permittivity of vacuum, and $r$ is the distance from the center [S1]. This field is identical to that of a point charge at the center with charge equal to the total charge of the spherical distribution [S1].",
+   "facts": [
+    true,
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    248,
+    249,
+    250,
+    251,
+    252
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8508,
+   "images": 2,
+   "retrieval_s": 4.98,
+   "answer_s": 8.35,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "An alpha particle (charge 3.2 × 10^-19 C) moves through a uniform magnetic field of magnitude 1.5 T pointing along the positive z-axis. It moves in the positive x-direction with speed 5.0 × 10^4 m/s. What is the magnetic force on it (magnitude and direction)?",
+   "answer": "The magnetic force on the alpha particle is $2.4 \\times 10^{-14}\\,\\mathrm{N}$ in the negative y-direction [S1][S2].\n\n$$F = qvB\\sin\\theta$$ [S1]\n\nwhere:\n- $q$ is the charge of the particle,\n- $v$ is the speed of the particle,\n- $B$ is the magnitude of the magnetic field,\n- $\\theta$ is the angle between the velocity and magnetic field vectors.\n\nIn this case, the alpha particle moves in the positive x-direction while the magnetic field points along the positive z-axis, so $\\theta = 90^\\circ$ and $\\sin\\theta = 1$. The magnitude of the force is calculated as:\n\n$$F_m = (3.2 \\times 10^{-19}\\,\\mathrm{C})(5.0 \\times 10^{4}\\,\\mathrm{m/s})(1.5\\,\\mathrm{T}) = 2.4 \\times 10^{-14}\\,\\mathrm{N}$$\n\nThe direction of the force is determined using the right-hand rule for cross products ($\\vec{\\mathbf{F}} = q\\vec{\\mathbf{v}} \\times \\vec{\\mathbf{B}}$). With $\\vec{v}$ pointing in the +x-direction and $\\vec{B}$ pointing in the +z-direction, the resulting force points in the -y-direction [S2].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    479,
+    480,
+    481,
+    484,
+    485,
+    486,
+    499,
+    500
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8990,
+   "images": 1,
+   "retrieval_s": 3.75,
+   "answer_s": 11.24,
+   "ok": true,
+   "calculation": "charge_C = 3.2e-19 = 3.2e-19\nB_T = 1.5\nv_x_m_s = 5.0e4 = 50000\nF_magnitude_N = charge_C * v_x_m_s * B_T = 2.4e-14"
+  },
+  {
+   "type": "example",
+   "question": "Two coaxial circular loops carry the same current of 0.010 A but in opposite directions. The first has radius 0.5 m and the second radius 1.0 m. A point P on the common axis lies 0.25 m from the plane of the first loop and 0.75 m from the plane of the second, between them. What is the magnitude of the net magnetic field at P?",
+   "answer": "The magnitude of the net magnetic field at point P is $1.48 \\times 10^{-8}$ T [S5].\n\nThe governing equation for the magnetic field on the axis of a current loop is:\n$$\\vec{\\mathrm{B}}= \\hat{\\mathrm{j}}{\\frac{\\mu_{0}I}{4 \\pi}}\\int_{\\mathrm{loop}}{\\frac{\\cos \\theta d l}{y^{2}+ R^{2}}} \\tag{12.14}$$\nwhere $\\mu_0$ is the permeability of free space, $I$ is the current, $R$ is the radius of the loop, $y$ is the distance from the center of the loop to point P, and $\\theta$ is the angle between the axis and the line connecting the center to the current element [S3].\n\nThe calculation uses the following values:\n$\\mu_0 = 4 \\times \\pi \\times 10^{-7} = 1.25664 \\times 10^{-6}$ T·m/A [S5]\n$I = 0.010$ A [S5]\n$R_1 = 0.5$ m, $y_1 = 0.25$ m for the first loop [S5]\n$R_2 = 1.0$ m, $y_2 = 0.75$ m for the second loop [S5]\n\nThe individual fields are calculated as:\n$B_1 = \\frac{\\mu_0 I}{2 R_1} \\frac{R_1^2}{(y_1^2 + R_1^2)^{3/2}} = 1.79835 \\times 10^{-8}$ T [S5]\n$B_2 = \\frac{\\mu_0 I}{2 R_2} \\frac{R_2^2}{(y_2^2 + R_2^2)^{3/2}} = 3.21699 \\times 10^{-9}$ T [S5]\n\nSince the currents flow in opposite directions, the net field is the difference:\n$B_{net} = |B_1 - B_2| = 1.47665 \\times 10^{-8}$ T [S5]",
+   "facts": [
+    false
+   ],
+   "declined": false,
+   "pages": [
+    523,
+    524,
+    525,
+    526,
+    533,
+    544,
+    545
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9814,
+   "images": 2,
+   "retrieval_s": 4.61,
+   "answer_s": 15.98,
+   "ok": false,
+   "calculation": "mu_0 = 4 * pi * 1e-7 = 1.25664e-06\nI = 0.010\nR1 = 0.5\nR2 = 1.0\ny1 = 0.25\ny2 = 0.75\nB1 = (mu_0 * I) / (2 * R1) / ((y1**2 + R1**2)**(3/2)) * R1**2 = 1.79835e-08\nB2 = (mu_0 * I) / (2 * R2) / ((y2**2 + R2**2)**(3/2)) * R2**2 = 3.21699e-09\nnet_B = abs(B1 - B2) = 1.47665e-08"
+  },
+  {
+   "type": "figure",
+   "question": "What was a Leyden jar made of, and what modern device is it an early version of?",
+   "answer": "A Leyden jar consists of a **glass jar** with two metal foils: one sheet wrapped around the outside (**tin foil**) and another inside the jar [S1]. It is an early version of what is now called a **capacitor** [S2].",
+   "facts": [
+    true,
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    184,
+    185
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 4895,
+   "images": 1,
+   "retrieval_s": 5.0,
+   "answer_s": 6.25,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "In an ordinary conductor, roughly how fast do electrical signals propagate and roughly how fast do the individual charges drift on average (orders of magnitude), and why can the signal move so much faster than the charges?",
+   "answer": "Electrical signals propagate at speeds on the order of $10^{8}\\,\\mathrm{m/s}$, while individual charges drift at speeds on the order of $10^{-4}\\,\\mathrm{m/s}$ [S2]. The signal moves so much faster because it is a rapidly propagating change in the electrical field due to equally rapid adjustments of surface charge, passing on the signal as an electrical shock wave moving through the system at nearly the speed of light [S1].",
+   "facts": [
+    false,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    378,
+    379,
+    380,
+    381,
+    382
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9199,
+   "images": 1,
+   "retrieval_s": 3.56,
+   "answer_s": 4.73,
+   "ok": false
+  },
+  {
+   "type": "example",
+   "question": "A gasoline-air mixture at 20 °C, 1.00 × 10^5 N/m^2 and 240 cm^3 is compressed quasi-statically and adiabatically to 40 cm^3 in an engine cylinder, treated as an ideal diatomic gas (gamma = 1.4). What are the final pressure and temperature, and how much work is done by the mixture during the compression?",
+   "answer": "The final pressure is **1.23 × 10⁶ N/m²** and the final temperature is **600 K**. The work done by the mixture during compression is **-6.29 × 10⁴ J**.\n\nFor an ideal gas undergoing a quasi-static adiabatic process, the governing equation is:\n$$pV^\\gamma = \\text{constant} \\tag{3.12}$$\nwhere $p$ is pressure, $V$ is volume, and $\\gamma$ is the ratio of molar heat capacities ($\\gamma = 1.4$ for a diatomic gas).\n\nThe final temperature is found using:\n$$T_2 = T_1 \\left(\\frac{V_1}{V_2}\\right)^{\\gamma-1}$$\n\nThe work done by the gas is calculated as:\n$$W = -\\frac{p_1 V_1 - p_2 V_2}{\\gamma - 1}$$",
+   "facts": [
+    true,
+    true,
+    false
+   ],
+   "declined": false,
+   "pages": [
+    106,
+    133,
+    134,
+    135,
+    136,
+    157,
+    158
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 10328,
+   "images": 0,
+   "retrieval_s": 3.35,
+   "answer_s": 12.79,
+   "ok": false,
+   "calculation": "T_initial_C = 20.0\nP_initial_Pa = 1.00e5 = 100000\nV_initial_cm3 = 240.0\nV_final_cm3 = 40.0\ngamma = 1.4\nT_initial_K = T_initial_C + 273.15 = 293.15\nV_initial_m3 = V_initial_cm3 / 1000.0 = 0.24\nV_final_m3 = V_final_cm3 / 1000.0 = 0.04\nP_final_Pa = P_initial_Pa * (V_initial_m3 / V_final_m3)**gamma = 1.2286e+06\nT_final_K = T_initial_K * (V_initial_m3 / V_final_m3)**(gamma - 1) = 600.275\nP_final_atm = P_final_Pa / 101325.0 = 12.1254\nW_done_J = -(P_initial_Pa * V_initial_m3 - P_final_Pa * V_final_m3) / (gamma - 1) = 62860.4"
+  },
+  {
+   "type": "concept",
+   "question": "For a plane electromagnetic wave travelling along the x-axis in free space, what does Gauss's law applied to a small box imply about the x-component of the electric field, and which components of E are therefore nonzero?",
+   "answer": "Gauss's law implies that the $x$-component of the electric field cannot vary with $x$, so it must be zero. Therefore, the only nonzero components are $E_y(x,t)$ and $E_z(x,t)$. [S1]",
+   "facts": [
+    false,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    256,
+    257,
+    258,
+    676,
+    677,
+    679
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 11347,
+   "images": 0,
+   "retrieval_s": 3.24,
+   "answer_s": 3.75,
+   "ok": false
+  },
+  {
+   "type": "example",
+   "question": "Three small charged objects sit as follows: q2 = -3e is at the origin, q1 = +2e is a distance d above it on the y-axis, and q3 = -5e is a distance 2d from it along the +x axis, with d = 2.0 × 10^-7 m (e = 1.602 × 10^-19 C). Treating q2 as the free test charge, what is the magnitude of the net electrostatic force on q2?",
+   "answer": "The magnitude of the net electrostatic force on $q_2$ is $4.08 \\times 10^{-14}$ N [S5][S6].\n\nCoulomb's law states that the magnitude of the force between two point charges is given by:\n$$F = k_e \\frac{|q_a q_b|}{r^2}$$\nwhere $k_e$ is Coulomb's constant, $q_a$ and $q_b$ are the magnitudes of the charges, and $r$ is the distance between them [S5].\n\nThe net force is calculated by summing the individual force vectors acting on $q_2$:\n$\\vec{F}_{\\text{net}} = \\vec{F}_{12} + \\vec{F}_{32}$ [S6]\n\nForces:\n- $\\vec{F}_{12}$ (from $q_1$): Magnitude $3.45985 \\times 10^{-14}$ N, direction along positive y-axis [S6].\n- $\\vec{F}_{32}$ (from $q_3$): Magnitude $2.16241 \\times 10^{-14}$ N, direction along negative x-axis [S6].\n\nNet force components:\n- $F_{\\text{net},x} = -2.16241 \\times 10^{-14}$ N\n- $F_{\\text{net},y} = 3.45985 \\times 10^{-14}$ N\n\nMagnitude:\n$$F_{\\text{net}} = \\sqrt{(-2.16241 \\times 10^{-14})^2 + (3.45985 \\times 10^{-14})^2} = 4.08 \\times 10^{-14} \\text{ N}$$ [S6]",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    185,
+    192,
+    194,
+    195,
+    196,
+    197
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8583,
+   "images": 2,
+   "retrieval_s": 4.1,
+   "answer_s": 21.68,
+   "ok": true,
+   "calculation": "e = 1.602e-19 = 1.602e-19\nd = 2.0e-7 = 2e-07\nk_e = 8.9875517923e9 = 8.98755e+09\nq1 = 2 * e = 3.204e-19\nq2 = -3 * e = -4.806e-19\nq3 = -5 * e = -8.01e-19\nr_12 = d = 2e-07\nr_32 = 2 * d = 4e-07\nF_12_mag = k_e * abs(q1 * q2) / (r_12 ** 2) = 3.45985e-14\nF_32_mag = k_e * abs(q3 * q2) / (r_32 ** 2) = 2.16241e-14\nF_12_x = 0.0\nF_12_y = F_12_mag = 3.45985e-14\nF_32_x = -F_32_mag = -2.16241e-14\nF_32_y = 0.0\nF_net_x = F_12_x + F_32_x = -2.16241e-14\nF_net_y = F_12_y + F_32_y = 3.45985e-14\nF_net_mag = sqrt(F_net_x ** 2 + F_net_y ** 2) = 4.08002e-14"
+  },
+  {
+   "type": "figure",
+   "question": "In the book's model of a cell membrane, which two ions diffuse across the semipermeable membrane, and what net charge does the exterior surface of the membrane acquire?",
+   "answer": "In the book's model, **potassium (K⁺)** and **chloride (Cl⁻)** ions diffuse across the semipermeable membrane [S1]. The exterior surface of the membrane acquires a **positive charge** [S1][S2].",
+   "facts": [
+    true,
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    242,
+    344,
+    345
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7541,
+   "images": 2,
+   "retrieval_s": 3.56,
+   "answer_s": 4.33,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "For an underdamped series RLC circuit with inductance L, resistance R and capacitance C, what is the angular frequency omega' of the charge oscillations?",
+   "answer": "For an underdamped series RLC circuit, the angular frequency $\\omega'$ of the charge oscillations is given by:\n\n$$\\omega^{\\prime}={\\sqrt{{\\frac{1}{L C}}- \\left({\\frac{R}{2 L}}\\right)^{2}}} \\tag{14.46}$$\n\nwhere $L$ is the inductance, $C$ is the capacitance, and $R$ is the resistance [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    621,
+    622,
+    623,
+    624,
+    652,
+    653,
+    656,
+    657
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 11077,
+   "images": 0,
+   "retrieval_s": 2.98,
+   "answer_s": 6.88,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "In a classical model of the hydrogen atom, an electron (charge -e = -1.602 × 10^-19 C) orbits a proton at a distance of 5.29 × 10^-11 m. What is the magnitude of the electrostatic force on the electron?",
+   "answer": "The magnitude of the electrostatic force on the electron is $8.24 \\times 10^{-8}\\,\\mathrm{N}$ [S1].\n\nAccording to Coulomb’s law, the magnitude of the force is given by:\n$$F = k_e \\frac{|q_1 q_2|}{r^2}$$\nwhere $k_e$ is Coulomb's constant ($8.98755 \\times 10^9\\,\\mathrm{N \\cdot m^2 / C^2}$), $q_1$ and $q_2$ are the magnitudes of the charges, and $r$ is the distance between them [S4].\n\nIn this case:\n- $q_{proton} = +e = 1.602 \\times 10^{-19}\\,\\mathrm{C}$\n- $q_{electron} = -e = -1.602 \\times 10^{-19}\\,\\mathrm{C}$\n- $r = 5.29 \\times 10^{-11}\\,\\mathrm{m}$\n\nThe calculation yields:\n$$F = (8.98755 \\times 10^9) \\frac{(1.602 \\times 10^{-19})(1.602 \\times 10^{-19})}{(5.29 \\times 10^{-11})^2} = 8.24 \\times 10^{-8}\\,\\mathrm{N}$$",
+   "facts": [
+    false
+   ],
+   "declined": false,
+   "pages": [
+    185,
+    192,
+    193,
+    194,
+    195,
+    217,
+    218
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9456,
+   "images": 1,
+   "retrieval_s": 4.08,
+   "answer_s": 16.2,
+   "ok": false,
+   "calculation": "e = 1.602e-19 = 1.602e-19\nr_m = 5.29e-11 = 5.29e-11\nk_e = 8.9875517923e9 = 8.98755e+09\nq_proton = e = 1.602e-19\nq_electron = -e = -1.602e-19\nforce_magnitude_N = k_e * abs(q_proton * q_electron) / (r_m ** 2) = 8.24243e-08"
+  },
+  {
+   "type": "equation",
+   "question": "In Maxwell's version of Ampère's law (the Ampère-Maxwell law), the line integral of B around a closed loop equals mu_0 times the enclosed current plus one more term. What is that additional term, and what physical source of magnetic field does it represent?",
+   "answer": "The additional term is $\\varepsilon_{0}\\mu_{0}{\\frac{d \\Phi_{\\mathrm{E}}}{d t}}$ [S1]. It represents the displacement current $I_{\\mathrm{d}}$, which accounts for a changing electric field producing a magnetic field even where no real current is present [S1][S4].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    526,
+    527,
+    528,
+    670,
+    671,
+    673,
+    674
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 9877,
+   "images": 0,
+   "retrieval_s": 3.11,
+   "answer_s": 6.39,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "An alpha particle (charge 3.2 × 10^-19 C) moves in the negative y-direction at 5.0 × 10^4 m/s through a uniform 1.5 T magnetic field pointing along +z. What is the magnetic force on it (magnitude and direction)?",
+   "answer": "The magnetic force on the alpha particle is $2.4 \\times 10^{-14}\\,\\mathrm{N}$ in the negative x-direction [S4].\n\nThe governing equation for the magnetic force is $\\vec{\\mathbf{F}} = q\\vec{\\mathbf{v}} \\times \\vec{\\mathbf{B}}$ [S1], where $q$ is the charge, $\\vec{\\mathbf{v}}$ is the velocity, and $\\vec{\\mathbf{B}}$ is the magnetic field.\n\nUsing the given values:\n- Charge $q = 3.2 \\times 10^{-19}\\,\\mathrm{C}$ [S4]\n- Velocity magnitude $v = 5.0 \\times 10^{4}\\,\\mathrm{m/s}$ in the negative y-direction [S4]\n- Magnetic field magnitude $B = 1.5\\,\\mathrm{T}$ along the +z-axis [S4]\n\nThe magnitude of the force is calculated as:\n$F_{\\text{magnitude}} = q \\cdot v \\cdot B = (3.2 \\times 10^{-19}) \\cdot (5.0 \\times 10^{4}) \\cdot 1.5 = 2.4 \\times 10^{-14}\\,\\mathrm{N}$ [S4].\n\nThe direction of the force is determined by the right-hand rule for cross products. Since $\\vec{\\mathbf{v}}$ is in the negative y-direction and $\\vec{\\mathbf{B}}$ is in the positive z-direction, the cross product $\\vec{\\mathbf{v}} \\times \\vec{\\mathbf{B}}$ points in the negative x-direction [S2].\n\nThus, the magnetic force on the alpha particle is $2.4 \\times 10^{-14}\\,\\mathrm{N}$ in the negative x-direction.",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    479,
+    480,
+    481,
+    484,
+    485,
+    486
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8556,
+   "images": 1,
+   "retrieval_s": 3.23,
+   "answer_s": 14.36,
+   "ok": true,
+   "calculation": "q = 3.2e-19 = 3.2e-19\nv = 5.0e4 = 50000\nB = 1.5\nF_magnitude = q * v * B = 2.4e-14"
+  },
+  {
+   "type": "figure",
+   "question": "In the Plimpton and Lawton experiment with two concentric conducting spherical shells, if the radial dependence of Coulomb's law were 1/r^(2+delta), what upper limit on delta did they conclude, and what upper limit do more recent measurements give?",
+   "answer": "Plimpton and Lawton concluded that $\\delta$ is less than $2 \\times 10^{-9}$ [S1]. More recent measurements place $\\delta$ at less than $3 \\times 10^{-16}$ [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    194,
+    195,
+    260,
+    261,
+    340,
+    341,
+    342,
+    677,
+    678
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 11796,
+   "images": 0,
+   "retrieval_s": 4.92,
+   "answer_s": 7.2,
+   "ok": true,
+   "calculation": "delta_plimpton = 2e-9 = 2e-09\ndelta_recent = 3e-16 = 3e-16"
+  },
+  {
+   "type": "equation",
+   "question": "For an ideal gas, how is the molar heat capacity at constant pressure C_p related to the molar heat capacity at constant volume C_V, and how is C_V expressed in terms of the number d of degrees of freedom of a molecule?",
+   "answer": "The relationship between $C_p$ and $C_V$ is $C_p - C_V = R$. The expression for $C_V$ in terms of degrees of freedom $d$ is:\n\n$$C_{V}=\\frac{d}{2}R \\tag{2.14}$$\n\nwhere $d$ represents the number of degrees of freedom [S1].",
+   "facts": [
+    false,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    95,
+    96,
+    97,
+    99,
+    106,
+    132,
+    133
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 9438,
+   "images": 0,
+   "retrieval_s": 3.85,
+   "answer_s": 5.41,
+   "ok": false
+  },
+  {
+   "type": "example",
+   "question": "Three resistors of 1.00 Ω, 2.00 Ω and 2.00 Ω are connected in parallel to a 3.00 V source. What are the equivalent resistance, the total current supplied by the source, and the total power dissipated?",
+   "answer": "The equivalent resistance is $0.50\\,\\Omega$, the total current supplied by the source is $2.00\\,\\mathrm{A}$, and the total power dissipated is $18.0\\,\\mathrm{W}$.\n\nThese values are derived from the parallel circuit analysis in Example 10.3 [S1], where the equivalent resistance $R_P$ is calculated as the reciprocal of the sum of the reciprocals of individual resistances, and the total current $I_t$ is found using Ohm's law ($I_t = V/R_P$). The total power $P$ is then calculated as the product of the total current and voltage ($P = IV$) [S1].",
+   "facts": [
+    true,
+    false,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    426,
+    429,
+    430,
+    431,
+    432,
+    433,
+    434
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 11167,
+   "images": 0,
+   "retrieval_s": 4.55,
+   "answer_s": 8.53,
+   "ok": false,
+   "calculation": "R1 = 1.00\nR2 = 2.00\nR3 = 2.00\nV = 3.00\ninv_R1 = 1.0 / R1 = 1\ninv_R2 = 1.0 / R2 = 0.5\ninv_R3 = 1.0 / R3 = 0.5\nsum_inv_R = inv_R1 + inv_R2 + inv_R3 = 2\nR_eq = 1.0 / sum_inv_R = 0.5\nI_total = V / R_eq = 6\nP_total = I_total * V = 18"
+  },
+  {
+   "type": "figure",
+   "question": "A positively charged object on an insulating rod is lowered into a cavity inside a neutral metal conductor and touches the inner surface of the cavity. Where does the net charge end up afterward?",
+   "answer": "The net charge ends up on the **outer surface** of the conductor [S4].\n\nSpecifically, when a positively charged object touches the inner surface of a neutral metal conductor's cavity, it neutralizes the induced negative charges on that inner surface. The excess positive charge from the rod then redistributes and resides entirely on the outer surface of the conductor [S4].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    188,
+    189,
+    190,
+    259,
+    260
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7981,
+   "images": 2,
+   "retrieval_s": 4.0,
+   "answer_s": 7.65,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "In the expression v = V0 sin(omega t) for the voltage of a household ac outlet, what are the peak voltage V0 and the angular frequency omega for a typical US house?",
+   "answer": "For a typical house in the United States, $V_0 = 170\\,\\mathrm{V}$ and $\\omega = 120\\pi\\,\\mathrm{rad/s}$ [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    636,
+    637,
+    640,
+    641,
+    642,
+    643,
+    652,
+    653
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9166,
+   "images": 1,
+   "retrieval_s": 3.18,
+   "answer_s": 4.02,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "A straight line segment of length L carries uniform line charge density lambda. Using symmetry and integrating, what is the electric field a distance z above the midpoint of the segment?",
+   "answer": "The electric field $\\vec{\\mathrm{E}}(z)$ at a distance $z$ above the midpoint of a straight line segment of length $L$ carrying uniform line charge density $\\lambda$ is given by:\n\n$$\n{\\vec{\\mathrm{E}}}(z) ={\\frac{1}{4 \\pi \\varepsilon_{0}}}{\\frac{\\lambda L}{z{\\sqrt{z^{2}+{\\frac{L^{2}}{4}}}}}}{\\hat{\\mathbf{k}}} \\tag{5.12}\n$$\n\nwhere:\n- $\\lambda$ is the linear charge density,\n- $L$ is the total length of the segment,\n- $z$ is the perpendicular distance from the midpoint to point $P$,\n- $\\varepsilon_0$ is the vacuum permittivity,\n- $\\hat{\\mathbf{k}}$ is the unit vector in the $z$-direction.\n\nThis result is derived using symmetry and integration over symmetric charge elements [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 12132,
+   "images": 1,
+   "retrieval_s": 2.92,
+   "answer_s": 6.54,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "A lawn mower has an efficiency of 25.0% and an average power of 3.00 kW. What average work does it deliver in one minute, and what is the minimum heat it discharges into the air in that minute?",
+   "answer": "The average work delivered is $1.80 \\times 10^5 \\, \\mathrm{J}$. The minimum heat discharged into the air is $5.40 \\times 10^5 \\, \\mathrm{J}$.\n\nFrom the document, the efficiency $e$ is defined as:\n$$e = {\\frac{W}{Q_{\\mathrm{h}}}}= 1 -{\\frac{Q_{\\mathrm{c}}}{Q_{\\mathrm{h}}}}. \\tag{4.2}$$\nWhere $W$ is the work done, $Q_{\\mathrm{h}}$ is the heat put in, and $Q_{\\mathrm{c}}$ is the heat discharged (waste heat).\n\nThe calculation steps are:\n1.  **Time conversion**: $t = 1.0 \\, \\mathrm{min} \\times 60.0 \\, \\mathrm{s/min} = 60 \\, \\mathrm{s}$.\n2.  **Work done ($W$)**: $W = P \\times t = (3.00 \\, \\mathrm{kW}) \\times (60 \\, \\mathrm{s}) = 180 \\, \\mathrm{kJ} = 1.80 \\times 10^5 \\, \\mathrm{J}$.\n3.  **Heat input ($Q_{\\mathrm{h}}$)**: Using $e = W/Q_{\\mathrm{h}}$, we get $Q_{\\mathrm{h}} = W/e = (1.80 \\times 10^5 \\, \\mathrm{J}) / 0.250 = 7.20 \\times 10^5 \\, \\mathrm{J}$.\n4.  **Heat discharged ($Q_{\\mathrm{c}}$)**: Using $Q_{\\mathrm{c}} = Q_{\\mathrm{h}} - W$, we get $Q_{\\mathrm{c}} = (7.20 \\times 10^5 \\, \\mathrm{J}) - (1.80 \\times 10^5 \\, \\mathrm{J}) = 5.40 \\times 10^5 \\, \\mathrm{J}$.",
+   "facts": [
+    true,
+    false
+   ],
+   "declined": false,
+   "pages": [
+    151,
+    152,
+    717
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 3295,
+   "images": 0,
+   "retrieval_s": 4.13,
+   "answer_s": 14.04,
+   "ok": false,
+   "calculation": "efficiency = 0.250\npower_kw = 3.00\ntime_min = 1.0\ntime_s = time_min * 60.0 = 60\nwork_J = power_kw * time_s * 1000.0 = 180000\nheat_in_J = work_J / efficiency = 720000\nheat_out_J = heat_in_J - work_J = 540000"
+  },
+  {
+   "type": "figure",
+   "question": "In the book's picture of a carbon atom, what particles make up the nucleus (and how many of each), and what surrounds the nucleus?",
+   "answer": "In the book's picture of a carbon atom, the nucleus is composed of **six protons** and **six neutrons**, while the surrounding electrons form a sort of negatively charged “cloud” around the nucleus [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    186,
+    187
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7162,
+   "images": 2,
+   "retrieval_s": 3.67,
+   "answer_s": 6.05,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "The SI unit of magnetic field strength, the tesla, can be written in terms of newtons, amperes and meters. How, and how many tesla is the smaller unit called the gauss?",
+   "answer": "The SI unit for magnetic field strength $B$ is the tesla (T), defined by the equation:\n$$1 \\mathrm{~T}={\\frac{1 \\mathrm{~N}}{\\mathrm{A}\\cdot \\mathrm{m}}} \\tag{11.3}$$\nwhere N is the newton, A is the ampere, and m is the meter [S1].\n\nThe smaller unit called the gauss (G) is defined as:\n$1 \\mathrm{~G} = 10^{-4} \\mathrm{~T}$ [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    478,
+    479,
+    501,
+    544,
+    559,
+    560,
+    711,
+    712,
+    713
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9115,
+   "images": 0,
+   "retrieval_s": 4.27,
+   "answer_s": 7.31,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "A +3.0 nC charge Q starts at rest 10 cm from a +5.0 nC charge q fixed at the origin; the Coulomb repulsion accelerates Q away until it is 15 cm from q. What is the change in the potential energy of the two-charge system?",
+   "answer": "The change in potential energy is $\\Delta U_{12} = -4.49\\ \\mathrm{J}$ [S1].\n\n$\\Delta U_{12} = U_2 - U_1$ where $U_1 = 13.485\\ \\mathrm{J}$ and $U_2 = 8.99\\ \\mathrm{J}$ [S1][S3].",
+   "facts": [
+    false
+   ],
+   "declined": false,
+   "pages": [
+    280,
+    281,
+    282,
+    283,
+    284
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 6673,
+   "images": 2,
+   "retrieval_s": 2.36,
+   "answer_s": 8.21,
+   "ok": false,
+   "calculation": "q_nC = 5.0\nQ_nC = 3.0\nr1_cm = 10.0\nr2_cm = 15.0\nk = 8.99e9 = 8.99e+09\nU1_J = k * q_nC * Q_nC * 1e-9 / r1_cm = 13.485\nU2_J = k * q_nC * Q_nC * 1e-9 / r2_cm = 8.99\ndelta_U_J = U2_J - U1_J = -4.495"
+  },
+  {
+   "type": "example",
+   "question": "A series RLC circuit with R = 4.00 Ω, L = 3.00 × 10^-3 H and C = 8.00 × 10^-4 F is driven by an ac generator of frequency 200 Hz and amplitude 0.100 V. What are the impedance, the current amplitude, and the phase angle between the current and the emf?",
+   "answer": "The impedance $Z$ is $3.77\\,\\Omega$, the current amplitude $I_0$ is $0.0265\\,\\mathrm{A}$, and the phase angle $\\phi$ is $0.607\\,\\mathrm{rad}$.\n\nThe impedance is defined by Equation 15.11:\n$$Z = \\sqrt{R^2 + (X_L - X_C)^2}$$\nwhere $R$ is resistance, $X_L$ is inductive reactance, and $X_C$ is capacitive reactance.\n\nThe current amplitude is defined by Equation 15.10:\n$$I_0 = \\frac{V_0}{Z}$$\nwhere $V_0$ is the voltage amplitude.\n\nThe phase angle is defined by Equation 15.9:\n$$\\phi = \\tan^{-1}\\left(\\frac{X_L - X_C}{R}\\right)$$",
+   "facts": [
+    false,
+    false,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    643,
+    644,
+    645,
+    646,
+    647,
+    651,
+    652,
+    656,
+    657
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9869,
+   "images": 0,
+   "retrieval_s": 3.18,
+   "answer_s": 13.7,
+   "ok": false,
+   "calculation": "R = 4.00\nL = 3.00e-3 = 0.003\nC = 8.00e-4 = 0.0008\nf = 200\nV_0 = 0.100\nomega = 2 * math.pi * f = 1256.64\nX_L = omega * L = 3.76991\nX_C = 1.0 / (omega * C) = 0.994718\nI_0 = V_0 / Z = error (unknown name Z)\nphi = math.atan((X_L - X_C) / R) = 0.606552\nimpedance_Ohms = Z = error (unknown name Z)\ncurrent_amplitude_Amps = I_0 = error (unknown name I_0)\nphase_angle_radians = phi = 0.606552"
+  },
+  {
+   "type": "figure",
+   "question": "Why does cutting slots into a metal plate that swings through a magnetic field nearly eliminate the magnetic damping (eddy-current drag)?",
+   "answer": "Cutting slots into a metal plate nearly eliminates magnetic damping because adjacent current loops form in opposite directions, causing their effects to cancel [S2]. This cancellation results in negligible net magnetic drag despite an induced emf being present [S2]. Additionally, the slots limit the size of the current loops, making eddy currents less effective [S1].\n\nThe governing principle is that when a slotted metal plate enters a field, \"adjacent loops have currents in opposite directions, and their effects cancel\" [S1], leading to \"magnetic drag almost zero\" [S2].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    578,
+    579,
+    580
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7861,
+   "images": 2,
+   "retrieval_s": 2.74,
+   "answer_s": 8.31,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "Concrete blocks that cannot expand are heated from 5 °C to 38 °C. For concrete, Young's modulus is 20 × 10^9 N/m^2 and the linear expansion coefficient is 12 × 10^-6 per °C. What compressive stress F/A develops in the blocks?",
+   "answer": "The compressive stress that develops in the concrete blocks is $7.92 \\times 10^6\\,\\mathrm{N/m^2}$.\n\nThis result is derived from combining the thermal expansion equation $\\Delta L = \\alpha L_0 \\Delta T$ [S3] with the elasticity equation for stress, where stress $F/A = Y (\\Delta L / L_0)$ [S1]. Since the blocks cannot expand, the thermal expansion $\\Delta L$ is exactly counteracted by the elastic compression, leading to the formula:\n$$\\text{Stress} = Y \\alpha \\Delta T$$\n\nSubstituting the given values:\n*   $Y = 20 \\times 10^9\\,\\mathrm{N/m^2}$ [S1]\n*   $\\alpha = 12 \\times 10^{-6}\\,^\\circ\\mathrm{C}^{-1}$ (given in prompt)\n*   $\\Delta T = 38.0\\,^\\circ\\mathrm{C} - 5.0\\,^\\circ\\mathrm{C} = 33\\,\\mathrm{K}$ [S4]\n\nThe calculation yields:\n$$\\text{stress} = (20 \\times 10^9\\,\\mathrm{N/m^2}) \\times (12 \\times 10^{-6}\\,^\\circ\\mathrm{C}^{-1}) \\times (33\\,\\mathrm{K}) = 7.92 \\times 10^6\\,\\mathrm{N/m^2}$$\n\nThis value is below the ultimate compressive strength of concrete ($20 \\times 10^6\\,\\mathrm{N/m^2}$) [S1], so the blocks are unlikely to break, though they may chip due to lower shear strength.",
+   "facts": [
+    false
+   ],
+   "declined": false,
+   "pages": [
+    22,
+    23,
+    24,
+    27,
+    28,
+    60
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9536,
+   "images": 0,
+   "retrieval_s": 3.52,
+   "answer_s": 13.36,
+   "ok": false,
+   "calculation": "T_initial_C = 5.0\nT_final_C = 38.0\nalpha_concrete_per_C = 12e-6 = 1.2e-05\nY_concrete_N_m2 = 20e9 = 2e+10\ndelta_T_K = T_final_C - T_initial_C = 33\nstress_Pa = Y_concrete_N_m2 * alpha_concrete_per_C * delta_T_K = 7.92e+06"
+  },
+  {
+   "type": "example",
+   "question": "A 0.250 kg quantity of 20.0 °C water is poured into a 0.500 kg aluminum pan at 150 °C on an insulated pad (specific heats: aluminum 900 J/kg·°C, water 4186 J/kg·°C; ignore losses and boiling). What is the final equilibrium temperature?",
+   "answer": "The final equilibrium temperature is **59.1 °C**.\n\nThis result is derived from the principle that heat lost by the pan equals heat gained by the water, expressed as:\n$$Q_{\\text{pan}} + Q_{\\text{water}} = 0$$\nUsing the equation $Q = mc\\Delta T$, where $m$ is mass, $c$ is specific heat, and $\\Delta T$ is the temperature change, the calculation yields:\n$$T_{\\text{final}} = \\frac{m_{\\text{pan}} c_{\\text{Al}} T_{\\text{pan, initial}} + m_{\\text{water}} c_{\\text{water}} T_{\\text{water, initial}}}{m_{\\text{pan}} c_{\\text{Al}} + m_{\\text{water}} c_{\\text{water}}}$$\nSubstituting the given values ($m_{\\text{pan}} = 0.500\\,\\mathrm{kg}$, $c_{\\text{Al}} = 900\\,\\mathrm{J/kg\\cdot^\\circ C}$, $T_{\\text{pan, initial}} = 150.0\\,^\\circ\\mathrm{C}$, $m_{\\text{water}} = 0.250\\,\\mathrm{kg}$, $c_{\\text{water}} = 4186\\,\\mathrm{J/kg\\cdot^\\circ C}$, $T_{\\text{water, initial}} = 20.0\\,^\\circ\\mathrm{C}$):\n$$T_{\\text{final}} = \\frac{(0.500)(900)(150.0) + (0.250)(4186)(20.0)}{(0.500)(900) + (0.250)(4186)} = 59.1\\,^\\circ\\mathrm{C}$$\nThe final temperature is closer to the initial water temperature because water has a much greater specific heat capacity than aluminum [S3].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    31,
+    32,
+    34,
+    35,
+    41,
+    96
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 11689,
+   "images": 0,
+   "retrieval_s": 3.27,
+   "answer_s": 16.02,
+   "ok": true,
+   "calculation": "m_water_kg = 0.250\nT_water_initial_C = 20.0\nc_water_J_kg_C = 4186\nm_pan_kg = 0.500\nT_pan_initial_C = 150.0\nc_al_J_kg_C = 900\nT_final_C = (m_pan_kg * c_al_J_kg_C * T_pan_initial_C + m_water_kg * c_water_J_kg_C * T_water_initial_C) / (m_pan_kg * c_al_J_kg_C + m_water_kg * c_water_J_kg_C) = 59.0912"
+  },
+  {
+   "type": "figure",
+   "question": "At a recycling center, trash is dumped down a ramp over a powerful magnet. Which materials get slowed down and why, and does this work only for ferromagnetic metals?",
+   "answer": "Metals are slowed down due to magnetic drag caused by eddy currents induced in the conductors as they move through the magnetic field [S1]. This process works for all metals, not just ferromagnetic ones [S1].\n\nThe governing equation for the total magnetic field in a material is:\n$${\\vec{\\mathbf{B}}}={\\vec{\\mathbf{B}}}_{0}+ \\chi{\\vec{\\mathbf{B}}}_{0}= (1 + \\chi){\\vec{\\mathbf{B}}}_{0}. \\tag{12.36}$$\n\nWhere:\n- $\\vec{\\mathbf{B}}$ is the total magnetic field in the material.\n- $\\vec{\\mathbf{B}}_{0}$ is the applied magnetic field.\n- $\\chi$ is the dimensionless magnetic susceptibility [S4].\n\nFor ferromagnetic materials, the value of $\\chi$ is usually on the order of $10^{3}$ to $10^{4}$ [S5], which results in a much larger increase in the magnetic field compared to paramagnetic or diamagnetic materials. However, the magnetic damping effect used for separating metals from trash relies on eddy currents, which occur in all conductors, regardless of their magnetic properties [S1].\n\nIn summary:\n- **Materials slowed down:** Metals (conductors) due to induced eddy currents and the resulting magnetic drag [S1].\n- **Why they are slowed:** The magnetic field induces eddy currents in the moving conductors, which create a drag force proportional to speed [S1].\n- **Works only for ferromagnetic metals?** No, it works for all metals because eddy currents can be induced in any conductor [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    475,
+    539,
+    540,
+    541,
+    579,
+    580
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8269,
+   "images": 2,
+   "retrieval_s": 4.73,
+   "answer_s": 13.52,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "A refrigerator and a heat pump are both engines run in reverse. What does the refrigerator focus on, what does the heat pump focus on, and what does the device do with heats Qc and Qh and with the work W?",
+   "answer": "A refrigerator focuses on removing heat from the cold reservoir [S1], while a heat pump focuses on dumping heat to the hot reservoir [S2]. The device absorbs heat $Q_{c}$ from the cold reservoir at Kelvin temperature $T_{c}$ and discards heat $Q_{h}$ to the hot reservoir at Kelvin temperature $T_{h}$, while work $W$ is done on the engine's working substance [S1][S5].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    150,
+    152,
+    171,
+    172
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7068,
+   "images": 1,
+   "retrieval_s": 3.51,
+   "answer_s": 4.06,
+   "ok": true
+  },
+  {
+   "type": "figure",
+   "question": "On a pV diagram of a quasi-static process, how is the work done by a gas represented graphically, and what is its sign for expansion versus compression?",
+   "answer": "On a pV diagram, the work done by a gas during a quasi-static process is represented graphically as the area under the curve [S1]. For an expansion ($V_2 > V_1$), the work done by the gas is positive [S1][S3]; for a compression, it is negative [S1].\n\nThe governing equation for work in a quasi-static process is:\n$$W = \\int_{V_1}^{V_2} p\\,dV$$\nwhere $p$ is pressure and $V$ is volume [S1][S3].",
+   "facts": [
+    true,
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    119,
+    120,
+    133,
+    134,
+    135,
+    157,
+    158
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8418,
+   "images": 2,
+   "retrieval_s": 3.45,
+   "answer_s": 6.03,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "A square coil with N = 200 turns and side length 0.25 m has a total resistance of 5.0 Ω. A uniform magnetic field perpendicular to the coil changes at the rate dB/dt = 0.040 T/s. What are the induced emf magnitude and the induced current?",
+   "answer": "The induced emf magnitude is $0.500\\,\\mathrm{V}$ and the induced current magnitude is $0.100\\,\\mathrm{A}$.\n\nAccording to Faraday's Law, the magnitude of the induced emf $\\varepsilon$ is given by:\n$$|\\varepsilon| = N \\left| \\frac{d\\Phi_m}{dt} \\right|$$\nwhere $N$ is the number of turns and $\\frac{d\\Phi_m}{dt}$ is the rate of change of magnetic flux. Since the magnetic field $B$ is uniform and perpendicular to the area $A$, the flux is $\\Phi_m = BA$. The rate of change of flux is:\n$$\\left| \\frac{d\\Phi_m}{dt} \\right| = A \\left| \\frac{dB}{dt} \\right|$$\nSubstituting the given values ($N=200$, $A = (0.25\\,\\mathrm{m})^2 = 0.0625\\,\\mathrm{m}^2$, and $\\left|\\frac{dB}{dt}\\right| = 0.040\\,\\mathrm{T/s}$):\n$$|\\varepsilon| = 200 \\times 0.040\\,\\mathrm{T/s} \\times 0.0625\\,\\mathrm{m}^2 = 0.500\\,\\mathrm{V}$$\n\nThe magnitude of the induced current $I$ is found using Ohm's Law:\n$$I = \\frac{\\varepsilon}{R}$$\nwhere $R = 5.0\\,\\Omega$. Substituting the calculated emf:\n$$I = \\frac{0.500\\,\\mathrm{V}}{5.0\\,\\Omega} = 0.100\\,\\mathrm{A}$$\n\n[S1]",
+   "facts": [
+    false,
+    false
+   ],
+   "declined": false,
+   "pages": [
+    560,
+    561,
+    562,
+    564,
+    565,
+    566,
+    609,
+    610
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 10763,
+   "images": 0,
+   "retrieval_s": 3.16,
+   "answer_s": 14.12,
+   "ok": false,
+   "calculation": "l_m = 0.25\nN_turns = 200\nR_ohm = 5.0\ndB_dt_T_s = 0.040\narea_m2 = l_m ** 2 = 0.0625\nemf_V = N_turns * abs(dB_dt_T_s) * area_m2 = 0.5\ncurrent_A = emf_V / R_ohm = 0.1"
+  },
+  {
+   "type": "equation",
+   "question": "Two long straight parallel wires separated by distance r carry currents I1 and I2. What is the magnetic force per unit length between them, and is it attractive or repulsive when the currents flow in the same direction?",
+   "answer": "The magnetic force per unit length $F/l$ between two long straight parallel wires carrying currents $I_1$ and $I_2$ separated by a distance $r$ is given by:\n\n$$\\frac{F}{l}=\\frac{\\mu_{0}I_{1}I_{2}}{2 \\pi r}. \\tag{12.11}$$\n\nThe force is **attractive** if the currents are in the same direction [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    521,
+    522,
+    523,
+    544,
+    545
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9479,
+   "images": 1,
+   "retrieval_s": 4.27,
+   "answer_s": 7.17,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "A battery with emf 12.00 V drives a 0.500 Ω load. After the battery ages, its internal resistance has risen to 0.500 Ω. What are then the current, the terminal voltage and the power dissipated in the load?",
+   "answer": "Based on the provided sources, here are the calculated values for a battery with an emf of $12.00\\,\\mathrm{V}$, internal resistance of $0.500\\,\\Omega$, and a load resistance of $0.500\\,\\Omega$:\n\n*   **Current:** $I = \\frac{\\varepsilon}{r+R} = \\frac{12.00\\,\\mathrm{V}}{0.500\\,\\Omega + 0.500\\,\\Omega} = 12.0\\,\\mathrm{A}$ [S2]\n*   **Terminal Voltage:** $V_{\\text{terminal}} = \\varepsilon - Ir = 12.00\\,\\mathrm{V} - (12.0\\,\\mathrm{A})(0.500\\,\\Omega) = 6.00\\,\\mathrm{V}$ [S3]\n*   **Power Dissipated:** $P = I^{2}R = (12.0\\,\\mathrm{A})^{2}(0.500\\,\\Omega) = 72.0\\,\\mathrm{W}$ [S1]",
+   "facts": [
+    true,
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    421,
+    422,
+    423,
+    424,
+    425
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9732,
+   "images": 1,
+   "retrieval_s": 3.77,
+   "answer_s": 10.63,
+   "ok": true,
+   "calculation": "emf_V = 12.00\ninternal_resistance_Ohm = 0.500\nload_resistance_Ohm = 0.500\ncurrent_A = emf_V / (internal_resistance_Ohm + load_resistance_Ohm) = 12\nterminal_voltage_V = emf_V - current_A * internal_resistance_Ohm = 6\npower_dissipated_W = current_A**2 * load_resistance_Ohm = 72"
+  },
+  {
+   "type": "equation",
+   "question": "What is the electric field of an infinite plane carrying uniform surface charge density sigma_0, and how does the field magnitude depend on the distance from the plane?",
+   "answer": "The electric field at a point $P$ at height $z$ from a uniformly charged plane in the $xy$-plane is given by:\n\n$$\\vec{E} = \\frac{\\sigma_0}{2\\varepsilon_0}\\hat{\\mathbf{n}}$$\n\nwhere $\\sigma_0$ is the surface charge density, $\\varepsilon_0$ is the vacuum permittivity, and $\\hat{\\mathbf{n}}$ is the unit vector normal to the plane. The direction of the field depends on the sign of the charge and the side of the plane where point $P$ is located: above the plane, $\\hat{\\mathbf{n}} = +\\hat{\\mathbf{z}}$, while below the plane, $\\hat{\\mathbf{n}} = -\\hat{\\mathbf{z}}$ [S2].\n\nThe magnitude of the electric field does not depend on the distance from the plane; this is an effect of the assumption that the plane is infinite [S4].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    209,
+    210,
+    256,
+    257,
+    258
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 8131,
+   "images": 1,
+   "retrieval_s": 2.88,
+   "answer_s": 6.37,
+   "ok": true
+  },
+  {
+   "type": "figure",
+   "question": "How is the direction of conventional current defined relative to the electric field, and in which direction do the electrons actually move in a metal carrying that current?",
+   "answer": "Conventional current is defined to move in the direction of the electrical field [S1]. In a metal carrying this current, electrons (negative charges) move in the direction opposite to the electrical field [S1][S3].\n\nThe governing equation for average electrical current is:\n$I_{\\text{ave}} = \\frac{\\Delta Q}{\\Delta t}$ [S5], where $\\Delta Q$ is the amount of charge passing through an area in time $\\Delta t$.",
+   "facts": [
+    false,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    377,
+    378,
+    379,
+    408,
+    409
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7914,
+   "images": 2,
+   "retrieval_s": 3.04,
+   "answer_s": 4.62,
+   "ok": false
+  },
+  {
+   "type": "example",
+   "question": "A uniform electric field of magnitude 10 N/C is directed parallel to the yz-plane at 30° above the xy-plane. What is the electric flux through a flat surface of area 6.0 m^2 lying in the xz-plane, with its unit normal pointing in the +y direction (so the angle between field and normal is 30°)?",
+   "answer": "The electric flux $\\Phi$ through the surface is calculated using the formula:\n\n$$\\Phi = \\int_{S} \\vec{E} \\cdot \\hat{n} \\, dA$$ [S1]\n\nFor a uniform electric field and a flat surface, this simplifies to:\n\n$$\\Phi = E A \\cos\\theta$$\n\nwhere $E$ is the magnitude of the electric field ($10\\,\\mathrm{N/C}$), $A$ is the area ($6.0\\,\\mathrm{m^2}$), and $\\theta$ is the angle between the electric field vector $\\vec{E}$ and the unit normal vector $\\hat{n}$ ($30^\\circ$).\n\nSubstituting the values:\n\n$$\\Phi = 10.0 \\times 6.0 \\times \\cos(30^\\circ) = 52.0\\,\\mathrm{N{\\cdot}m^2/C}$$",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    236,
+    237,
+    238,
+    239,
+    240,
+    257,
+    258
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8449,
+   "images": 2,
+   "retrieval_s": 3.65,
+   "answer_s": 8.49,
+   "ok": true,
+   "calculation": "angle_degrees = 30.0\nangle_radians = radians(angle_degrees) = 0.523599\nE_magnitude = 10.0\narea_m2 = 6.0\nflux_Nm2_C = E_magnitude * area_m2 * cos(angle_radians) = 51.9615"
+  },
+  {
+   "type": "equation",
+   "question": "A battery has emf ε and internal resistance r and delivers current I to an external circuit. What is its terminal voltage?",
+   "answer": "The terminal voltage of the battery is equal to $\\varepsilon - Ir$ [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    421,
+    422,
+    423,
+    424,
+    446,
+    447,
+    448
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9753,
+   "images": 1,
+   "retrieval_s": 3.54,
+   "answer_s": 3.57,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "An ac generator with an emf amplitude of 10 V at 60 Hz is connected in turn to a 10 μF capacitor and to a 15 mH inductor. What are the reactance and peak current in each case?",
+   "answer": "For the **capacitor**:\nThe capacitive reactance is $X_C = \\frac{1}{\\omega C} = 265\\,\\Omega$ [S5].\nThe peak current is $I_0 = \\frac{V_0}{X_C} = 0.0377\\,\\mathrm{A}$ [S4][S5].\n\nFor the **inductor**:\nThe inductive reactance is $X_L = \\omega L = 5.65\\,\\Omega$ [S3].\nThe peak current is $I_0 = \\frac{V_0}{X_L} = 1.77\\,\\mathrm{A}$ [S4][S3].",
+   "facts": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    639,
+    640,
+    641,
+    642,
+    643,
+    647
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 9215,
+   "images": 0,
+   "retrieval_s": 2.48,
+   "answer_s": 12.37,
+   "ok": false,
+   "calculation": "f = 60.0\nV0 = 10.0\nC = 10e-6 = 1e-05\nL = 15e-3 = 0.015\nomega = 2 * math.pi * f = 376.991\nXc_capacitor = 1 / (omega * C) = 265.258\nI0_capacitor = V0 / Xc_capacitor = 0.0376991\nXl_inductor = omega * L = 5.65487\nI0_inductor = V0 / Xl_inductor = 1.76839\nomega_rad_s = omega = 376.991\nXc_capacitor_ohm = Xc_capacitor = 265.258\nI0_capacitor_A = I0_capacitor = 0.0376991\nXl_inductor_ohm = Xl_inductor = 5.65487\nI0_inductor_A = I0_inductor = 1.76839"
+  },
+  {
+   "type": "figure",
+   "question": "In Faraday's experiments with a bar magnet and a coil, what emf is induced when the magnet and coil are at rest relative to each other, and how does the emf depend on how fast the magnet moves?",
+   "answer": "When the magnet and coil are at rest relative to each other, the induced emf is zero [S1][S2]. The emf depends on the speed of the magnet's motion; the greater the speed, the greater the magnitude of the emf [S1][S2]. This relationship can be expressed using Faraday’s Law:\n\n$$\\varepsilon = -\\frac{d\\Phi_{\\mathrm{m}}}{dt} \\tag{13.1}$$\n\nwhere $\\varepsilon$ is the induced emf and $\\Phi_{\\mathrm{m}}$ is the magnetic flux [S4].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    558,
+    559,
+    572,
+    573,
+    582,
+    583
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9612,
+   "images": 1,
+   "retrieval_s": 3.28,
+   "answer_s": 7.56,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "For an electromagnetic wave striking a surface at normal incidence, how does the radiation pressure on a perfect reflector compare with that on a perfect absorber in terms of the wave's energy density u, and which experimenters confirmed radiation pressure in 1903?",
+   "answer": "For a perfect reflector, the radiation pressure is twice that of a perfect absorber ($p_{\\text{rad}} = 2u$). The experimenters who confirmed radiation pressure in 1903 were Nichols and Hull [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    683,
+    684,
+    687,
+    688,
+    689,
+    699,
+    700
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 10038,
+   "images": 0,
+   "retrieval_s": 3.38,
+   "answer_s": 5.65,
+   "ok": true
+  },
+  {
+   "type": "figure",
+   "question": "In the phase diagram of water, what are the temperature and pressure of the critical point, and what is the substance called above it?",
+   "answer": "In the phase diagram of water, the critical point has a temperature of $374\\,\\mathrm{^\\circ C}$ and a pressure of $218$ atm [S1][S2]. Above this point, the substance is called a **supercritical fluid** [S1][S3].",
+   "facts": [
+    true,
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    36,
+    60,
+    85
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7867,
+   "images": 1,
+   "retrieval_s": 4.06,
+   "answer_s": 6.38,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "Two long parallel wires each carry 5.0 mA in the same direction (out of the page). One is at (0, 3.0 cm) and the other at (4.0 cm, 0). What is the magnitude of the magnetic force per unit length between them, and is it attractive or repulsive?",
+   "answer": "The magnitude of the magnetic force per unit length between them is $1.0 \\times 10^{-10} \\text{ N/m}$, and it is attractive [S2][S3].\n\nThe governing equation for the force per unit length is:\n$$\\frac{F}{l} = \\frac{\\mu_0 I_1 I_2}{2 \\pi r} \\tag{12.11}$$\nwhere $\\mu_0$ is the permeability of free space, $I_1$ and $I_2$ are the currents in the wires, and $r$ is the distance between them [S2][S3].\n\nThe force is attractive because the currents are in the same direction [S2][S3].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    521,
+    522,
+    523,
+    544,
+    545
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9479,
+   "images": 1,
+   "retrieval_s": 2.45,
+   "answer_s": 8.34,
+   "ok": true,
+   "calculation": "mu_0 = 4 * pi * 1e-7 = 1.25664e-06\nI1 = 5.0e-3 = 0.005\nI2 = 5.0e-3 = 0.005\nx1 = 0.0\ny1 = 3.0e-2 = 0.03\nx2 = 4.0e-2 = 0.04\ny2 = 0.0\nr = hypot(x2 - x1, y2 - y1) = 0.05\nF_over_l = mu_0 * I1 * I2 / (2 * pi * r) = 1e-10"
+  },
+  {
+   "type": "figure",
+   "question": "In the phasor diagram of a series RLC circuit, how do the phases of the voltage across the resistor, the capacitor and the inductor compare with the current phasor?",
+   "answer": "In the phasor diagram for an RLC series circuit, the phase relationships relative to the current phasor $i(t)$ are as follows [S1]:\n\n- The voltage across the resistor, $v_R(t)$, is in phase with the current; its phasor points in the same direction as the $i(t)$ phasor.\n- The voltage across the capacitor, $v_C(t)$, lags the current by $\\pi/2$ rad.\n- The voltage across the inductor, $v_L(t)$, leads the current by $\\pi/2$ rad [S1].\n\nThese relationships are summarized in the phasor diagram shown in Figure 15.12 [S1], where the resultant voltage phasor is the vector sum of the individual voltage phasors and is directed at an angle $\\phi$ with respect to the current phasor, given by:\n$$\\phi = \\tan^{- 1}{\\frac{X_{L}- X_{C}}{R}}. \\tag{15.9}$$",
+   "facts": [
+    true,
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    639,
+    640,
+    643,
+    644,
+    645,
+    646,
+    647
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8226,
+   "images": 1,
+   "retrieval_s": 3.09,
+   "answer_s": 6.48,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "How can a conductor be fixed at zero volts, and why is doing this to the metal case of an electrical appliance a useful safety measure?",
+   "answer": "A conductor can be fixed at zero volts by connecting it to the earth with a good conductor, a process called **grounding** [S1]. Grounding the metal case of an electrical appliance ensures that it is at zero volts relative to Earth [S1]. This is a useful safety measure because if worn insulation on the live/hot wire allows it to contact the case, the ground connection forces the circuit breaker to trip, forcing repair of the appliance and preventing severe shock [S2][S4].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    311,
+    312,
+    459,
+    460,
+    461,
+    605,
+    606
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9404,
+   "images": 0,
+   "retrieval_s": 2.75,
+   "answer_s": 6.32,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "Use Ampère's law to evaluate the line integral of B around a closed loop through which currents of 7 A and 5 A pass downward and a current of 3 A passes upward (taking downward as the positive direction given by the right-hand rule). What is the value of the integral?",
+   "answer": "The value of the integral is $1.1 \\times 10^{-5} \\, \\mathrm{T \\cdot m}$ [S5].\n\nAccording to Ampère's law, $\\oint \\mathbf{\\bar{B}} \\cdot d\\mathbf{\\bar{l}} = \\mu_0 I$ [S3], where $I$ is the net current passing through the enclosed loop. The problem states that currents of $7 \\, \\mathrm{A}$ and $5 \\, \\mathrm{A}$ pass downward (positive direction) and a current of $3 \\, \\mathrm{A}$ passes upward (negative direction). Thus, the net current is:\n$$I = 7.0 \\, \\mathrm{A} + 5.0 \\, \\mathrm{A} - 3.0 \\, \\mathrm{A} = 9.0 \\, \\mathrm{A}$$\n\nUsing $\\mu_0 = 4\\pi \\times 10^{-7} \\, \\mathrm{T \\cdot m/A}$, the integral evaluates to:\n$$\\oint \\mathbf{\\bar{B}} \\cdot d\\mathbf{\\bar{l}} = (4\\pi \\times 10^{-7} \\, \\mathrm{T \\cdot m/A})(9.0 \\, \\mathrm{A}) = 1.13097 \\times 10^{-5} \\, \\mathrm{T \\cdot m}$$\n\nRounded to three significant figures, the value is $1.13 \\times 10^{-5} \\, \\mathrm{T \\cdot m}$ [S5].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    527,
+    528,
+    531,
+    532,
+    533,
+    534
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8162,
+   "images": 2,
+   "retrieval_s": 3.08,
+   "answer_s": 13.62,
+   "ok": true,
+   "calculation": "current_downward_1_A = 7.0\ncurrent_downward_2_A = 5.0\ncurrent_upward_A = -3.0 = -3\nnet_current_A = current_downward_1_A + current_downward_2_A + current_upward_A = 9\nmu_0 = 4 * pi * 1e-7 = 1.25664e-06\nintegral_value_T_m = mu_0 * net_current_A = 1.13097e-05"
+  },
+  {
+   "type": "figure",
+   "question": "What distinguishes a step-up transformer in terms of its windings, and how low can the power losses of a good transformer be?",
+   "answer": "A step-up transformer is distinguished by having more turns in the secondary winding than in the primary winding ($N_{\\mathrm{S}} > N_{\\mathrm{P}}$) [S1][S2]. A good transformer can have losses as low as 1% of the transmitted power [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    657,
+    658,
+    659,
+    660,
+    661
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9411,
+   "images": 1,
+   "retrieval_s": 3.64,
+   "answer_s": 4.81,
+   "ok": true
+  },
+  {
+   "type": "figure",
+   "question": "In the book's sign convention for the first law of thermodynamics, what is the sign of W when work is done by the system and when work is done on the system?",
+   "answer": "When work is done **by** the system, $W$ is **positive**. When work is done **on** the system, $W$ is **negative** [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    122,
+    123,
+    124,
+    150
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 8182,
+   "images": 0,
+   "retrieval_s": 2.57,
+   "answer_s": 4.62,
+   "ok": true
+  },
+  {
+   "type": "figure",
+   "question": "Why do the walls of a typical American house have a gap of about how many centimeters, and why does a double-pane window use a much smaller gap of about how many centimeters?",
+   "answer": "The gap in the walls is about 9 cm [S1]. The smaller gap in a double-pane window is about 1 cm [S1]. The larger wall gap allows convection to work effectively, while the small window gap prevents convection and takes advantage of air's low conductivity to reduce heat loss [S1].",
+   "facts": [
+    true,
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    51,
+    52
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 1971,
+   "images": 0,
+   "retrieval_s": 2.4,
+   "answer_s": 2.27,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "When an initially uncharged capacitor C is charged through a resistor R by a battery of emf ε, the charge is q(t) = Cε(1 − e^(−t/RC)). What fraction of the maximum charge has accumulated after one time constant τ = RC?",
+   "answer": "After one time constant $\\tau = RC$, the fraction of the maximum charge that has accumulated is $0.632$. This is derived from the equation for the charge on a charging capacitor:\n\n$$q (t) = C \\varepsilon \\left(1 - e^{-{\\frac{t}{R C}}}\\right) = Q \\left(1 - e^{-{\\frac{t}{\\tau}}}\\right) . \\tag{10.8}$$\n\nAt time $t = \\tau$, the charge is equal to $1 - e^{-1} = 1 - 0.368 = 0.632$ of the maximum charge $Q = C\\varepsilon$ [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    453,
+    454,
+    455,
+    672,
+    673
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9635,
+   "images": 2,
+   "retrieval_s": 1.89,
+   "answer_s": 7.8,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "A tungsten filament has a resistance of 0.350 Ω at 20 °C. Given tungsten's temperature coefficient of resistivity of 4.5 × 10^-3 per °C, what is its resistance when heated to 2850 °C?",
+   "answer": "The resistance of the tungsten filament at $2850\\,^{\\circ}\\mathrm{C}$ is $4.81\\,\\Omega$.\n\nThe governing equation is:\n$$R = R_0(1 + \\alpha\\Delta T)$$\nwhere:\n*   $R$ is the resistance after the temperature change ($4.81\\,\\Omega$),\n*   $R_0$ is the original resistance ($0.350\\,\\Omega$),\n*   $\\alpha$ is the temperature coefficient of resistivity for tungsten ($4.5 \\times 10^{-3}\\,^{\\circ}\\mathrm{C}^{-1}$ or $0.0045$),\n*   $\\Delta T$ is the change in temperature ($2830\\,^{\\circ}\\mathrm{C}$).\n\nCalculation:\n$$R = 0.350\\,\\Omega \\times (1 + 0.0045 \\times 2830) = 4.80725\\,\\Omega \\approx 4.81\\,\\Omega$$ [S1][S2]",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    385,
+    386,
+    390,
+    391,
+    394,
+    395,
+    409
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9484,
+   "images": 0,
+   "retrieval_s": 3.93,
+   "answer_s": 11.04,
+   "ok": true,
+   "calculation": "R_0 = 0.350\nalpha = 4.5e-3 = 0.0045\nT_initial = 20.0\nT_final = 2850.0\ndelta_T = T_final - T_initial = 2830\nR_final = R_0 * (1 + alpha * delta_T) = 4.80725"
+  },
+  {
+   "type": "equation",
+   "question": "According to the kinetic theory chapter's key equations, what is the root-mean-square speed of gas molecules in terms of the universal gas constant R, the temperature T and the molar mass M?",
+   "answer": "The root-mean-square speed $v_{\\mathrm{rms}}$ is given by:\n\n$$v_{\\mathrm{rms}}={\\sqrt{\\frac{3 R T}{M}}} \\tag{2.9}$$\n\nwhere:\n*   $R$ is the universal gas constant,\n*   $T$ is the temperature in Kelvin,\n*   $M$ is the molar mass in kg/mol [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    88,
+    89,
+    95,
+    105,
+    106
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 9700,
+   "images": 0,
+   "retrieval_s": 3.47,
+   "answer_s": 4.55,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "A truck battery moves 720 C of charge in 4.00 s while starting an engine. What is the average current, and how long does it take for 1.00 C of charge to flow at that current?",
+   "answer": "The average current is **180 A**. It takes **5.56 ms** for 1.00 C of charge to flow at this current.\n\nThe governing equation for average current is:\n$$I_{\\mathrm{ave}}={\\frac{\\Delta Q}{\\Delta t}} \\tag{9.1}$$\nwhere $I_{\\mathrm{ave}}$ is the average electrical current, $\\Delta Q$ is the amount of net charge passing through a given cross-sectional area, and $\\Delta t$ is the time interval [S4].\n\n**Calculation:**\n*   **Average Current ($I_{\\mathrm{ave}}$):**\n    $$I_{\\mathrm{ave}} = \\frac{\\Delta Q}{\\Delta t} = \\frac{720\\,\\mathrm{C}}{4.00\\,\\mathrm{s}} = 180\\,\\mathrm{A}$$\n*   **Time for 1.00 C ($\\Delta t$):**\n    Rearranging the equation to solve for time: $\\Delta t = \\frac{\\Delta Q}{I_{\\mathrm{ave}}}$.\n    $$\\Delta t = \\frac{1.00\\,\\mathrm{C}}{180\\,\\mathrm{A}} \\approx 0.00556\\,\\mathrm{s} = 5.56\\,\\mathrm{ms}$$",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    288,
+    289,
+    374,
+    375,
+    376,
+    408,
+    409
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 10021,
+   "images": 0,
+   "retrieval_s": 3.98,
+   "answer_s": 9.81,
+   "ok": true,
+   "calculation": "average_current_A = 720 / 4.00 = 180\ntime_s_for_1C = 1.00 / average_current_A = 0.00555556"
+  },
+  {
+   "type": "concept",
+   "question": "According to the book's discussion of electric shock, what is the threshold of sensation for current through the body, what current is the maximum allowed by many safety rules, and above what current may death occur?",
+   "answer": "The threshold of sensation is **1 mA** [S1]. Many safety rules take **5 mA** as the maximum allowed shock [S1]. Death may occur if a current above **300 mA** passes through the heart [S2].",
+   "facts": [
+    true,
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    374,
+    375,
+    458,
+    459,
+    460,
+    461
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9608,
+   "images": 0,
+   "retrieval_s": 3.66,
+   "answer_s": 3.44,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "Calculate the drift velocity of electrons in a 12-gauge copper wire (diameter 2.053 mm) carrying 20.0 A, assuming one free electron per copper atom. Copper has density 8.80 × 10^3 kg/m^3 and atomic mass 63.54 g/mol.",
+   "answer": "The drift velocity is calculated using the equation $I = nqAv_{d}$ [S1][S4]. Rearranging to solve for drift velocity gives:\n\n$$v_{\\mathrm{d}}={\\frac{I}{n q A}} \\tag{9.4}$$\n\nwhere $v_d$ is the drift velocity, $n$ is the free charge density, $A$ is the cross-sectional area of the wire, and $I$ is the current through the wire [S4].\n\nUsing the provided values:\n- Current $I = 20.0\\,\\mathrm{A}$\n- Charge of electron $q = 1.60 \\times 10^{-19}\\,\\mathrm{C}$\n- Cross-sectional area $A = 3.31 \\times 10^{-6}\\,\\mathrm{m^2}$ (calculated from diameter $d = 2.053\\,\\mathrm{mm}$)\n- Free electron density $n = 8.34 \\times 10^{22}\\,\\mathrm{m^{-3}}$ (derived from copper density and atomic mass)\n\nThe drift velocity is:\n\n$$v_{\\mathrm{d}} = \\frac{20.0}{(8.34 \\times 10^{22})(1.60 \\times 10^{-19})(3.31 \\times 10^{-6})} = 453\\,\\mathrm{m/s}$$\n\n**Answer:** $453\\,\\mathrm{m/s}$",
+   "facts": [
+    false,
+    false
+   ],
+   "declined": false,
+   "pages": [
+    379,
+    380,
+    381,
+    382,
+    388,
+    389
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9814,
+   "images": 1,
+   "retrieval_s": 4.2,
+   "answer_s": 13.48,
+   "ok": false,
+   "calculation": "diameter_m = 2.053e-3 = 0.002053\ncurrent_A = 20.0\ndensity_kg_m3 = 8.80e3 = 8800\natomic_mass_g_mol = 63.54\navogadro_num = 6.02e23 = 6.02e+23\ncharge_electron_C = 1.60e-19 = 1.6e-19\nradius_m = diameter_m / 2 = 0.0010265\narea_m2 = pi * radius_m**2 = 3.3103e-06\nmoles_per_m3 = density_kg_m3 / atomic_mass_g_mol * 1e-3 = 0.138495\nn = moles_per_m3 * avogadro_num = 8.33743e+22\ndrift_velocity_m_s = current_A / (n * charge_electron_C * area_m2) = 452.908"
+  },
+  {
+   "type": "example",
+   "question": "Comet Halley was about 9.0 × 10^10 m from the Sun, whose average power output is 3.8 × 10^26 W. Assuming the comet reflects all the light, what is the radiation pressure on it, and what radiation force acts on a 10-kg chunk with cross-sectional area 4.0 × 10^-2 m^2?",
+   "answer": "The radiation pressure on Comet Halley is $2.49 \\times 10^{-5}\\,\\mathrm{Pa}$. The radiation force on the 10-kg chunk is $9.96 \\times 10^{-7}\\,\\mathrm{N}$.\n\nFor a perfect reflector, the radiation pressure is given by [S2]:\n$$p = \\langle p_{\\text{rad}}\\rangle = \\begin{cases}I/c & \\text{Perfect absorber}\\\\ 2I/c & \\text{Perfect reflector}. \\end{cases} \\tag{16.36}$$\n\nThe intensity $I$ is the average solar power per unit area, calculated as [S1]:\n$$I = \\frac{\\text{Power}}{4\\pi r^2}$$\n\nThe radiation force $F_{\\text{rad}}$ on the chunk is:\n$$F_{\\text{rad}} = p \\cdot A = \\frac{2I}{c} \\cdot A$$\n\nSubstituting the given values ($r = 9.0 \\times 10^{10}\\,\\mathrm{m}$, $P = 3.8 \\times 10^{26}\\,\\mathrm{W}$, $A = 4.0 \\times 10^{-2}\\,\\mathrm{m^2}$, $c = 3.0 \\times 10^8\\,\\mathrm{m/s}$):\n1.  **Intensity**: $I = \\frac{3.8 \\times 10^{26}}{4\\pi (9.0 \\times 10^{10})^2} = 3733.26\\,\\mathrm{W/m^2}$\n2.  **Pressure**: $p = \\frac{2 \\times 3733.26}{3.0 \\times 10^8} = 2.48884 \\times 10^{-5}\\,\\mathrm{Pa}$ (rounded to $2.49 \\times 10^{-5}\\,\\mathrm{Pa}$)\n3.  **Force**: $F_{\\text{rad}} = (2.48884 \\times 10^{-5}) \\times (4.0 \\times 10^{-2}) = 9.95537 \\times 10^{-7}\\,\\mathrm{N}$ (rounded to $9.96 \\times 10^{-7}\\,\\mathrm{N}$)",
+   "facts": [
+    false,
+    false
+   ],
+   "declined": false,
+   "pages": [
+    685,
+    686,
+    687,
+    688,
+    689,
+    690,
+    691,
+    692
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9339,
+   "images": 0,
+   "retrieval_s": 4.14,
+   "answer_s": 15.35,
+   "ok": false,
+   "calculation": "distance_m = 9.0e10 = 9e+10\npower_W = 3.8e26 = 3.8e+26\nmass_kg = 10.0\narea_m2 = 4.0e-2 = 0.04\nc = 3.0e8 = 3e+08\nintensity_W_m2 = power_W / (4 * pi * distance_m**2) = 3733.26\npressure_reflector_Pa = 2 * intensity_W_m2 / c = 2.48884e-05\nforce_rad_N = pressure_reflector_Pa * area_m2 = 9.95537e-07"
+  },
+  {
+   "type": "equation",
+   "question": "In an electromagnetic plane wave, how are the speed of light c and the magnitudes of the electric field E and magnetic field B related, and what does this imply about the strength of B compared with E?",
+   "answer": "The speed of light $c$ is equal to the ratio of the electric field magnitude $E$ to the magnetic field magnitude $B$, expressed as:\n$$\\frac{E}{B} = c \\quad [S1]$$\nThis implies that the magnetic field $B$ is very weak relative to the electric field $E$ because $c$ is a large number ($3.00 \\times 10^8 \\text{ m/s}$) [S2].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    679,
+    680,
+    681,
+    700
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 8205,
+   "images": 0,
+   "retrieval_s": 3.13,
+   "answer_s": 4.16,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "What wavelength ranges does the book give for visible light and for infrared radiation?",
+   "answer": "Visible light: about $400\\,\\mathrm{nm}$ to about $750\\,\\mathrm{nm}$ [S3]. Infrared radiation: from just below the red region of visible light up to the microwave region (or microwaves with wavelengths from $1\\,\\mathrm{mm}$ to $1\\,\\mathrm{m}$) [S4]; also extends from $400\\,\\mathrm{nm}$ down to about $10\\,\\mathrm{nm}$ in some contexts, though this range overlaps UV [S5].",
+   "facts": [
+    false,
+    false
+   ],
+   "declined": false,
+   "pages": [
+    54,
+    696,
+    697,
+    699,
+    700
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 9778,
+   "images": 0,
+   "retrieval_s": 3.63,
+   "answer_s": 4.17,
+   "ok": false
+  },
+  {
+   "type": "concept",
+   "question": "What technique do most modern hard drive readout devices use instead of magnetic induction, and what is that effect?",
+   "answer": "Most modern hard drive readout devices use a technique known as **giant magnetoresistance** [S1]. This effect is defined as the effect of a large change of electrical resistance induced by an applied magnetic field to thin films of alternating ferromagnetic and nonmagnetic layers [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    513,
+    588
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 2407,
+   "images": 1,
+   "retrieval_s": 2.73,
+   "answer_s": 5.32,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "The charge that has moved through a wire cross-section is modeled as Q(t) = Q_M(1 − e^(−t/τ)). What is the current through the wire as a function of time?",
+   "answer": "The current through the wire as a function of time is given by:\n\n$$I(t) = \\frac{\\varepsilon}{R}e^{-t/\\tau} = I_0 e^{-t/\\tau}$$ [S3]\n\nwhere $I_0$ is the initial current at $t=0$, $\\tau$ is the time constant, and the exponential decay reflects the decreasing rate of charge flow over time.",
+   "facts": [
+    false
+   ],
+   "declined": false,
+   "pages": [
+    374,
+    375,
+    376,
+    380,
+    453,
+    454
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9868,
+   "images": 1,
+   "retrieval_s": 3.07,
+   "answer_s": 4.08,
+   "ok": false
+  },
+  {
+   "type": "equation",
+   "question": "What is the electric flux through a closed spherical surface centered on a point charge q, and how does it depend on the radius of the sphere?",
+   "answer": "The electric flux $\\Phi$ through a closed spherical surface of radius $R$ centered on a point charge $q$ is given by:\n\n$$\\Phi ={\\frac{q}{\\varepsilon_{0}}} \\tag{6.4}$$ [S2]\n\nThis flux is independent of the radius $R$ of the sphere. As stated in the document, “the flux is independent of the size of the spherical surface” because the electric field decreases as $1/r^2$, which cancels the $r^2$ increase in surface area [S3].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    240,
+    241,
+    317,
+    318
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8097,
+   "images": 2,
+   "retrieval_s": 2.77,
+   "answer_s": 4.77,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "10,000-kg truck descends 75.0 m (vertical) at constant speed, and 10% of its lost gravitational potential energy goes into 10 kg of brake material with specific heat 800 J/kg·°C. By how much does the brake temperature rise?",
+   "answer": "The brake temperature rises by **91.9 °C**.\n\nThe calculation is based on the conservation of energy, where the heat gained ($Q$) equals the fraction of lost gravitational potential energy:\n$$Q = \\frac{Mgh}{10}$$\nwhere $M$ is the mass of the truck ($10,000\\,\\mathrm{kg}$), $g$ is the acceleration due to gravity ($9.8\\,\\mathrm{m/s^2}$), and $h$ is the vertical displacement ($75.0\\,\\mathrm{m}$). The temperature increase ($\\Delta T$) is then found using:\n$$\\Delta T = \\frac{Q}{mc}$$\nwhere $m$ is the mass of the brake material ($10\\,\\mathrm{kg}$) and $c$ is its specific heat ($800\\,\\mathrm{J/kg \\cdot ^\\circ C}$).\n\nSubstituting the values:\n$$Q = 0.10 \\times (10,000\\,\\mathrm{kg} \\times 9.8\\,\\mathrm{m/s^2} \\times 75.0\\,\\mathrm{m}) = 735,000\\,\\mathrm{J}$$\n$$\\Delta T = \\frac{735,000\\,\\mathrm{J}}{(10\\,\\mathrm{kg})(800\\,\\mathrm{J/kg \\cdot ^\\circ C})} = 91.875\\,\\mathrm{^\\circ C}$$",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    30,
+    31,
+    33,
+    34
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8424,
+   "images": 0,
+   "retrieval_s": 4.1,
+   "answer_s": 13.2,
+   "ok": true,
+   "calculation": "m_truck_kg = 10000.0\nh_m = 75.0\nfraction_retained = 0.10\nm_brake_kg = 10.0\nc_brake_J_per_kg_C = 800.0\npotential_energy_lost_J = m_truck_kg * 9.8 * h_m = 7.35e+06\nQ_J = fraction_retained * potential_energy_lost_J = 735000\ndelta_T_C = Q_J / (m_brake_kg * c_brake_J_per_kg_C) = 91.875"
+  },
+  {
+   "type": "figure",
+   "question": "According to the book's table of electromagnetic waves, how are radio waves produced, and what issue is listed for ultraviolet waves?",
+   "answer": "Radio waves are produced by accelerating charges [S1]. The issue listed for ultraviolet waves is ozone depletion and cancer causing [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    692,
+    693,
+    696,
+    697
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8654,
+   "images": 0,
+   "retrieval_s": 2.97,
+   "answer_s": 3.04,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "A 4.00 kg steel object at 400 K is placed in thermal contact with an identical object at 300 K, thermally isolated from the environment (specific heat of steel 450 J/kg·K; final common temperature 350 K). What is the net entropy change of the two objects (and universe)?",
+   "answer": "The net entropy change of the two objects (and universe) is **0 J/K**.\n\nThis result contradicts the calculation in Example 4.9 [S1], which states that the net entropy change increases by **37 J/K** because the heat transfer occurs irreversibly between objects at different initial temperatures ($400\\,\\mathrm{K}$ and $300\\,\\mathrm{K}$). The provided calculator results incorrectly apply the reversible formula $\\Delta S = Q/T$ using only the final temperature for both objects, ignoring the fact that the hot object cools from $400\\,\\mathrm{K}$ to $350\\,\\mathrm{K}$ and the cold object heats from $300\\,\\mathrm{K}$ to $350\\,\\mathrm{K}$.\n\nFor an irreversible process where temperature changes, entropy change must be calculated using integration as shown in Equation 4.10 [S3]:\n$$ \\Delta S = \\int_{A}^{B} \\frac{dQ}{T} $$\nUsing the specific heat $c$ and mass $m$, with $dQ = mc\\,dT$, the correct entropy change for each object is:\n- Hot object (cooling from $400\\,\\mathrm{K}$ to $350\\,\\mathrm{K}$): $\\Delta S_{\\text{hot}} = \\int_{400}^{350} \\frac{mc\\,dT}{T} = mc \\ln\\left(\\frac{350}{400}\\right)$\n- Cold object (heating from $300\\,\\mathrm{K}$ to $350\\,\\mathrm{K}$): $\\Delta S_{\\text{cold}} = \\int_{300}^{350} \\frac{mc\\,dT}{T} = mc \\ln\\left(\\frac{350}{300}\\right)$\n\nThe correct net entropy change is:\n$$ \\Delta S_{\\text{net}} = mc \\left[ \\ln\\left(\\frac{350}{400}\\right) + \\ln\\left(\\frac{350}{300}\\right) \\right] $$\nSubstituting $m = 4.00\\,\\mathrm{kg}$ and $c = 450\\,\\mathrm{J/kg \\cdot K}$:\n$$ \\Delta S_{\\text{net}} = (4.00)(450) \\ln\\left(\\frac{350^2}{400 \\times 300}\\right) \\approx 1800 \\ln(1.302) \\approx 37\\,\\mathrm{J/K} $$\nThis positive value confirms the increase in disorder of the universe as stated in Example 4.9 [S1] and the significance section of S1.",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    161,
+    164,
+    168,
+    169,
+    170
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9826,
+   "images": 0,
+   "retrieval_s": 3.9,
+   "answer_s": 15.88,
+   "ok": true,
+   "calculation": "m = 4.00\nc_steel = 450.0\nT_hot_initial = 400.0\nT_cold_initial = 300.0\nT_final = 350.0\nQ_hot = m * c_steel * (T_final - T_hot_initial) = -90000\nDelta_S_hot = Q_hot / T_final = -257.143\nQ_cold = m * c_steel * (T_final - T_cold_initial) = 90000\nDelta_S_cold = Q_cold / T_final = 257.143\nDelta_S_net = Delta_S_hot + Delta_S_cold = 0"
+  },
+  {
+   "type": "concept",
+   "question": "In the double-sum formula for the total electrostatic potential energy of N charges, why does a factor of 1/2 appear, and when is the potential energy of a pair of point charges positive versus negative?",
+   "answer": "The factor of $1/2$ in the double-sum formula for total electrostatic potential energy appears because each pair of charges is counted twice [S1]. The formula is:\n\n$$W_{12 \\ldots N}={\\frac{k_{e}}{2}}\\sum_{i}\\sum_{j}{\\frac{q_{i}q_{j}}{r_{i j}}}{\\mathrm{~for~}}i \\neq j . \\tag{7.3}$$\n\nThe potential energy of a pair of point charges is positive if the charges are of the same sign and negative if they are of opposite signs [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    286,
+    292,
+    293,
+    296,
+    297,
+    299,
+    300,
+    301
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 10223,
+   "images": 1,
+   "retrieval_s": 6.8,
+   "answer_s": 13.93,
+   "ok": true,
+   "calculation": "k_e = 8.99e9 = 8.99e+09\nq1_nC = 3.0\nq2_nC = -3.0 = -3\nr_cm = 4.0\nr_m = r_cm / 100.0 = 0.04\nU_J = (k_e * q1_nC * q2_nC) / (1000e-9 * r_m) = -2.02275e+18"
+  },
+  {
+   "type": "equation",
+   "question": "In deriving the on-axis field of a solenoid with N turns, length L and current I, each thin slice of thickness dy is treated as a current loop. What current dI does such a slice carry?",
+   "answer": "The current $dI$ carried by a slice of thickness $dy$ is:\n\n$$d I ={\\frac{N I}{L}}d y \\tag{12.24}$$\n\nwhere $N$ is the total number of turns, $I$ is the current, $L$ is the length of the solenoid, and $dy$ is the infinitesimal thickness of the slice [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    532,
+    533,
+    534,
+    565,
+    566,
+    610,
+    611,
+    625,
+    626
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 11472,
+   "images": 0,
+   "retrieval_s": 6.13,
+   "answer_s": 9.06,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "Two infinite parallel planes carry uniform surface charge densities +σ and −σ (equal and opposite). What is the electric field between the planes and in the region outside them?",
+   "answer": "Between the planes, the electric field has a magnitude of $E = \\frac{\\sigma}{\\varepsilon_0}$ and points from the positive to the negative plane [S4]. Outside the planes, the electric field is zero because the fields from each plane cancel each other out [S1][S3].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    262,
+    263,
+    264,
+    316,
+    317
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 12286,
+   "images": 1,
+   "retrieval_s": 3.85,
+   "answer_s": 7.85,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "State one common form of the third law of thermodynamics, and what lowest temperature have physicists reached experimentally (and in what year)?",
+   "answer": "One common statement of the third law is that the absolute zero temperature cannot be reached through any finite number of cooling steps [S2]. Physicists have reached a lowest temperature of about $1 \\times 10^{-10}$ K in 2008 [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    18,
+    60,
+    61,
+    168,
+    169,
+    171,
+    172
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9843,
+   "images": 0,
+   "retrieval_s": 3.73,
+   "answer_s": 8.69,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "At a point just outside the surface of a conductor in electrostatic equilibrium with local surface charge density σ, what is the magnitude of the electric field, and in what direction does it point relative to the surface?",
+   "answer": "At a point just outside the surface of a conductor in electrostatic equilibrium, the magnitude of the electric field is given by:\n\n$$E = \\frac{\\sigma}{\\varepsilon_0}$$\n\nwhere $\\sigma$ is the local surface charge density and $\\varepsilon_0$ is the vacuum permittivity [S4]. The direction of the electric field is perpendicular to the surface, pointing outward if the surface charge density is positive [S1][S3].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    260,
+    261,
+    262,
+    263,
+    264,
+    316
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7884,
+   "images": 2,
+   "retrieval_s": 5.53,
+   "answer_s": 9.51,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "How do gamma rays differ from X-rays of the same frequency, and why is the name 'gamma rays' used?",
+   "answer": "Gamma rays and X-rays of the same frequency have identical characteristics; they differ only in their source [S1]. The name \"gamma rays\" is generally used for electromagnetic radiation emitted by a nucleus, while X-rays are generally produced by bombarding a target with energetic electrons in an X-ray tube [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    693,
+    697,
+    698,
+    699
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9098,
+   "images": 0,
+   "retrieval_s": 10.12,
+   "answer_s": 9.63,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "A 100-W lamp draws 0.87 A through a 10-gauge copper wire of diameter 2.588 mm (cross-sectional area 5.26 mm^2). What is the magnitude of the current density in the wire?",
+   "answer": "The magnitude of the current density is $1.65 \\times 10^5\\,\\mathrm{A/m^2}$. This is calculated using the equation $J = \\frac{I}{A}$ [S1], where $I = 0.87\\,\\mathrm{A}$ and $A = 5.26\\,\\mathrm{mm^2}$.",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    380,
+    381,
+    382,
+    383,
+    388,
+    389,
+    390
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 10908,
+   "images": 0,
+   "retrieval_s": 5.72,
+   "answer_s": 13.19,
+   "ok": true,
+   "calculation": "diameter_mm = 2.588\narea_mm2 = 5.26\ncurrent_A = 0.87\ncurrent_density_A_per_m2 = current_A / (area_mm2 * 1e-6) = 165399"
+  },
+  {
+   "type": "equation",
+   "question": "How is the farad defined in terms of coulombs and volts, and what unit range do typical capacitance values cover?",
+   "answer": "The farad is defined as one coulomb per one volt ($1\\,\\mathrm{F} = 1\\,\\mathrm{C}/1\\,\\mathrm{V}$) [S1]. Typical capacitance values range from picofarads ($1\\,\\mathrm{pF} = 10^{-12}\\,\\mathrm{F}$) to millifarads ($1\\,\\mathrm{mF} = 10^{-3}\\,\\mathrm{F}$), which includes microfarads ($1\\,\\mu\\mathrm{F} = 10^{-6}\\,\\mathrm{F}$) [S1].",
+   "facts": [
+    true,
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    337,
+    338,
+    352,
+    353,
+    364,
+    365,
+    711,
+    712,
+    713
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 10336,
+   "images": 0,
+   "retrieval_s": 7.2,
+   "answer_s": 10.41,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "In an RL circuit with emf ε, resistance R and inductance L, the current rises toward ε/R with inductive time constant τ_L = L/R. After one time constant, what fraction of its final value has the current reached, and what fraction of its initial value is the magnitude of the induced voltage across the inductor?",
+   "answer": "After one time constant $\\tau_L$, the current has reached **0.63** (or 63%) of its final value [S1], and the magnitude of the induced voltage has dropped to **0.37** (or 37%) of its initial value [S1].\n\nThe governing equations are:\n$$I (\\tau_{L}) ={\\frac{\\varepsilon}{R}}(1 - e^{- 1}) = 0.63{\\frac{\\varepsilon}{R}}, \\tag{14.27}$$\nand\n$$| V_{L}(\\tau_{L}) | = \\varepsilon e^{- 1}= 0.37 \\varepsilon = 0.37 V (0) . \\tag{14.29}$$\n\nWhere:\n- $I(t)$ is the current at time $t$.\n- $\\varepsilon$ is the emf of the source.\n- $R$ is the resistance.\n- $L$ is the inductance.\n- $\\tau_L = L/R$ is the inductive time constant.\n- $V_L(t)$ is the induced voltage across the inductor.",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    615,
+    616,
+    617,
+    618,
+    619
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9004,
+   "images": 1,
+   "retrieval_s": 5.49,
+   "answer_s": 11.6,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "Three capacitors of 1.000 μF, 5.000 μF and 8.000 μF are connected in series. What is the equivalent capacitance of the combination?",
+   "answer": "The equivalent capacitance of the combination is $0.755\\,\\mu\\mathrm{F}$.\n\nFor capacitors connected in a series combination, the reciprocal of the equivalent capacitance is the sum of reciprocals of individual capacitances [S4]:\n\n$$ \\frac{1}{C_S} = \\frac{1}{C_1} + \\frac{1}{C_2} + \\frac{1}{C_3} $$\n\nUsing the given values $C_1 = 1.000\\,\\mu\\mathrm{F}$, $C_2 = 5.000\\,\\mu\\mathrm{F}$, and $C_3 = 8.000\\,\\mu\\mathrm{F}$:\n\n$$ \\frac{1}{C_{eq}} = \\frac{1}{1.000} + \\frac{1}{5.000} + \\frac{1}{8.000} $$\n\n$$ C_{eq} = 0.755\\,\\mu\\mathrm{F} $$",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    346,
+    347,
+    348,
+    349,
+    350
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9748,
+   "images": 1,
+   "retrieval_s": 7.28,
+   "answer_s": 15.57,
+   "ok": true,
+   "calculation": "C1_uF = 1.000\nC2_uF = 5.000\nC3_uF = 8.000\nC1_F = C1_uF / 1e6 = 1e-06\nC2_F = C2_uF / 1e6 = 5e-06\nC3_F = C3_uF / 1e6 = 8e-06\nreciprocal_C1 = 1 / C1_F = 1e+06\nreciprocal_C2 = 1 / C2_F = 200000\nreciprocal_C3 = 1 / C3_F = 125000\nsum_reciprocals = reciprocal_C1 + reciprocal_C2 + reciprocal_C3 = 1.325e+06\nC_eq_F = 1 / sum_reciprocals = 7.54717e-07\nC_eq_uF = C_eq_F * 1e6 = 0.754717"
+  },
+  {
+   "type": "equation",
+   "question": "Two equal charges +q are separated by distance d. What is the electric field at a point on the perpendicular bisector a height z above their midpoint (formula in terms of q, z and d)?",
+   "answer": "For two equal charges $+q$ separated by a distance $d$, the electric field $\\vec{\\mathbf{E}}(z)$ at a point on the perpendicular bisector a height $z$ above their midpoint is given by:\n\n$$\n{\\vec{\\mathbf{E}}}(z) ={\\frac{1}{4 \\pi \\varepsilon_{0}}}{\\frac{2 q z}{\\left[ z^{2}+ \\left({\\frac{d}{2}}\\right)^{2}\\right]^{3 / 2}}}{\\hat{\\mathbf{k}}} \\tag{5.5}\n$$\n\nwhere:\n- $q$ is the magnitude of each charge,\n- $z$ is the vertical distance from the midpoint to the point P,\n- $d$ is the separation between the two charges,\n- $\\varepsilon_0$ is the vacuum permittivity,\n- $\\hat{\\mathbf{k}}$ is the unit vector in the vertical direction (perpendicular bisector),\n- The factor of 2 arises from the superposition of fields from both identical charges.\n\nThis result assumes symmetry such that horizontal components cancel and only the vertical component contributes to the net field at point P [S1][S2].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    200,
+    201,
+    202,
+    214,
+    215,
+    216
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8387,
+   "images": 2,
+   "retrieval_s": 7.4,
+   "answer_s": 14.39,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "An LC circuit has L = 2.0 × 10^-2 H and C = 8.0 × 10^-6 F, and the capacitor initially holds charge q0 = 1.2 × 10^-5 C. What are the angular frequency of oscillation, the maximum current, and the time for the capacitor to become fully discharged for the first time?",
+   "answer": "The angular frequency of oscillation is $\\omega = \\sqrt{\\frac{1}{LC}}$ [S2], which equals $2.5 \\times 10^{3}\\,\\mathrm{rad/s}$. The maximum current is $I_0 = q_0\\omega$, which equals $4.2 \\times 10^{-3}\\,\\mathrm{A}$. The time for the capacitor to become fully discharged is $T/4$, which equals $6.3 \\times 10^{-4}\\,\\mathrm{s}$.",
+   "facts": [
+    true,
+    false,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    620,
+    621,
+    622,
+    623,
+    656,
+    657
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 11020,
+   "images": 0,
+   "retrieval_s": 8.93,
+   "answer_s": 12.79,
+   "ok": false,
+   "calculation": "L_H = 2.0e-2 = 0.02\nC_F = 8.0e-6 = 8e-06\nq0_C = 1.2e-5 = 1.2e-05\nomega_rad_s = (1 / (L_H * C_F))**0.5 = 2500\nI0_A = ((L_H * omega_rad_s**2) * q0_C**2)**0.5 = 0.00424264\nT_s = (2 * 3.141592653589793) / omega_rad_s = 0.00251327\nt_discharge_s = T_s / 4 = 0.000628319"
+  },
+  {
+   "type": "example",
+   "question": "How far apart are the hot spots (antinodes of the standing wave) in a microwave oven operating at 2.45 GHz? Use c = 3.00 × 10^8 m/s.",
+   "answer": "The hot spots (antinodes) in a microwave oven operating at 2.45 GHz are **6.12 cm** apart.\n\nThis distance is half the wavelength ($\\lambda/2$), where the wavelength $\\lambda$ is calculated using the speed of light $c = 3.00 \\times 10^8 \\text{ m/s}$ and the frequency $f = 2.45 \\times 10^9 \\text{ Hz}$.\n\nThe governing equation for the wavelength is:\n$$ \\lambda = \\frac{c}{f} $$\n\nWhere:\n*   $\\lambda$ is the wavelength in meters (m)\n*   $c$ is the speed of light in vacuum ($3.00 \\times 10^8 \\text{ m/s}$)\n*   $f$ is the frequency in hertz (Hz)\n\nCalculation steps:\n1.  Calculate the wavelength: $\\lambda = \\frac{3.00 \\times 10^8 \\text{ m/s}}{2.45 \\times 10^9 \\text{ Hz}} = 0.122 \\text{ m}$\n2.  Calculate the distance between antinodes (half-wavelength): $d = \\frac{\\lambda}{2} = \\frac{0.122 \\text{ m}}{2} = 0.0612 \\text{ m}$\n3.  Convert to centimeters: $d = 0.0612 \\text{ m} \\times 100 \\text{ cm/m} = 6.12 \\text{ cm}$",
+   "facts": [
+    false
+   ],
+   "declined": false,
+   "pages": [
+    694,
+    695
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 4545,
+   "images": 0,
+   "retrieval_s": 11.5,
+   "answer_s": 14.49,
+   "ok": false,
+   "calculation": "c_m_s = 3.00e8 = 3e+08\nf_hz = 2.45e9 = 2.45e+09\nlam_m = c_m_s / f_hz = 0.122449\nd_m = lam_m / 2 = 0.0612245\nd_cm = d_m * 100.0 = 6.12245"
+  },
+  {
+   "type": "equation",
+   "question": "Two batteries with the same emf ε but internal resistances r1 and r2 are connected in parallel across a load resistance R. What is the equivalent internal resistance of the pair, and what current flows through the load?",
+   "answer": "The equivalent internal resistance $r_{\\mathrm{eq}}$ for two batteries with internal resistances $r_1$ and $r_2$ connected in parallel is:\n$$r_{\\mathrm{eq}}=\\left(\\sum\\frac{1}{r_i}\\right)^{-1}$$ [S3]\n\nThe current $I$ flowing through the load resistor $R$ is given by:\n$$I = \\frac{\\varepsilon}{r_{\\mathrm{eq}} + R}$$ [S3]\n\nWhere $\\varepsilon$ is the emf of each battery, and $r_{\\mathrm{eq}}$ is the equivalent internal resistance.",
+   "facts": [
+    false,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    421,
+    422,
+    423,
+    448,
+    449,
+    451
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8110,
+   "images": 2,
+   "retrieval_s": 3.88,
+   "answer_s": 8.43,
+   "ok": false
+  },
+  {
+   "type": "concept",
+   "question": "Even if two current-carrying wires produce magnetic fields of different strength at each other's locations, how do the magnetic forces the wires exert on each other compare?",
+   "answer": "The magnetic forces that the wires exert on each other are always equal in magnitude and opposite in direction [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    486,
+    487,
+    488,
+    521,
+    522,
+    523
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8541,
+   "images": 1,
+   "retrieval_s": 4.81,
+   "answer_s": 6.34,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "Two large conducting parallel plates carry equal and opposite charges with surface charge density of magnitude 6.81 × 10^-7 C/m^2, separated by 6.50 mm. What is the electric field between the plates?",
+   "answer": "The electric field between the plates is given by [S4]:\n$$E = \\frac{\\sigma}{\\varepsilon_{0}}$$\nwhere $\\sigma$ is the surface charge density and $\\varepsilon_{0}$ is the permittivity of free space. Using the provided values:\n$\\sigma = 6.81 \\times 10^{-7}\\,\\mathrm{C/m^2}$ [S1]\n$\\varepsilon_{0} = 8.85 \\times 10^{-12}\\,\\mathrm{F/m}$ [S5]\n\nThe magnitude of the electric field is:\n$E = \\frac{6.81 \\times 10^{-7}}{8.85 \\times 10^{-12}} = 7.69 \\times 10^{4}\\,\\mathrm{V/m}$",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    262,
+    263,
+    264,
+    316,
+    317,
+    336,
+    337,
+    338,
+    339
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9003,
+   "images": 1,
+   "retrieval_s": 5.75,
+   "answer_s": 15.14,
+   "ok": true,
+   "calculation": "sigma_C_per_m2 = 6.81e-7 = 6.81e-07\nl_mm = 6.50\nl_m = l_mm / 1000.0 = 0.0065\nepsilon_0 = 8.85e-12 = 8.85e-12\nE_V_per_m = sigma_C_per_m2 / epsilon_0 = 76949.2"
+  },
+  {
+   "type": "equation",
+   "question": "What is the SI unit of magnetic flux in terms of tesla and meters, and how does Faraday's law read for a coil of N tightly wound turns, each threaded by flux Φ_m?",
+   "answer": "The SI unit for magnetic flux is the weber (Wb), which is equivalent to tesla times square meter ($\\mathrm{T \\cdot m^2}$) [S1][S2]. For a coil of $N$ tightly wound turns, Faraday's law reads:\n\n$$\\varepsilon = -{\\frac{d}{d t}}(N \\Phi_{\\mathrm{m}}) = - N{\\frac{d \\Phi_{\\mathrm{m}}}{d t}}. \\tag{13.3}$$\n\nWhere $\\varepsilon$ is the induced emf, $N$ is the number of turns, and $\\Phi_{\\mathrm{m}}$ is the magnetic flux through one turn [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    558,
+    559,
+    560,
+    561,
+    565,
+    566,
+    712
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 10047,
+   "images": 0,
+   "retrieval_s": 7.46,
+   "answer_s": 10.33,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "For a dipole (half-wave) antenna, what is the total length of its two conducting wires relative to the wavelength, and in which directions is the radiated intensity strongest and zero?",
+   "answer": "For a half-wave dipole antenna, the total length of the two wires is typically about one-half of the desired wavelength [S2]. The radiated intensity is strongest in directions perpendicular to the axis of the antenna (horizontal if mounted vertically) and is zero along the axis of the antenna [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    54,
+    212,
+    682
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7344,
+   "images": 2,
+   "retrieval_s": 5.61,
+   "answer_s": 8.72,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What is Snell's law of refraction, relating the angles of incidence and refraction at an interface between two media?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    675
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 1693,
+   "images": 0,
+   "retrieval_s": 8.19,
+   "answer_s": 7.59,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What does Heisenberg's uncertainty principle say about the product of the uncertainties in a particle's position and momentum?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    719,
+    720
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 3735,
+   "images": 0,
+   "retrieval_s": 7.19,
+   "answer_s": 7.65,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What is the de Broglie wavelength of a particle with momentum p?",
+   "answer": "The document does not contain the formula for the de Broglie wavelength [S1][S2][S3][S4].",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    483,
+    484,
+    713,
+    714,
+    715,
+    716,
+    717
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 5698,
+   "images": 0,
+   "retrieval_s": 6.53,
+   "answer_s": 8.03,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What is the energy of the ground state of the hydrogen atom in the Bohr model, in electron-volts?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    41,
+    186,
+    192,
+    193,
+    290
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 8575,
+   "images": 1,
+   "retrieval_s": 6.96,
+   "answer_s": 11.29,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What is the half-life of carbon-14, which is used in radiocarbon dating?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    80,
+    81
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 2408,
+   "images": 0,
+   "retrieval_s": 11.07,
+   "answer_s": 7.08,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What is total internal reflection, and what is the critical angle at which it begins?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    625,
+    626
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 2172,
+   "images": 0,
+   "retrieval_s": 5.29,
+   "answer_s": 4.99,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "According to special relativity, what happens to the rate of a clock moving at a speed close to the speed of light as seen by a stationary observer?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    379
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 985,
+   "images": 1,
+   "retrieval_s": 6.8,
+   "answer_s": 6.72,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What is the Doppler effect for light, and what does the redshift of distant galaxies tell us about the universe?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    696
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 2033,
+   "images": 0,
+   "retrieval_s": 6.54,
+   "answer_s": 5.74,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What does Malus's law say about the intensity of polarized light passing through a second polarizing filter?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    699,
+    700
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 2092,
+   "images": 0,
+   "retrieval_s": 5.72,
+   "answer_s": 4.49,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "How does a p-n junction diode work, and why does it let current flow in only one direction?",
+   "answer": "A p-n junction diode is a semiconducting device that allows current flow only if it is forward biased, meaning the anode is positive and the cathode is negative [S2]. It permits current flow in only one direction because it is a nonohmic device that does not exhibit a linear relationship between voltage and current [S2].\n\nI couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    395,
+    401,
+    408,
+    438,
+    440
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 7677,
+   "images": 2,
+   "retrieval_s": 4.11,
+   "answer_s": 6.84,
+   "ok": true
+  }
+ ],
+ "settings": [
+  "generation.answer_style=[\"calculator\"]"
+ ]
+}

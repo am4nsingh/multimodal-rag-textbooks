@@ -1,0 +1,1682 @@
+{
+ "summary": {
+  "correct": 0.915,
+  "facts": 0.932,
+  "declined_unanswerable": 1.0,
+  "wrongly_declined": 0.017,
+  "page_hit": 0.983,
+  "first_source_hit": 0.915,
+  "context_chars": 7827.406,
+  "retrieval_s": 3.6,
+  "answer_s": 6.401,
+  "by_type": {
+   "concept": "20/22",
+   "example": "19/21",
+   "equation": "14/14",
+   "figure": "1/2",
+   "unanswerable": "10/10"
+  }
+ },
+ "rows": [
+  {
+   "type": "concept",
+   "question": "Why can we not observe double-slit-style interference for macroscopic objects like two people with energies of many joules, and what order of magnitude is the wavelength of such objects?",
+   "answer": "We cannot observe double-slit interference for macroscopic objects because their wavelengths are incredibly short (on the order of $10^{-34}$ m) due to high energy and Planck's constant being small, and because decoherence from environmental interactions randomizes their wave phases [S1]. The wavelength $\\lambda$ is given by the equation:\n\n$$\\lambda = \\frac{h}{p} = \\frac{h}{mv}$$\n\nwhere $h$ is Planck's constant, $m$ is mass, and $v$ is velocity [S4]. For an object with energy on the order of many joules (e.g., $E \\sim 10^3 \\text{ J}$ for a trotting elephant), the wavelength is roughly $10^{-37} \\text{ m}$ [S4].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    886,
+    887,
+    894,
+    895,
+    1002,
+    1003
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8727,
+   "images": 0,
+   "retrieval_s": 3.36,
+   "answer_s": 5.27,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "A solenoid has 1000 turns of wire wound on a cylindrical core 10 cm long and carries 1.0 A. What is the magnetic field inside if the core is air, and what is it if the core is iron with relative permeability mu/mu_0 = 4,000?",
+   "answer": "The magnetic field inside the solenoid with an air core is **0.013 T**, and with an iron core ($\\mu/\\mu_0 = 4,000$), it is **52 T** [S3].\n\nThe calculation for the air-core case uses the formula derived from Ampère's law:\n$$B = \\mu_0 n I$$\nwhere $n = N/L = 100 \\text{ turns/cm} = 10,000 \\text{ turns/m}$ [S3].\n\nThe calculation for the iron-core case uses the formula:\n$$B = \\mu_0 \\mu_r n I$$\nwhere $\\mu_r = 4,000$ [S3].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    119,
+    438,
+    439,
+    616,
+    617,
+    703,
+    739,
+    740
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 12400,
+   "images": 2,
+   "retrieval_s": 3.28,
+   "answer_s": 20.76,
+   "ok": true,
+   "calculation": "n_turns_per_cm = 1000 / 10.0 = 100\nn_turns_per_m = n_turns_per_cm * 100.0 = 10000\nmu_r_air = 1.0\nmu_r_iron = 4000.0\nI = 1.0\nB_air_T = mu_0 * n_turns_per_m * I = error (unknown name mu_0)\nB_iron_T = mu_0 * mu_r_iron * n_turns_per_m * I = error (unknown name mu_0)"
+  },
+  {
+   "type": "equation",
+   "question": "In the book's units (Coulomb constant k, speed of light c), how does the magnetic field's energy dU_m in a small volume dv depend on the field strength B?",
+   "answer": "The magnetic field's energy $dU_m$ in a small volume $dv$ is given by:\n\n$$\\mathrm{d}U_{m}={\\frac{c^{2}}{8 \\pi k}}B^{2}\\mathrm{d}v$$\n\nwhere $k$ is the Coulomb constant, $c$ is the speed of light, and $B^2 = \\mathbf{B} \\cdot \\mathbf{B}$ is the square of the magnitude of the magnetic field [S5].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    607,
+    608,
+    611,
+    612,
+    690,
+    691,
+    693,
+    733
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 7981,
+   "images": 0,
+   "retrieval_s": 3.68,
+   "answer_s": 6.65,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "In 1924 Bohr and collaborators proposed that the detections of a single photon by two separated cameras (each with a 50% chance) are independent. What probability would that give for both cameras detecting a photon, and what physical principle would this violate in an individual event?",
+   "answer": "In 1924, Bohr and collaborators proposed that the detections would be independent, giving a probability of **0.25** for both cameras detecting a photon [S1]. This would violate the **law of conservation of energy** in an individual event, as the original energy $E = hf$ would be detected twice, adding $hf$ to the universe's total energy [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    860,
+    861,
+    882,
+    883,
+    884,
+    885,
+    886
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 10159,
+   "images": 0,
+   "retrieval_s": 3.05,
+   "answer_s": 7.48,
+   "ok": true,
+   "calculation": "prob_camera_a = 0.5\nprob_camera_b = 0.5\nprob_both_independent = prob_camera_a * prob_camera_b = 0.25\nenergy_photon_J = 6.626e-34 * 3e8 / (1e-9) = 1.9878e-16\nprinciple_violated = \"conservation of energy\" = error (not allowed: Constant(value='conservation of energy'))"
+  },
+  {
+   "type": "example",
+   "question": "Water fills a U-shaped tube of constant cross-section A to a total length L of filled tube, and oscillates back and forth. Assuming all the water moves with the same velocity as the surface, and with water density rho, what is its period of oscillation?",
+   "answer": "The period of oscillation $T$ is given by:\n\n$$T = 2 \\pi{\\sqrt{L / (2 g)}}$$ [S1]\n\nwhere $L$ is the total length of the filled part of the tube, and $g$ is the acceleration due to gravity.",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    89,
+    119,
+    343,
+    344,
+    438,
+    439,
+    616,
+    617,
+    740
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 12034,
+   "images": 1,
+   "retrieval_s": 3.37,
+   "answer_s": 7.16,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "What two properties does the book say the time evolution of the wavefunction, governed by the Schrodinger equation, has when it is described as deterministic and unitary?",
+   "answer": "The book states that when the wavefunction evolves deterministically and unitarily according to the Schrödinger equation, **probability is conserved** and **information is never lost**.\n\n[S1] [S2] [S3]",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    913,
+    914,
+    970,
+    972,
+    973,
+    987,
+    988,
+    993
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8596,
+   "images": 0,
+   "retrieval_s": 3.73,
+   "answer_s": 5.5,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "Cindy rappels down a cliff at constant speed, hopping off the rock face with her feet on the cliff as she pushes off. Which force is the only unbalanced horizontal force on her, and what does it do to her motion?",
+   "answer": "The only unbalanced horizontal force on Cindy is the **cliff’s rightward normal force** [S1][S2]. This force produces an **acceleration of Cindy to the right**, which corresponds to her hopping off the cliff [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    90,
+    158,
+    161,
+    162,
+    210,
+    290,
+    444,
+    445
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 13165,
+   "images": 2,
+   "retrieval_s": 3.28,
+   "answer_s": 6.67,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "For a driven damped oscillator with large quality factor Q and natural frequency omega_o, what is the approximate full width at half maximum of the resonance curve of energy versus driving frequency?",
+   "answer": "For a driven damped oscillator with a large quality factor $Q$ and natural frequency $\\omega_o$, the approximate full width at half maximum ($\\Delta\\omega$) of the resonance curve is given by:\n\n$$ \\Delta\\omega \\approx \\frac{\\omega_o}{Q} $$\n\nThis relationship holds for large $Q$ [S3].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    183,
+    184,
+    185,
+    186,
+    187
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8282,
+   "images": 2,
+   "retrieval_s": 2.52,
+   "answer_s": 4.37,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "In the book's wrench example, a force F is applied at distance r from the axis, making an angle theta with the line joining the axis to the point of application. Write the magnitude of the torque in terms of r, |F| and theta.",
+   "answer": "The magnitude of the torque is given by:\n\n$$|{\\boldsymbol{\\tau}}| = r | \\mathbf{F}| \\sin \\theta .$$ [S2]\n\nWhere:\n- $r$ is the distance from the axis to the point of application of the force,\n- $| \\mathbf{F}|$ is the magnitude of the force, and\n- $\\theta$ is the angle between the force vector and the line joining the axis to the point of application. [S2]",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    261,
+    262,
+    263,
+    587
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7425,
+   "images": 2,
+   "retrieval_s": 2.99,
+   "answer_s": 4.31,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "Why does the book's one-dimensional chain-of-compass-needles model fail as an explanation of real ferromagnetism, and what kind of theory is needed for a full explanation?",
+   "answer": "The one-dimensional chain model fails because in two or more dimensions, the most stable arrangement of interacting magnetic dipoles involves alternating rows pointing in opposite directions (antiferromagnetic), not all aligned in one direction [S1]. A full explanation requires quantum mechanics [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    743,
+    744,
+    745
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 3677,
+   "images": 0,
+   "retrieval_s": 2.96,
+   "answer_s": 6.16,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "The probability distribution for the time t at which an atom decays has the form D(t) = k 0.5^(t/t_1/2), where t_1/2 is the half-life and k is a constant. Requiring that the atom is certain to decay eventually (the distribution integrates to 1 from t = 0 to infinity), what is k?",
+   "answer": "The constant $k$ is $\\frac{\\ln 2}{t_{1/2}}$.\n\nTo find the numerical value of $k$, we use the given values:\n$t_{\\text{half\\_years}} = 28.0 \\, \\text{yr}$\n$\\ln 2 \\approx 0.693$\n\nSubstituting these into the equation for $k$:\n$$k = \\frac{\\ln 2}{t_{1/2}} = \\frac{0.693}{28.0 \\, \\text{yr}} \\approx 0.0248 \\, \\text{yr}^{-1}$$\n\nThe symbol $k$ is the normalization constant for the probability distribution $D(t)$, ensuring that the total probability of decay over all time is 1 [S1]. The variable $t_{1/2}$ represents the half-life of the radioactive substance [S2].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    866,
+    867,
+    868,
+    869,
+    870,
+    871
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 10066,
+   "images": 0,
+   "retrieval_s": 4.46,
+   "answer_s": 8.02,
+   "ok": true,
+   "calculation": "t_half_years = 28.0\nln_2 = math.log(2) = 0.693147\nk = ln_2 / t_half_years = 0.0247553"
+  },
+  {
+   "type": "equation",
+   "question": "In the book's relativistic units where distance and time are measured in the same units (c = 1), what formula gives the factor gamma in terms of velocity v?",
+   "answer": "In natural units where $c = 1$, the formula for the Lorentz factor $\\gamma$ is:\n\n$$\\gamma ={\\frac{1}{\\sqrt{1 - v^{2}}}}.$$ [S1]\n\nHere, $v$ represents velocity in units where the speed of light $c$ equals 1.",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    405,
+    406,
+    407,
+    408
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 6942,
+   "images": 1,
+   "retrieval_s": 2.11,
+   "answer_s": 8.92,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "What is the general result in the book for the magnetic field dB produced at displacement r by a short piece d-ell of a wire carrying current I (using Coulomb constant k and speed of light c)?",
+   "answer": "The general result for the magnetic field $d\\mathbf{B}$ is given by the Biot-Savart law:\n$$ \\mathrm{d}\\mathbf{B}={\\frac{k I \\mathrm{d}{\\boldsymbol{\\ell}}\\times \\mathbf{r}}{c^{2}r^{3}}} $$ [S3]\n\nWhere:\n*   $k$ is the Coulomb constant.\n*   $I$ is the current.\n*   $\\mathrm{d}\\boldsymbol{\\ell}$ is the differential length vector pointing in the direction of the current.\n*   $\\mathbf{r}$ is the displacement vector from the current element to the point of interest.\n*   $c$ is the speed of light.\n*   $r$ is the magnitude of the displacement vector.",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    686,
+    687,
+    694,
+    695,
+    699,
+    700,
+    793,
+    980
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 10225,
+   "images": 2,
+   "retrieval_s": 4.79,
+   "answer_s": 7.14,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "In a simple experiment, a 400-gram shoe and a 2-gram penny dropped side by side hit the floor together. Why is this result surprising to a physicist but not to a layperson's logic about same-material objects, and what does it suggest about the two kinds of mass?",
+   "answer": "The result is surprising to a physicist because the shoe and penny are made of **different substances**, yet they fall together. A layperson expects this only if the objects were made of the **same substance**. This suggests that gravitational and inertial mass are equivalent for all matter, implying they are proportional to each other [S1][S2].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    13,
+    60,
+    61,
+    429,
+    430
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8080,
+   "images": 0,
+   "retrieval_s": 4.05,
+   "answer_s": 10.56,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "When a free neutron undergoes beta decay, why could it not decay only into a proton and an electron, and what particle must also be emitted to conserve angular momentum?",
+   "answer": "A free neutron cannot decay only into a proton and an electron because the initial state has half-integer spin (1/2), while the final state of just two particles would also have half-integer spin; however, conservation of angular momentum requires that the sum of spins equals the initial spin. Specifically, the reaction $n \\to p + e^- + \\nu$ involves three half-integer spins ($1/2 \\to 1/2 + 1/2 + 1/2$), which is possible (e.g., $1/2 = 3/2 - 5/2 + 3/2$) [S1]. If only two particles were emitted, the reaction would be half-integer $\\to$ half-integer + half-integer, which is impossible without a third particle to balance the angular momentum [S1]. Therefore, a neutrino or antineutrino must also be emitted [S1][S2].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    512,
+    513,
+    514,
+    938,
+    939,
+    1008,
+    1009
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8024,
+   "images": 0,
+   "retrieval_s": 3.37,
+   "answer_s": 5.71,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "What does the Greek word 'atom' literally mean, and which physicist showed experimentally in 1897 that the name was inappropriate?",
+   "answer": "The Greek word 'atom' literally means \"unsplittable\" [S1]. The physicist J.J. Thomson showed experimentally in 1897 that the name was inappropriate because atoms had smaller things inside them, which could be extracted [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    474,
+    480,
+    489,
+    490,
+    494,
+    929,
+    930,
+    931
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7644,
+   "images": 0,
+   "retrieval_s": 2.83,
+   "answer_s": 3.1,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "A skater drops from rest through a height of 3 meters into a pool. Using conservation of energy with g of about 10 J/kg·m, what is his speed at the bottom, rounded to one significant figure?",
+   "answer": "The sum of kinetic plus gravitational energy is constant [S1]. The governing equation for gravitational energy is $U_g = mgy$ [S1], where $y$ is height and $g$ is the gravitational field strength. For the skater, the total mechanical energy remains 3000 J throughout the motion [S4].\n\nAt the top state:\n- Gravitational potential energy ($U$) = 3000 J\n- Kinetic energy ($K$) = 0 J\n\nAt the bottom state:\n- Gravitational potential energy ($U$) = 0 J\n- Kinetic energy ($K$) = 3000 J [S4]",
+   "facts": [
+    false
+   ],
+   "declined": false,
+   "pages": [
+    81,
+    82,
+    83,
+    92,
+    93,
+    919
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8384,
+   "images": 1,
+   "retrieval_s": 4.36,
+   "answer_s": 10.49,
+   "ok": false,
+   "calculation": "g = 10.0\ndelta_y = -3.0 = -3\nv = (-2 * g * delta_y)**0.5 = 7.74597"
+  },
+  {
+   "type": "concept",
+   "question": "Besides the average, the book describes another measure of a typical value that is not thrown off by one extremely rich resident in a town's income data. What is it called and how is it defined?",
+   "answer": "The other measure of a typical value described is the **median**, which is defined as the value that is exceeded with 50% probability [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    865
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 2176,
+   "images": 1,
+   "retrieval_s": 2.34,
+   "answer_s": 2.63,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "How was the bending of starlight by the sun's gravity first confirmed in 1919, and why did the observation have to be made at a particular time?",
+   "answer": "The bending of starlight by the sun's gravity was first confirmed in 1919 when stars near the sun during a solar eclipse were observed to have shifted from their ordinary positions [S1]. The observation had to be made during an eclipse because, without it, the glare of the sun would prevent the stars from being observed [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    17,
+    18,
+    147,
+    278,
+    325,
+    434,
+    608,
+    609,
+    716,
+    774,
+    775
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 11311,
+   "images": 0,
+   "retrieval_s": 3.1,
+   "answer_s": 6.2,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "By dimensional and proportionality arguments, what form does the magnetic field of a small square current loop (current I, area A) take at distance r in its own plane, with Coulomb constant k and speed of light c, and what is left to be determined?",
+   "answer": "By dimensional and proportionality arguments, the magnetic field $B_z$ takes the form:\n\n$$B_{z}={\\frac{\\beta k I A}{c^{2}r^{3}}}$$\n\nwhere $\\beta$ is a unitless constant. The only task remaining is to determine $\\beta$. [S1]",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    681,
+    682,
+    693,
+    694,
+    696,
+    697,
+    699,
+    700
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9500,
+   "images": 0,
+   "retrieval_s": 3.09,
+   "answer_s": 3.66,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "What measurement did Joule try to make on his honeymoon at a waterfall in order to learn how kinetic energy depends on mass and velocity?",
+   "answer": "Joule measured the difference in temperature between the top and bottom of a waterfall [S1].",
+   "facts": [
+    true,
+    false
+   ],
+   "declined": false,
+   "pages": [
+    76,
+    77,
+    78,
+    82,
+    83
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9164,
+   "images": 0,
+   "retrieval_s": 3.54,
+   "answer_s": 2.78,
+   "ok": false
+  },
+  {
+   "type": "equation",
+   "question": "In the book's static-field Maxwell equations (with Coulomb constant k and speed of light c), what is the circulation of the magnetic field Gamma_B around a closed loop, and what is the circulation of the static electric field Gamma_E?",
+   "answer": "In the static case, the circulation of the magnetic field $\\Gamma_B$ around a closed loop is $\\frac{4\\pi k}{c^2}I_{through}$ [S1], and the circulation of the static electric field $\\Gamma_E$ is $0$ [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    705,
+    706,
+    720,
+    721,
+    724,
+    726,
+    731,
+    732
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 10949,
+   "images": 0,
+   "retrieval_s": 4.25,
+   "answer_s": 4.47,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "Why does the Biot-Savart law fail as a description of the magnetic field of a single moving charged particle, and for what kind of problems is it valid?",
+   "answer": "The Biot-Savart law fails because neither Coulomb's law nor the Biot-Savart law includes time as a variable, making them invalid when disturbances travel at the finite speed of light [S1]. It is valid only for steady currents in electrostatics and magnetostatics problems [S2].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    679,
+    680,
+    700,
+    701,
+    702
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 6676,
+   "images": 0,
+   "retrieval_s": 2.78,
+   "answer_s": 3.82,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "In Maxwell's full equations as the book writes them, what new term appears in the equation for the circulation of the magnetic field (c^2 Gamma_B), beyond the current term 4 pi k I_through, and what does it mean physically?",
+   "answer": "The new term is $\\frac{\\partial \\Phi_{E}}{\\partial t}$. Physically, it means that a changing electric flux induces a curling magnetic field [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    702,
+    703,
+    705,
+    706,
+    724,
+    725,
+    726
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9691,
+   "images": 0,
+   "retrieval_s": 3.44,
+   "answer_s": 5.49,
+   "ok": true,
+   "calculation": "new_term = \"partial Phi_E partial t\" = error (not allowed: Constant(value='partial Phi_E partial t'))\nphysical_meaning = \"changing electric field induces curly magnetic field\" = error (not allowed: Constant(value='changing electric field induces curly magnet)"
+  },
+  {
+   "type": "example",
+   "question": "The speed of sound in air is only 340 m/s, yet because of the Earth's rotation most people are moving faster than that. Why don't we experience sonic booms all the time?",
+   "answer": "We do not experience sonic booms constantly because the speed of sound is measured relative to the air, not relative to a special \"rest frame.\" Since the air moves along with the Earth's rotation, there is no relative motion between the observer and the air, so no sonic boom occurs [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    64,
+    65,
+    356,
+    357,
+    363,
+    364,
+    372,
+    373,
+    768,
+    769
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9723,
+   "images": 0,
+   "retrieval_s": 4.5,
+   "answer_s": 4.27,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "In the twin paradox example, Alice stays on earth and Betty travels out and back. Using spacetime intervals with vectors (components in order (t, x)) a = (6, 1) for Alice, and b = (3, 2) and c = (3, -1) for the two legs of Betty's trip, what elapsed times do Alice and Betty experience?",
+   "answer": "Based on the provided sources, here are the elapsed times for Alice and Betty in the twin paradox example:\n\n**Alice's Elapsed Time:**\n$$|{\\bf a}| = \\sqrt{6^{2}- 1^{2}}= 5.9$$ [S1]\n\n**Betty's Elapsed Time:**\n$$| \\mathbf{b}| + | \\mathbf{c}| ={\\sqrt{3^{2}- 2^{2}}}+{\\sqrt{3^{2}- (- 1)^{2}}}= 5.1$$ [S1]",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    407,
+    408,
+    421,
+    425,
+    426,
+    427,
+    428
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8281,
+   "images": 1,
+   "retrieval_s": 3.69,
+   "answer_s": 11.8,
+   "ok": true,
+   "calculation": "t_alice = 6.0\nx_alice = 1.0\nelapsed_time_alice = math.sqrt(t_alice**2 - x_alice**2) = 5.91608\nt_betty_leg1 = 3.0\nx_betty_leg1 = 2.0\nelapsed_time_betty_leg1 = math.sqrt(t_betty_leg1**2 - x_betty_leg1**2) = 2.23607\nt_betty_leg2 = 3.0\nx_betty_leg2 = -1.0 = -1\nelapsed_time_betty_leg2 = math.sqrt(t_betty_leg2**2 - x_betty_leg2**2) = 2.82843\nelapsed_time_betty = elapsed_time_betty_leg1 + elapsed_time_betty_leg2 = 5.0645"
+  },
+  {
+   "type": "figure",
+   "question": "In the book's figure comparing atomic masses to hydrogen's, what are the mass ratios of helium, neon, and scandium atoms to a hydrogen atom, and what does the caption note about them?",
+   "answer": "The provided sources do not contain information regarding the mass ratios of neon or scandium atoms compared to hydrogen, nor do they include a figure with a caption describing these specific elements. Source [S1] mentions that helium's mass is \"very close to four times greater than that of hydrogen\" and discusses copper's atomic mass being \"63.5 times that of hydrogen,\" but it does not provide data for neon or scandium [S1].\n\nI couldn't find this in the document.",
+   "facts": [
+    false,
+    false,
+    false
+   ],
+   "declined": true,
+   "pages": [
+    140,
+    141,
+    335,
+    456,
+    507,
+    508
+   ],
+   "page_hit": false,
+   "first_hit": false,
+   "context_chars": 7073,
+   "images": 1,
+   "retrieval_s": 3.2,
+   "answer_s": 5.29,
+   "ok": false
+  },
+  {
+   "type": "concept",
+   "question": "When solving the one-dimensional Schrodinger equation by the cut-and-paste method, what continuity conditions must be satisfied where the solutions for different regions of the potential are spliced together?",
+   "answer": "When splicing solutions for different regions of the potential using the cut-and-paste method, the wavefunction $\\Psi$ and its first derivative $\\partial\\Psi/\\partial x$ must be continuous. If momentum and kinetic energy are finite and $U$ is finite, all derivatives up to the second must also be defined [S1].\n\nIn specific cases like the infinite potential well, the second derivative $\\partial^2\\Psi/\\partial x^2$ is undefined (infinite) at the walls because the kinetic energy becomes $-\\infty$ while the potential energy is $+\\infty$, resulting in \"kinks\" in the wavefunction [S3].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    11,
+    12,
+    973,
+    974,
+    975,
+    976,
+    977
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 10516,
+   "images": 0,
+   "retrieval_s": 4.83,
+   "answer_s": 8.08,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "In the book's discussion of precession, how often does the Earth's rotation axis precess, and what body exerts the torque that causes it?",
+   "answer": "The Earth's rotation axis precesses once every 26,000 years [S1]. The torque causing this precession is exerted by the moon [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    158,
+    271,
+    272,
+    289,
+    740,
+    741,
+    960,
+    961
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 11563,
+   "images": 2,
+   "retrieval_s": 3.9,
+   "answer_s": 6.66,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "For a pulse of unit amplitude hitting the boundary between two strings, with reflected amplitude R and transmitted amplitude T, what relationship follows from requiring the string height to be continuous at the boundary?",
+   "answer": "Based on the requirement that the height of the wave is continuous at the boundary, the relationship is:\n\n$$1 + R = T$$ [S1]\n\nWhere:\n*   $1$ is the height of the incident wave.\n*   $R$ is the height of the part of the reflected wave that has just been created and begun heading back.\n*   $T$ is the height of the transmitted wave.",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    379,
+    380,
+    381,
+    382,
+    389,
+    390
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9200,
+   "images": 1,
+   "retrieval_s": 2.8,
+   "answer_s": 4.5,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "In the book's derivation of the uncertainty principle for an electron in a box (quantum dot) of length L in its ground state, what are the electron's wavelength and the resulting uncertainty in its momentum?",
+   "answer": "In the ground state of an electron in a box of length $L$, the wavelength is $\\lambda = 2L$ [S1], and the uncertainty in momentum is $\\Delta p = h/L$ [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    894,
+    895,
+    899,
+    900,
+    903,
+    904,
+    932,
+    933
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 10951,
+   "images": 0,
+   "retrieval_s": 4.09,
+   "answer_s": 7.62,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "How does the book express the electric field in terms of the electric potential V in three dimensions, using a gradient?",
+   "answer": "The book expresses the electric field $\\mathbf{E}$ in terms of the electric potential $V$ in three dimensions using the negative gradient as follows [S1]:\n\n$$\\mathbf{E}= - \\nabla V ,$$\n\nwhere $\\nabla$ denotes the gradient operator. This generalizes the one-dimensional relationship $E_{x}= -{\\frac{\\mathrm{d}V}{\\mathrm{d}x}}$, $E_{y}= -{\\frac{\\mathrm{d}V}{\\mathrm{d}y}}$, and $E_{z}= -{\\frac{\\mathrm{d}V}{\\mathrm{d}z}}$ [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    10,
+    592,
+    593,
+    595,
+    596,
+    653
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8363,
+   "images": 2,
+   "retrieval_s": 3.95,
+   "answer_s": 7.92,
+   "ok": true
+  },
+  {
+   "type": "figure",
+   "question": "How does the amount by which the angle sum of a triangle deviates from 180 degrees depend on the triangle's size in a noneuclidean space, as illustrated by cutting an equilateral triangle into four smaller ones?",
+   "answer": "The discrepancy from $180^\\circ$ in the sum of the angles of a triangle is proportional to its area [S1]. Specifically, if a noneuclidean equilateral triangle is cut up into four smaller equilateral triangles, each with $1/4$ the area, the discrepancy is quadrupled when the area is quadrupled [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    443,
+    444,
+    445,
+    455
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8569,
+   "images": 1,
+   "retrieval_s": 2.77,
+   "answer_s": 5.06,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "The wavefunction e^x seems to be a state of definite momentum with imaginary eigenvalue under the momentum operator -i d/dx. How does the book resolve this paradox?",
+   "answer": "The book resolves the paradox by stating that the wavefunction $\\Psi = e^x$ is ruled out because its inner product $\\langle\\Psi|\\Psi\\rangle$ is infinite and therefore undefined [S1]. It argues that while such a function appears to be an eigenstate of the momentum operator with an imaginary eigenvalue, it does not belong to a valid vector space where quantum mechanical principles apply. Valid wavefunctions are typically finite wavepackets or oscillating functions like $e^{ikx}$, which can be made to join smoothly [S1].\n\nThe correct momentum operator is defined as $\\mathcal{O}_p = -i\\hbar \\frac{\\mathrm{d}}{\\mathrm{d}x}$ [S3], not just $-i \\frac{\\mathrm{d}}{\\mathrm{d}x}$.",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    913,
+    914,
+    978,
+    980,
+    988,
+    989
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9158,
+   "images": 0,
+   "retrieval_s": 3.34,
+   "answer_s": 7.52,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "For dry surfaces, what approximate equations does the book give for the maximum force of static friction and for the force of kinetic friction, in terms of the normal force F_n?",
+   "answer": "For dry surfaces, the book gives the following approximate equations:\n\n$$F_{s , m a x}\\approx \\mu_{s}F_{n}$$ [S1]\n\n$$F_{k}\\approx \\mu_{k}F_{n}$$ [S1]\n\nWhere:\n*   $F_{s, max}$ is the maximum force of static friction.\n*   $F_k$ is the force of kinetic friction.\n*   $\\mu_s$ is the coefficient of static friction.\n*   $\\mu_k$ is the coefficient of kinetic friction.\n*   $F_n$ is the normal force.",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    156,
+    157,
+    158,
+    159
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8498,
+   "images": 0,
+   "retrieval_s": 3.47,
+   "answer_s": 4.54,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "A country wants to find very tall people for a basketball team from a pool of 10^8 people. On the graph of the height distribution, the tail above 225 cm is covered by about 35 rectangles, each representing a probability of 0.2 x 10^-7 per cm times 1 cm. What is the probability that a person is over 225 cm, and how many such people are expected in the pool?",
+   "answer": "The probability that a person is over 225 cm is $7 \\times 10^{-7}$, and the expected number of such people in a pool of $10^8$ is 70.\n\nThis is calculated as follows:\n\n- The shaded area under the curve from 225 cm onward represents the probability that a given person is taller than 225 cm [S1].\n- This area corresponds to approximately 35 rectangles, each with an area of $0.2 \\times 10^{-7} \\text{ cm}^{-1} \\times 1 \\text{ cm} = 2 \\times 10^{-8}$ [S1].\n- Total probability: $35 \\times 2 \\times 10^{-8} = 7 \\times 10^{-7}$ [S1].\n- Expected number of people: $(10^8) \\times (7 \\times 10^{-7}) = 70$ [S1].\n\nThus, the probability is $7 \\times 10^{-7}$ and the expected number is 70.",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    863,
+    864,
+    865
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 6135,
+   "images": 2,
+   "retrieval_s": 3.06,
+   "answer_s": 10.91,
+   "ok": true,
+   "calculation": "population_size = 1e8 = 1e+08\nprobability_over_225_cm = 7e-7 = 7e-07\nexpected_number = population_size * probability_over_225_cm = 70"
+  },
+  {
+   "type": "concept",
+   "question": "Why can magnetism, which is a relativistic effect, be strong enough in everyday life to lift a car with an electromagnet even though electrons drift through a wire at only centimeters per second?",
+   "answer": "Magnetism is strong because matter is almost perfectly electrically neutral, causing electric forces to cancel out almost perfectly, leaving magnetic forces as the dominant interaction [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    478,
+    552,
+    675,
+    676,
+    717
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8787,
+   "images": 0,
+   "retrieval_s": 2.93,
+   "answer_s": 7.44,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "In the book's description of NMR (the basis of medical MRI scans) with a large DC magnetic field of about 3 T, how large is the difference in probability between a proton's spin-down and spin-up states once it reaches thermal equilibrium?",
+   "answer": "The difference in probability is approximately $10^{-5}$. [S1]",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    11,
+    12,
+    312,
+    313,
+    993,
+    994,
+    995
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 10317,
+   "images": 0,
+   "retrieval_s": 4.85,
+   "answer_s": 2.83,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "Under what condition are Gauss' law and Coulomb's law mathematically equivalent, and why does the book say Gauss' law is more fundamental for later topics such as generators and radio antennas?",
+   "answer": "Gauss' law and Coulomb's law are mathematically equivalent only under the assumption that all charges are standing still and all fields are constant over time (electrostatics) [S1]. The book states Gauss' law is more fundamental for later topics like generators, inductors, transformers, and radio antennas because these involve cases where Gauss' law remains valid but Coulomb's law does not [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    10,
+    477,
+    649,
+    650,
+    701
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7950,
+   "images": 0,
+   "retrieval_s": 2.78,
+   "answer_s": 4.58,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "According to the book, under what conditions did physicists learn in the twentieth century that one chemical element could be transformed into another?",
+   "answer": "Physicists learned in the twentieth century that one chemical element could be transformed into another under the conditions of extremely high pressure and temperature existing in a nuclear bomb or inside a star [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    14,
+    15,
+    16,
+    17,
+    19,
+    68
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9904,
+   "images": 0,
+   "retrieval_s": 3.58,
+   "answer_s": 2.89,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "How does the book define an inertial frame of reference, and what is an example of a frame that is not inertial?",
+   "answer": "In general relativity, an inertial frame is defined as one using an object that isn’t influenced by anything other than gravity [S1]. A free-falling rock defines such a frame, whereas a book sitting on a desk does not [S1]. An example of a non-inertial frame is a car accelerating or turning; in the driver’s frame, a bowling ball appears to move without apparent reason due to acceleration, unlike in an inertial frame where it remains stationary unless acted upon by a force [S2][S5].",
+   "facts": [
+    false,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    63,
+    64,
+    65,
+    449,
+    450,
+    451,
+    452
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 8614,
+   "images": 1,
+   "retrieval_s": 3.6,
+   "answer_s": 7.52,
+   "ok": false
+  },
+  {
+   "type": "example",
+   "question": "In a stereo crossover circuit, a woofer modeled as a resistor R is driven through a series inductor, with a capacitor in parallel with the woofer. At high frequencies, how does the power drawn by the woofer scale with angular frequency omega, compared with a woofer with only a series inductor?",
+   "answer": "In a stereo crossover circuit where a woofer modeled as a resistor $R$ is driven through a series inductor with a capacitor in parallel [S3], the power drawn by the woofer scales with angular frequency $\\omega$ as $\\omega^{-4}$ at high frequencies [S1]. This is because the total impedance $Z$ of the circuit is given by:\n\n$$Z = Z_{L}+ (Z_{C}^{- 1}+ Z_{R}^{- 1})^{- 1}$$\n\nAt high frequencies, the term $Z_L/Z_C$, which varies as $\\omega^2$, dominates in the expression for the voltage across the resistor:\n\n$${\\tilde{V}}_{R}={\\frac{{\\tilde{V}}_{d}}{1 + Z_{L}/ Z_{C}+ Z_{L}/ Z_{R}}}.$$\n\nSince $V_R \\propto \\omega^{-2}$ and the power is proportional to $I^2 R$, the power drawn by the woofer scales as $\\omega^{-4}$ [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    170,
+    171,
+    555,
+    556,
+    617,
+    639,
+    640
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9441,
+   "images": 2,
+   "retrieval_s": 3.64,
+   "answer_s": 6.5,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "For a monoatomic ideal gas of n atoms, how many degrees of freedom share the kinetic energy, and what is the average kinetic energy in each according to the equipartition theorem (restricted form)?",
+   "answer": "For a monoatomic ideal gas of $n$ atoms, there are **$3n$** degrees of freedom. According to the equipartition theorem (restricted form), the average kinetic energy in each degree of freedom is $\\frac{1}{2}kT$ [S1].\n\n*   **Equation:** $\\frac{1}{2}kT$\n*   **Symbols:**\n    *   $k$: Boltzmann's constant ($1.38 \\times 10^{-23}$ J/K) [S5]\n    *   $T$: Temperature",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    318,
+    319,
+    333,
+    334,
+    335,
+    336
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9093,
+   "images": 0,
+   "retrieval_s": 3.31,
+   "answer_s": 6.71,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "What does Fermat's principle of least time say about the path light takes between two points, and what does it imply about the angles for a reflected ray?",
+   "answer": "Fermat’s principle of least time states that of all conceivable paths light could follow from one point to another, the only physically possible path is the one that takes the least time [S2]. For reflection, this implies that the quickest path is the one with equal angles of incidence and reflection [S2].\n\nThe governing equation for minimizing travel time in refraction (though not explicitly written as an equation in the text) is described conceptually: if a ray follows an unbent path in a slower medium, it travels a longer distance; by bending correctly, it reduces the distance covered in the slower medium to minimize total time [S5]. Snell’s law gives exactly the set of angles that minimizes this time [S5].\n\nIn specular reflection, the principle implies:\n- The actual path (solid line) obeys equal angles of incidence and reflection [S2].\n- Alternative paths (dashed lines) do not obey the principle and are not physically possible [S2].\n\nThus, Fermat’s principle governs both reflection and refraction by selecting the path of least time.",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    778,
+    779,
+    811
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7306,
+   "images": 2,
+   "retrieval_s": 3.62,
+   "answer_s": 8.73,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "In the book's argument about alpha particles scattered from gold versus copper nuclei at the same angle (momentum change proportional to Z/r), by what factor is the area of the 'dartboard ring' (and hence the scattering cross-section) for gold larger than for copper?",
+   "answer": "The area of the dartboard ring for gold is larger than for copper by a factor equal to $(Z_{\\text{gold}}/Z_{\\text{copper}})^2$ [S2].\n\nIn this context:\n- $Z_{\\text{gold}}$ is the atomic number (charge) of gold.\n- $Z_{\\text{copper}}$ is the atomic number (charge) of copper.\n- The factor $(Z_{\\text{gold}}/Z_{\\text{copper}})^2$ represents the square of the ratio of the enlargement factors, as the area scales with the square of the linear dimension [S2].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    503,
+    504,
+    505
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 7195,
+   "images": 0,
+   "retrieval_s": 3.51,
+   "answer_s": 7.09,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "A digital signal uses square pulses lasting one microsecond to represent 1s. According to the classical frequency-time uncertainty relation discussed in the book, what is the minimum spread in the signal's frequency, and what term for a channel's speed does this explain?",
+   "answer": "The minimum spread in the signal's frequency is at least on the order of **1 MHz**. This explains why we use the term **\"bandwidth\"** to describe the speed of a communication channel [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    998
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 1838,
+   "images": 0,
+   "retrieval_s": 3.06,
+   "answer_s": 2.47,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "In the book's example relating units of electric field, electric field was first defined in newtons per coulomb but a calculation gave volts per meter. How does the book show these units are consistent?",
+   "answer": "The book shows that volts per meter (V/m) and newtons per coulomb (N/C) are equivalent by using the definition of potential as electrical energy per unit charge, which gives V = J/C [S1]. Since work equals force times distance (J = N · m), substituting this into the unit expression yields:\n\n$$\\frac{\\mathrm{V}}{\\mathrm{m}}=\\frac{\\mathrm{J/C}}{\\mathrm{m}}=\\frac{\\mathrm{J}}{\\mathrm{C}\\cdot \\mathrm{m}}$$ [S1]\n\nReplacing joules with newtons·meters gives:\n\n$$\\begin{array}{r l}{{\\frac{\\mathrm{V}}{\\mathrm{m}}}={\\frac{\\mathrm{N}\\cdot \\mathrm{m}}{\\mathrm{C}\\cdot \\mathrm{m}}}}&{{}}\\\\{={\\frac{\\mathrm{N}}{\\mathrm{C}}}}&{{}}\\end{array}$$ [S1]",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    591,
+    592,
+    593,
+    608,
+    609,
+    715
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9063,
+   "images": 1,
+   "retrieval_s": 4.29,
+   "answer_s": 8.0,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "In the book's example of an unequal elastic collision, a 1-kg ball initially at rest is hit by an 8-kg ball moving at 0.9 m/s (same direction of motion before and after, velocities in the same frame). What are the two balls' velocities after the collision?",
+   "answer": "In the non-relativistic example described in the document, where an 8-kg ball moving at 0.9 m/s collides with a 1-kg ball initially at rest, the velocities after the collision are:\n\n*   **Small ball (1 kg):** 1.6 m/s [S1]\n*   **Big ball (8 kg):** 0.7 m/s [S1]",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    429,
+    430,
+    431,
+    432
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 6982,
+   "images": 0,
+   "retrieval_s": 2.12,
+   "answer_s": 12.98,
+   "ok": true,
+   "calculation": "m_small_kg = 1.0\nv_small_initial_m_s = 0.0\nm_big_kg = 8.0\nv_big_initial_m_s = 0.9\nv_small_final_m_s = ((m_small_kg - m_big_kg) / (m_small_kg + m_big_kg)) * v_small_initial_m_s + (2 * m_big_kg / (m_small_kg + m_big_kg)) * v_big_initial_m_s = 1.6\nv_big_final_m_s = ((m_big_kg - m_small_kg) / (m_big_kg + m_small_kg)) * v_big_initial_m_s + (2 * m_small_kg / (m_big_kg + m_small_kg)) * v_small_initial_m_s = 0.7"
+  },
+  {
+   "type": "concept",
+   "question": "How can an optical coating on glass be designed to produce a very weak reflected light wave, according to the analogy with waves on a rope with a middle segment?",
+   "answer": "According to the document, an optical coating produces a very weak reflected light wave through **destructive interference** between two reflected pulses [S1]. This occurs when the thickness of the middle segment (the coating) is chosen correctly so that the two reflections are **out of phase**, specifically by half a wavelength ($\\lambda/2$), leading to cancellation [S1][S3].\n\nThe analogy with waves on a rope involves three dissimilar pieces of string:\n*   The first reflection occurs at the air-coating boundary (uninverted, as it reflects back into a slower medium) [S1][S2].\n*   The second reflection occurs at the coating-glass boundary (inverted, as it reflects back into a faster medium) [S1][S2].\n*   Because one pulse is inverted and the other is not, they can interfere destructively if their path difference corresponds to $\\lambda/2$ [S1].\n\nThe document notes that visible light consists of short sinusoidal wave-trains, and by adjusting the coating thickness, destructive interference can be arranged for these waves [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    379,
+    382,
+    383,
+    384
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8021,
+   "images": 2,
+   "retrieval_s": 2.13,
+   "answer_s": 9.81,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "Under what conditions is the tension throughout a rope that passes over a pulley approximately the same on both sides?",
+   "answer": "The tension throughout a rope that passes over a pulley is approximately equal if the **pulley has negligible mass** and there is **not too much friction** [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    163,
+    164,
+    171,
+    172,
+    389,
+    390,
+    447,
+    448,
+    626
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 12479,
+   "images": 2,
+   "retrieval_s": 3.92,
+   "answer_s": 4.28,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "While water is being brought to a boil on a stove, why does the thermometer reading stick at 100 degrees C during boiling, and where does the burner's energy go?",
+   "answer": "The temperature sticks at $100^\\circ\\text{C}$ because boiling requires an increase in electrical energy to separate atoms moving away from each other. This energy increases the potential energy of the atoms, not their kinetic energy, which is what the thermometer measures [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    112,
+    282,
+    313,
+    314,
+    614,
+    615,
+    722
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9573,
+   "images": 0,
+   "retrieval_s": 4.15,
+   "answer_s": 5.7,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "A convenience store uses a diverging mirror of focal length 3.0 m, and the farthest wall is 7.0 m from the mirror. How far from the mirror is the image of that wall, and by what factor is the image reduced?",
+   "answer": "The image of the wall is **2.1 m** from the mirror, and it is reduced by a factor of **0.3**.\n\nThis result follows from applying the mirror equation:\n\n$$\n\\frac{1}{f} = \\frac{1}{d_i} - \\frac{1}{d_o}\n$$\n\nwhere:\n- $ f = 3.0 \\, \\text{m} $ (positive for diverging mirrors in this book’s convention),\n- $ d_o = 7.0 \\, \\text{m} $,\n- $ d_i $ is the image distance.\n\nSolving for $ d_i $:\n\n$$\nd_i = \\left( \\frac{1}{f} + \\frac{1}{d_o} \\right)^{-1} = \\left( \\frac{1}{3.0} + \\frac{1}{7.0} \\right)^{-1} = 2.1 \\, \\text{m}\n$$\n\nThe magnification (reduction factor) is:\n\n$$\nM = \\frac{d_i}{d_o} = \\frac{2.1}{7.0} = 0.3\n$$\n\nThus, the image is reduced by a factor of **0.3**, meaning it is smaller by 70%.",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    784,
+    785,
+    786,
+    787,
+    788,
+    789,
+    796,
+    797
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9136,
+   "images": 1,
+   "retrieval_s": 3.53,
+   "answer_s": 12.26,
+   "ok": true,
+   "calculation": "f_m = 3.0\nd_o_m = 7.0\nf_si = f_m * 1000.0 = 3000\nd_o_si = d_o_m * 1000.0 = 7000\nd_i_si = (1/f_si + 1/d_o_si)**-1 = 2100\nreduction_factor = d_i_si / d_o_si = 0.3"
+  },
+  {
+   "type": "example",
+   "question": "Show how the relativistic energy E = m gamma c^2 satisfies the correspondence principle: what is the kinetic energy in terms of gamma, and what does it reduce to at speeds small compared with c?",
+   "answer": "The relativistic kinetic energy $KE$ is defined as the difference between the total mass-energy $\\mathcal{E}$ and the rest mass-energy:\n$$KE = \\mathcal{E}(v) - \\mathcal{E}(v=0) = m\\gamma c^2 - mc^2 = m(\\gamma - 1)c^2.$$\n\nAt speeds small compared to $c$, using the approximation $\\gamma \\approx 1 + v^2/2c^2$, the kinetic energy reduces to:\n$$KE \\approx m(1 + \\frac{v^2}{2c^2} - 1)c^2 = \\frac{1}{2}mv^2.$$",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    69,
+    433,
+    434,
+    435,
+    436,
+    437
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9830,
+   "images": 0,
+   "retrieval_s": 3.29,
+   "answer_s": 8.02,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "Mr. Nelson's 1400-kg Nissan rear-ends Ms. Chang's stationary 2400-kg Cadillac, and the cars skid together with a joint velocity of 30 km/h immediately after impact. He claims he was going 55 km/h. What was his actual speed before the crash?",
+   "answer": "Mr. Nelson's actual speed before the crash was **81.4 km/h**.\n\nThe governing equation for conservation of momentum in this perfectly inelastic collision is:\n$$v = \\left(1 + \\frac{m_{C}}{m_{N}}\\right) v^{\\prime}$$\nwhere:\n*   $v$ is Mr. Nelson's velocity before the crash ($81.4 \\text{ km/h}$).\n*   $m_{N}$ is the mass of Mr. Nelson's Nissan ($1400 \\text{ kg}$).\n*   $m_{C}$ is the mass of Ms. Chang's Cadillac ($2400 \\text{ kg}$).\n*   $v^{\\prime}$ is their joint velocity after the crash ($30 \\text{ km/h}$).\n\nMr. Nelson was lying; he claimed to be going $55 \\text{ km/h}$.",
+   "facts": [
+    false
+   ],
+   "declined": false,
+   "pages": [
+    138,
+    430,
+    431
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 4311,
+   "images": 0,
+   "retrieval_s": 4.72,
+   "answer_s": 7.42,
+   "ok": false,
+   "calculation": "m_nissan_kg = 1400.0\nm_cadillac_kg = 2400.0\nv_prime_km_hr = 30.0\nv_claimed_km_hr = 55.0\nv_actual_km_hr = (1 + m_cadillac_kg / m_nissan_kg) * v_prime_km_hr = 81.4286"
+  },
+  {
+   "type": "concept",
+   "question": "What two rules does the reflection of light from a mirror obey?",
+   "answer": "The reflection of light from a mirror obeys the following two rules [S1]:\n\n• The angle of the reflected ray is the same as that of the incident ray.  \n• The reflected ray lies in the plane containing the incident ray and the normal (perpendicular) line. This plane is known as the plane of incidence.",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    774,
+    775,
+    776,
+    779,
+    780,
+    797
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7876,
+   "images": 2,
+   "retrieval_s": 3.37,
+   "answer_s": 7.25,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "Below what value of the quality factor Q is a damped system overdamped and non-oscillating, and what Q are most cars' shock absorbers designed to have?",
+   "answer": "A damped system is overdamped and non-oscillating when $Q < 1/2$ [S3]. Most cars' shock absorbers are designed with $Q \\approx 1/2$ [S3].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    179,
+    180,
+    185,
+    187,
+    189,
+    190,
+    624
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8914,
+   "images": 1,
+   "retrieval_s": 5.44,
+   "answer_s": 11.52,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "What experimental observation tells us that a beam of light has no electric charge?",
+   "answer": "Experiments show that **electric and magnetic fields do not deflect light beams** [S1].\n\nThis implies that light has no electric charge, since charged particles would be affected by such fields.",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    489,
+    490,
+    491,
+    655,
+    774,
+    775
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7460,
+   "images": 1,
+   "retrieval_s": 5.0,
+   "answer_s": 8.78,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "When a diffraction situation is scaled up or down uniformly, on what unitless ratio of wavelength and obstacle dimension do the diffraction angles depend?",
+   "answer": "The diffraction angles depend only on the unitless ratio $\\lambda/d$ [S1]. Here, $\\lambda$ is the wavelength of the wave and $d$ is some dimension of the diffracting objects, such as the center-to-center spacing between slits [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    814,
+    816,
+    818,
+    819,
+    820,
+    821,
+    824
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8442,
+   "images": 0,
+   "retrieval_s": 4.84,
+   "answer_s": 7.66,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "A box is placed on a frictionless horizontal surface and topples over in a complicated tumbling motion, possibly bouncing. What can be said about the path of its center of mass, and why?",
+   "answer": "The center of mass travels vertically [S1]. This occurs because the only forces acting on the box are the upward force from the table and the downward gravitational force, both of which act along the vertical (z) axis. Consequently, only the z-component of the box's momentum can change, meaning the horizontal components of momentum remain constant [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    142,
+    143,
+    144,
+    145,
+    146,
+    199,
+    200
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9080,
+   "images": 2,
+   "retrieval_s": 3.85,
+   "answer_s": 9.17,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What causes a spinning baseball to curve in flight, a phenomenon known as the Magnus effect?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    150
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 1710,
+   "images": 0,
+   "retrieval_s": 3.48,
+   "answer_s": 4.41,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "Why does a water droplet skitter across a very hot pan instead of boiling away immediately, known as the Leidenfrost effect?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    112,
+    282,
+    614,
+    615,
+    722
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 6125,
+   "images": 0,
+   "retrieval_s": 3.67,
+   "answer_s": 1.91,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What is the Mpemba effect, in which hot water is claimed to freeze faster than cold water?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    313,
+    314
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 1671,
+   "images": 0,
+   "retrieval_s": 3.78,
+   "answer_s": 2.1,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What is the Josephson effect in superconductors?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    544
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 1857,
+   "images": 0,
+   "retrieval_s": 4.31,
+   "answer_s": 1.76,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What is the Casimir effect, the attraction between two uncharged metal plates in vacuum?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    489,
+    490,
+    616,
+    617,
+    875,
+    877
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 7449,
+   "images": 2,
+   "retrieval_s": 3.4,
+   "answer_s": 4.71,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What is the Sagnac effect, and how is it used in ring laser gyroscopes?",
+   "answer": "The provided document does not contain a definition or explanation of what the Sagnac effect is. It only mentions that the ring laser gyroscope measures rotation based on this effect [S1] and detects differences in travel time due to relativistic effects [S2]. The document also does not explain how it is used beyond stating that the device uses light interference to detect rotation-induced phase shifts [S1] or detects differences in travel time [S2].\n\nI couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    413
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 1610,
+   "images": 2,
+   "retrieval_s": 4.27,
+   "answer_s": 4.55,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What is the Seebeck effect, in which a temperature difference across a junction of two metals produces a voltage, used in thermocouples?",
+   "answer": "The provided document does not contain information about the Seebeck effect or thermocouples. It only discusses Ohm's law and current-conducting properties [S1].",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    550
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 1101,
+   "images": 0,
+   "retrieval_s": 3.76,
+   "answer_s": 4.37,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What was the Franck-Hertz experiment, and what did it show about atomic energy levels?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    929,
+    930,
+    931
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 1892,
+   "images": 0,
+   "retrieval_s": 3.74,
+   "answer_s": 2.75,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What is the Lamb shift in the hydrogen atom spectrum?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    369,
+    370,
+    929
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 3884,
+   "images": 0,
+   "retrieval_s": 3.74,
+   "answer_s": 2.07,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What does the Reynolds number tell you about a fluid flow, for example whether it is laminar or turbulent?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    315,
+    316
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 1872,
+   "images": 0,
+   "retrieval_s": 4.39,
+   "answer_s": 1.94,
+   "ok": true
+  }
+ ],
+ "settings": [
+  "generation.answer_style=[\"calculator\"]"
+ ]
+}
