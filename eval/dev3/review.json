@@ -8,6 +8,10 @@
    "53": {
     "index": 0,
     "reason": "'least time' is already in the question."
+   },
+   "23": {
+    "index": 1,
+    "reason": "Fixed 2026-12-20 after the first dev3 runs (failures read, as allowed on development data): Joule measured a temperature difference; 'heat' is not part of the answer the page gives (p. 76), and correct answers do not use the word."
    }
   },
   "unanswerable": {
@@ -25,6 +29,15 @@
     9,
     10
    ]
+  },
+  "widen_keys": {
+   "65": {
+    "index": 0,
+    "add": [
+     "81"
+    ],
+    "reason": "Fixed 2026-12-20 after the first dev3 runs (failures read, as allowed on development data): (1 + 2400/1400) × 30 km/h = 81.4 km/h; the book rounds it to 80 (p. 138). 81 is the same result."
+   }
   }
  },
  "university-physics-volume-2": {
@@ -68,6 +81,10 @@
      2
     ],
     "reason": "'half' (half-wave) and 'zero' are already in the question."
+   },
+   "13": {
+    "index": 0,
+    "reason": "Fixed 2026-12-20 after the first dev3 runs (failures read, as allowed on development data): 'perpendicular'/'transverse' is the section's conclusion, not what the question asks: the page says the x-component 'cannot vary with x', so it is zero for the wave. Replaced, see add_keys."
    }
   },
   "add_keys": {
@@ -83,6 +100,19 @@
      "-î"
     ],
     "reason": "The direction the page prints."
+   },
+   "13": {
+    "fact": [
+     "cannot vary",
+     "can not vary",
+     "does not vary",
+     "not vary",
+     "zero",
+     "E_x = 0",
+     "E_x(x,t) = 0",
+     "Ex = 0"
+    ],
+    "reason": "Fixed 2026-12-20 after the first dev3 runs (failures read, as allowed on development data): what the page says about E_x (p. 676)."
    }
   },
   "unanswerable": {
@@ -99,6 +129,48 @@
     12
    ],
    "checked": "Topic names searched in every page's text. Dropped: 1 (the book mentions the photoelectric effect, p. 449) and 7 (Young's double-slit fringes are described, p. 674). Kept the first 10 of the rest; 'Bohr' appears only in a homework problem and the constants table (no 13.6 eV), 'Compton' only in the constants table, 'laser' only as a device (no stimulated emission)."
+  },
+  "widen_keys": {
+   "17": {
+    "index": 0,
+    "add": [
+     "8.24 × 10^-8",
+     "8.24×10^-8",
+     "8.24 \\times 10^{-8}",
+     "8.24e-8"
+    ],
+    "reason": "Fixed 2026-12-20 after the first dev3 runs (failures read, as allowed on development data): 8.25e-8 N comes from the book's rounded ε0 = 8.85e-12; with k = 8.988e9 N·m²/C² the same sum gives 8.24e-8 N. Both are right."
+   },
+   "21": {
+    "index": 0,
+    "add": [
+     "C_p - C_V = R",
+     "C_p − C_V = R",
+     "Cp - CV = R",
+     "C_p-C_V=R",
+     "C_{p} - C_{V} = R"
+    ],
+    "reason": "Fixed 2026-12-20 after the first dev3 runs (failures read, as allowed on development data): C_p − C_V = R is the same relation as C_p = C_V + R, rearranged."
+   },
+   "51": {
+    "index": 0,
+    "add": [
+     "direction of the electrical field",
+     "same direction as the electrical field",
+     "along the electrical field"
+    ],
+    "reason": "Fixed 2026-12-20 after the first dev3 runs (failures read, as allowed on development data): the page itself says 'electrical field' (p. 378)."
+   },
+   "109": {
+    "index": 0,
+    "add": [
+     "6.12 cm",
+     "6.12cm",
+     "0.0612 m",
+     "6.12"
+    ],
+    "reason": "Fixed 2026-12-20 after the first dev3 runs (failures read, as allowed on development data): the book misprints the result: 3.00e8 / (2 × 2.45e9) = 0.0612 m = 6.12 cm, but p. 695 prints 6.02 cm. Both are accepted, the printed value because a model may quote the book."
+   }
   }
  }
 }

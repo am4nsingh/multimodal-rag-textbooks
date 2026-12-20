@@ -1,7 +1,7 @@
 """Build the third development set from the writers' drafts and the recorded review.
 
 Drafts in draw order, with the review's decisions from review.json (rejected questions,
-keys dropped or added, and why); unanswerable questions from the writers' proposals whose
+keys dropped, added or given more accepted spellings, and why); unanswerable questions from the writers' proposals whose
 topic the book does not cover.
 
     python eval/dev3/build_devset.py    # writes questions_dev3_up2.json, questions_dev3_sn.json
@@ -27,8 +27,12 @@ if __name__ == "__main__":
                 continue
             if n in r["reject"]:
                 continue
-            facts = list(q["key_facts"])
+            facts = [list(f) for f in q["key_facts"]]
             notes = []
+            if n in r.get("widen_keys", {}):  # more spellings for a key; draft indices
+                w = r["widen_keys"][n]
+                facts[w["index"]] += [x for x in w["add"] if x not in facts[w["index"]]]
+                notes.append("widened key: " + w["reason"])
             if n in r.get("drop_keys", {}):
                 drop = r["drop_keys"][n]["index"]
                 drop = drop if isinstance(drop, list) else [drop]

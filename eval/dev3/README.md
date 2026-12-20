@@ -41,6 +41,22 @@ itself must not be used to find out why.
 `python eval/dev3/build_devset.py` rebuilds the question files from the drafts and
 `review.json`.
 
+## Keys fixed after the first runs
+
+The first runs' failures were read (allowed here, since this is development data). Seven
+keys turned out to reject right answers and were fixed on 2026-12-20, each with its reason
+in `review.json` (`widen_keys`, `drop_keys`, `add_keys`):
+
+| Book, draw | Question | Change | Why |
+|---|---|---|---|
+| Vol. 2, 21 | C_p and C_V of an ideal gas | also accept C_p − C_V = R | the same relation, rearranged |
+| Vol. 2, 51 | direction of conventional current | also accept "electrical field" | the page's own word (p. 378) |
+| Vol. 2, 13 | Gauss's law and E_x of a plane wave | "perpendicular / transverse" replaced by "cannot vary / zero / E_x = 0" | the question asks about E_x; that is what the page says of it (p. 676) |
+| *Simple Nature*, 23 | Joule's honeymoon measurement | "heat" dropped | he measured a temperature difference; the page's answer does not need the word |
+| Vol. 2, 17 | Coulomb force in hydrogen | also accept 8.24 × 10⁻⁸ N | the book's 8.25 comes from a rounded ε₀; k = 8.988 × 10⁹ gives 8.24 |
+| Vol. 2, 109 | microwave hot spots | also accept 6.12 cm | **the book misprints it**: 3.00 × 10⁸ / (2 × 2.45 × 10⁹) = 6.12 cm, p. 695 prints 6.02 cm |
+| *Simple Nature*, 65 | Mr. Nelson's speed | also accept 81 | (1 + 2400/1400) × 30 = 81.4 km/h; the book rounds to 80 |
+
 ## License
 
 The questions quote short facts from *University Physics Volume 2* by Ling, Sanny and Moebs,

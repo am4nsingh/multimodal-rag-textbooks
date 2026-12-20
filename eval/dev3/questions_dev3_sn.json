@@ -378,15 +378,12 @@
   "key_facts": [
    [
     "temperature"
-   ],
-   [
-    "heat"
    ]
   ],
   "evidence_pages": [
    76
   ],
-  "review": "kept"
+  "review": "dropped key: Fixed 2026-12-20 after the first dev3 runs (failures read, as allowed on development data): Joule measured a temperature difference; 'heat' is not part of the answer the page gives (p. 76), and correct answers do not use the word."
  },
  {
   "type": "equation",
@@ -1025,13 +1022,14 @@
   "question": "Mr. Nelson's 1400-kg Nissan rear-ends Ms. Chang's stationary 2400-kg Cadillac, and the cars skid together with a joint velocity of 30 km/h immediately after impact. He claims he was going 55 km/h. What was his actual speed before the crash?",
   "key_facts": [
    [
-    "80"
+    "80",
+    "81"
    ]
   ],
   "evidence_pages": [
    138
   ],
-  "review": "kept"
+  "review": "widened key: Fixed 2026-12-20 after the first dev3 runs (failures read, as allowed on development data): (1 + 2400/1400) × 30 km/h = 81.4 km/h; the book rounds it to 80 (p. 138). 81 is the same result."
  },
  {
   "type": "concept",

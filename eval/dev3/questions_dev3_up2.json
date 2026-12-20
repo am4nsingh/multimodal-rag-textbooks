@@ -246,22 +246,28 @@
   "question": "For a plane electromagnetic wave travelling along the x-axis in free space, what does Gauss's law applied to a small box imply about the x-component of the electric field, and which components of E are therefore nonzero?",
   "key_facts": [
    [
-    "perpendicular",
-    "transverse"
-   ],
-   [
     "E_y",
     "Ey",
     "E_{y}",
     "y-component",
     "y and z",
     "y- and z-"
+   ],
+   [
+    "cannot vary",
+    "can not vary",
+    "does not vary",
+    "not vary",
+    "zero",
+    "E_x = 0",
+    "E_x(x,t) = 0",
+    "Ex = 0"
    ]
   ],
   "evidence_pages": [
    676
   ],
-  "review": "kept"
+  "review": "dropped key: Fixed 2026-12-20 after the first dev3 runs (failures read, as allowed on development data): 'perpendicular'/'transverse' is the section's conclusion, not what the question asks: the page says the x-component 'cannot vary with x', so it is zero for the wave. Replaced, see add_keys.; added key: Fixed 2026-12-20 after the first dev3 runs (failures read, as allowed on development data): what the page says about E_x (p. 676)."
  },
  {
   "type": "example",
@@ -334,13 +340,17 @@
     "8.25 × 10^-8",
     "8.25×10^-8",
     "8.25 \\times 10^{-8}",
-    "8.25e-8"
+    "8.25e-8",
+    "8.24 × 10^-8",
+    "8.24×10^-8",
+    "8.24 \\times 10^{-8}",
+    "8.24e-8"
    ]
   ],
   "evidence_pages": [
    193
   ],
-  "review": "kept"
+  "review": "widened key: Fixed 2026-12-20 after the first dev3 runs (failures read, as allowed on development data): 8.25e-8 N comes from the book's rounded ε0 = 8.85e-12; with k = 8.988e9 N·m²/C² the same sum gives 8.24e-8 N. Both are right."
  },
  {
   "type": "equation",
@@ -425,7 +435,12 @@
     "CV + R",
     "C_V+R",
     "C_{V} + R",
-    "CV+R"
+    "CV+R",
+    "C_p - C_V = R",
+    "C_p − C_V = R",
+    "Cp - CV = R",
+    "C_p-C_V=R",
+    "C_{p} - C_{V} = R"
    ],
    [
     "d/2 R",
@@ -439,7 +454,7 @@
   "evidence_pages": [
    132
   ],
-  "review": "kept"
+  "review": "widened key: Fixed 2026-12-20 after the first dev3 runs (failures read, as allowed on development data): C_p − C_V = R is the same relation as C_p = C_V + R, rearranged."
  },
  {
   "type": "example",
@@ -877,7 +892,10 @@
     "direction positive",
     "direction of the field",
     "in the direction of E",
-    "positive charge"
+    "positive charge",
+    "direction of the electrical field",
+    "same direction as the electrical field",
+    "along the electrical field"
    ],
    [
     "opposite"
@@ -886,7 +904,7 @@
   "evidence_pages": [
    378
   ],
-  "review": "kept"
+  "review": "widened key: Fixed 2026-12-20 after the first dev3 runs (failures read, as allowed on development data): the page itself says 'electrical field' (p. 378)."
  },
  {
   "type": "example",
@@ -1746,13 +1764,17 @@
     "6.02 cm",
     "6.02cm",
     "0.0602 m",
-    "6.02"
+    "6.02",
+    "6.12 cm",
+    "6.12cm",
+    "0.0612 m",
+    "6.12"
    ]
   ],
   "evidence_pages": [
    695
   ],
-  "review": "kept"
+  "review": "widened key: Fixed 2026-12-20 after the first dev3 runs (failures read, as allowed on development data): the book misprints the result: 3.00e8 / (2 × 2.45e9) = 0.0612 m = 6.12 cm, but p. 695 prints 6.02 cm. Both are accepted, the printed value because a model may quote the book."
  },
  {
   "type": "equation",
