@@ -10,7 +10,8 @@ For each step of the ladder (eval/run_ladder.sh) and each question set it prints
   vs previous  exact McNemar test against the step before, on the same questions (majority
                results). p < 0.05 means the difference is unlikely to be chance.
 
-Answers are scored with the current answer keys, so a key fix applies to every run.
+Answers are scored with the current scorer and answer keys, so a fix applies to every
+run.
 
     python eval/report.py            # development and held-out sets
     python eval/report.py --sets dev
@@ -28,7 +29,9 @@ from typing import Dict, List, Optional
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from src.evaluation.quick_eval import declined, has_fact  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from src.evaluation import quick_eval  # noqa: E402
 
 RUNGS = [
     ("L0_naive", "Naive RAG: pypdf text, 1000/200 chunks, top-5 meaning search"),
@@ -87,6 +90,16 @@ def mcnemar(a: List[bool], b: List[bool]) -> Optional[float]:
     return min(1.0, p)
 
 
+def questions(set_name: str) -> List[Dict]:
+    return json.loads(Path(QUESTIONS[set_name]).read_text(encoding="utf-8"))
+
+
+def verdict(scorer, q: Dict, answer: str) -> bool:
+    if q.get("unanswerable"):
+        return scorer.declined(answer)
+    return bool(q["key_facts"]) and all(scorer.has_fact(answer, a) for a in q["key_facts"])
+
+
 def load(set_names: List[str], rung: str) -> Optional[List[Dict]]:
     """One list of scored rows per repeat, the set files concatenated in a fixed order."""
     repeats = []
@@ -97,12 +110,10 @@ def load(set_names: List[str], rung: str) -> Optional[List[Dict]]:
             if not path.exists():
                 rows = None
                 break
-            qs = json.loads(Path(QUESTIONS[s]).read_text(encoding="utf-8"))
+            qs = questions(s)
             for q, r in zip(qs, json.loads(path.read_text(encoding="utf-8"))["rows"]):
-                gave_up = declined(r["answer"])
-                ok = gave_up if q.get("unanswerable") else (
-                    bool(q["key_facts"]) and all(has_fact(r["answer"], a) for a in q["key_facts"]))
-                rows.append({"ok": ok, "unanswerable": bool(q.get("unanswerable")),
+                rows.append({"ok": verdict(quick_eval, q, r["answer"]),
+                             "unanswerable": bool(q.get("unanswerable")),
                              "type": q.get("type", ""),
                              "seconds": r["retrieval_s"] + r["answer_s"]})
         if rows is None:
@@ -123,7 +134,8 @@ def main() -> None:
         return
     for set_key in args.sets:
         print(f"\n### {set_key}\n")
-        print("| Step | Correct (mean, range) | 95% CI | Declined | Seconds | vs previous |")
+        print("| Step | Correct (mean, range) | 95% CI "
+              "| Declined | Seconds | vs previous |")
         print("|---|---|---|---|---|---|")
         previous = None
         for rung, label in RUNGS:
@@ -173,8 +185,8 @@ def summarise(repeats: List[List[Dict]]) -> Dict:
 
 def report_variants() -> None:
     print("\n### Candidate changes, second development set\n")
-    print("| Variant | Correct (mean, range) | 95% CI | Worked examples | Declined | Seconds "
-          "| vs full: won / lost, p |")
+    print("| Variant | Correct (mean, range) | 95% CI "
+          "| Worked examples | Declined | Seconds | vs full: won / lost, p |")
     print("|---|---|---|---|---|---|---|")
     base = load(["dev2"], "full")
     base_majority = summarise(base)["majority"] if base else None
@@ -194,7 +206,8 @@ def report_variants() -> None:
         spread = f"{min(counts)}–{max(counts)}" if len(counts) > 1 else "1 run"
         ex, n_ex = r["examples"]
         dec, n_dec = r["declined"]
-        print(f"| {label} | {mean:.1f}/{n} ({mean / n:.0%}), {spread} | {low:.0%}–{high:.0%} "
+        print(f"| {label} | {mean:.1f}/{n} ({mean / n:.0%}), {spread} "
+              f"| {low:.0%}–{high:.0%} "
               f"| {ex:.1f}/{n_ex} | {dec:.1f}/{n_dec} | {r['seconds']:.1f} | {versus} |")
 
 
