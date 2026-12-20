@@ -8,11 +8,12 @@ examples, and get answers with page citations. Everything runs locally on one la
 Physics Volume 1*), it answers **36.7 of 40** questions correctly (mean of 3 runs), and
 declines all 8 questions the book cannot answer, in about 10 s per question. A plain
 "naive RAG" with the same model gets 32.3 of 40 on the same questions. On 40 questions that
-difference is not statistically significant. Where the pipeline clearly pays off is books
-whose PDF text is hard to read (maths in symbol fonts, drawn formulas, tables). The test
-set on two more unseen books is in
-[docs/RESULTS_AND_DECISIONS.md](docs/RESULTS_AND_DECISIONS.md#test-set-two-unseen-books),
-with how every number was measured and what was tried and dropped.
+difference is not statistically significant. On a final test set of 145 questions about two
+more unseen books, written by another model and run once, it gets **124 (86 %)** against
+naive RAG's 118, and declines all 20 unanswerable questions. Where the pipeline clearly pays
+off is books whose PDF text is hard to read (maths in symbol fonts, drawn formulas,
+tables). How every number was measured, and what was tried and dropped:
+[docs/RESULTS_AND_DECISIONS.md](docs/RESULTS_AND_DECISIONS.md).
 
 **New to the project?** Read [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) first. It explains
 every step in plain words and says where the code for each step is.
@@ -105,7 +106,8 @@ Correct answers, mean of 3 runs (range in brackets). Details:
 | Book and question set | Naive RAG | This pipeline |
 |---|---|---|
 | **Held-out**: OpenStax *University Physics Vol. 1*, 40 questions, frozen before the pipeline read the book | 32.3 (31–34) | **36.7 (36–37)** |
-| **Test**: *University Physics Vol. 2* and *Simple Nature*, 145 questions by another model, run once | see results | see results |
+| **Test**: *University Physics Vol. 2*, 85 questions by another model, run once | 61 | **67** |
+| **Test**: *Simple Nature* (LaTeX, different publisher), 60 questions, run once | 57 | **57** |
 | Second development set: Vol. 1, other pages, 134 questions | 107 (1 run) | 122.0 (120–125) |
 | Development book: 783-page fluid mechanics book (copyrighted, not included), 101 questions | 53.7 (52–55) | 101.0 (101–101) |
 

@@ -1,0 +1,1677 @@
+{
+ "summary": {
+  "correct": 0.95,
+  "facts": 0.95,
+  "declined_unanswerable": 1.0,
+  "wrongly_declined": 0.0,
+  "page_hit": 1.0,
+  "first_source_hit": 0.917,
+  "context_chars": 7392.071,
+  "retrieval_s": 3.678,
+  "answer_s": 6.32,
+  "by_type": {
+   "equation": "16/16",
+   "example": "17/18",
+   "concept": "18/20",
+   "figure": "6/6",
+   "unanswerable": "10/10"
+  }
+ },
+ "rows": [
+  {
+   "type": "equation",
+   "question": "A resistor is driven by an AC current with amplitude I_o and a voltage with amplitude V_o (in phase with the current), and the oscillation period is T. What total energy is transferred into the resistor over one full cycle?",
+   "answer": "The total energy transferred over one full cycle is:\n\n$$E = \\frac{I_{\\mathrm{o}}V_{\\mathrm{o}}T}{2}$$\n\nwhere $I_{\\mathrm{o}}$ and $V_{\\mathrm{o}}$ are the amplitudes of the current and voltage, respectively, and $T$ is the period [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    634,
+    635,
+    636,
+    637,
+    638
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9540,
+   "images": 1,
+   "retrieval_s": 1.62,
+   "answer_s": 8.25,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "In the book's example about Newton's apple, the moon orbits once in 27.3 days at a center-to-center distance 60 times the earth's radius. Using g = v^2/r for the circular orbit, what is the strength of the earth's gravitational field at the moon's distance, and how many times weaker is it than the field at the earth's surface?",
+   "answer": "The strength of the Earth's gravitational field at the Moon's distance is **$2.72 \\times 10^{-3} \\text{ m/s}^2$** [S1]. It is **3600 times weaker** than the gravitational field at the Earth's surface [S1].\n\nThe governing equation for the circular orbit condition used to determine this strength is:\n$$g = v^2/r$$ [S1]\n\nWhere:\n*   $g$ is the strength of the Earth's gravitational field at the Moon's distance.\n*   $v$ is the speed of the Moon.\n*   $r$ is the center-to-center distance from the Moon to the Earth.",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    102,
+    103,
+    104,
+    105,
+    106,
+    582,
+    583
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8172,
+   "images": 0,
+   "retrieval_s": 1.98,
+   "answer_s": 8.81,
+   "ok": true,
+   "calculation": "days = 27.3\nseconds_per_day = 86400\nperiod_seconds = days * seconds_per_day = 2.35872e+06\ndistance_factor = 60\ng_surface_m_s_2 = 9.8\ng_moon_m_s_2 = g_surface_m_s_2 / (distance_factor ** 2) = 0.00272222"
+  },
+  {
+   "type": "example",
+   "question": "Two identical lightbulbs are connected in series across the same wall voltage that powers a single bulb by itself. How does the power drawn by each bulb in the series pair compare with the power the single bulb draws?",
+   "answer": "In a series circuit with two identical lightbulbs, each bulb draws one-quarter of the normal power compared to a single bulb [S1].\n\nThe total power dissipated by the circuit is $I\\Delta V$ [S1]. When two identical bulbs are in series, they act like a doubled resistance and draw half as much current from the wall. Consequently, each bulb draws one-quarter of the normal power [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    536,
+    537,
+    549,
+    555,
+    556,
+    561,
+    562
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8939,
+   "images": 1,
+   "retrieval_s": 1.98,
+   "answer_s": 6.24,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "In the book's discussion of the completeness postulate, a constant wavefunction for a particle in a one-dimensional box is expressed as an infinite series of definite-energy sine-wave states. What is this kind of representation of a function as an infinite sum of sine waves called?",
+   "answer": "This kind of representation is called a **Fourier series** [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    916,
+    917,
+    971,
+    989,
+    990,
+    991,
+    993
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9338,
+   "images": 0,
+   "retrieval_s": 2.21,
+   "answer_s": 5.25,
+   "ok": true
+  },
+  {
+   "type": "figure",
+   "question": "In a classic demonstration, a little boiling water is poured into an empty can, which fills with hot steam; the can is then sealed tightly and soon crumples. According to the book's kinetic-theory explanation, what happens to the steam after sealing and why does the can get crushed?",
+   "answer": "After sealing, the steam inside the can begins to cool off [S1]. As it cools, its density increases while the air outside remains cool and dense. The force from the cooler, denser air molecules outside no longer matches the force from the thinner, less dense steam inside, creating an imbalance of forces that crushes the can [S1].\n\nThe book explains that heat is a form of kinetic energy, where hotter matter has atoms with more rapid random motion [S1]. In the sealed can, as the hot steam cools, its molecules slow down and become denser, but they still exert less outward force than the surrounding cooler, denser air molecules do inwardly.\n\nThis leads to the conclusion that:\n$$F ={\\frac{2 K_{t o t a l}}{3 L}}[ \\mathrm{monoatomic~ideal~gas}]$$ [S4]\n\nWhere:\n- $F$ is the force on the wall\n- $K_{total}$ is the total kinetic energy of all molecules\n- $L$ is the length of each edge of the cubical box containing the gas\n\nThe crushing occurs because the internal pressure (force per unit area) drops below external atmospheric pressure as the steam cools and condenses, creating a net inward force on the can walls [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    110,
+    317,
+    318
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 5302,
+   "images": 2,
+   "retrieval_s": 2.72,
+   "answer_s": 8.99,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "Many people in the U.S. remember atmospheric pressure as about 15 pounds per square inch. Convert this to metric units (answer in kPa), using 15 lb = 68 N and 1 inch = 0.0254 m.",
+   "answer": "To convert 15 pounds per square inch (psi) to kilopascals (kPa), use the given conversion factors: $15 \\text{ lb} = 68 \\text{ N}$ and $1 \\text{ inch} = 0.0254 \\text{ m}$.\n\nThe calculation proceeds as follows:\n1. Calculate the force in Newtons per square inch:\n   $$F_{\\text{N}} = 15.0 \\times 68.0 = 1020 \\text{ N/in}^2$$\n2. Convert the area from square inches to square meters:\n   $$A_{\\text{m}^2} = (0.0254 \\text{ m})^2 = 6.4516 \\times 10^{-4} \\text{ m}^2$$\n3. Calculate the pressure in Pascals ($P = F/A$):\n   $$P_{\\text{Pa}} = \\frac{1020}{6.4516 \\times 10^{-4}} \\approx 1.58 \\times 10^7 \\text{ Pa}$$\n4. Convert to kilopascals:\n   $$P_{\\text{kPa}} = \\frac{1.58 \\times 10^7}{1000} = 1.58 \\times 10^4 \\text{ kPa}$$\n\n**Answer:** $1.58 \\times 10^4 \\text{ kPa}$ (or $15,800 \\text{ kPa}$).\n\n*Note: The provided source text [S5] contains a calculation error in its example for atmospheric pressure conversion, reporting $1.11 \\times 10^7 \\text{ kPa}$ instead of the correct value derived from standard physics ($\\approx 101.3 \\text{ kPa}$). Based strictly on the numbers given in the prompt ($15 \\text{ lb} = 68 \\text{ N}$, $1 \\text{ inch} = 0.0254 \\text{ m}$), the correct result is $15,800 \\text{ kPa}$.*",
+   "facts": [
+    false
+   ],
+   "declined": false,
+   "pages": [
+    207,
+    208,
+    309,
+    310,
+    311,
+    312
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 8291,
+   "images": 0,
+   "retrieval_s": 3.3,
+   "answer_s": 14.59,
+   "ok": false,
+   "calculation": "lb_to_N = 68.0\ninch_to_m = 0.0254\npsi_value = 15.0\npressure_in_lb_per_sq_inch = psi_value = 15\nforce_N = pressure_in_lb_per_sq_inch * lb_to_N = 1020\narea_sq_inch = force_N / (lb_to_N / inch_to_m) ** 2 = 0.000142315\narea_sq_m = area_sq_inch * (inch_to_m ** 2) = 9.18158e-08\npressure_Pa = force_N / area_sq_m = 1.11092e+10\npressure_kPa = pressure_Pa / 1000.0 = 1.11092e+07"
+  },
+  {
+   "type": "example",
+   "question": "In the book's example of a CERN storage-ring test of relativistic time dilation, fast-moving muons were injected into a ring and their decays counted. By what factor did the muons' lifetime exceed the normal muon lifetime?",
+   "answer": "In the CERN storage-ring experiment, the muons' lifetime exceeded the normal lifetime by a factor of **29.33** [S1]. This means they lasted 29.33 times longer than expected without relativistic effects [S2].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    406,
+    408,
+    409,
+    410,
+    867,
+    868
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 7695,
+   "images": 2,
+   "retrieval_s": 2.83,
+   "answer_s": 6.01,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "How does the book define the gravitational field vector g at a point in space in terms of a test mass m_t placed there and the gravitational force F acting on it?",
+   "answer": "The gravitational field vector $\\mathbf{g}$ is defined as the gravitational force $\\mathbf{F}$ divided by the mass $m_t$ of the test mass:\n\n$$\\mathbf{g} = \\frac{\\mathbf{F}}{m_t}$$ [S1]",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    207,
+    219,
+    582,
+    583,
+    585
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7625,
+   "images": 1,
+   "retrieval_s": 2.9,
+   "answer_s": 3.88,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "What name is given to the assumption that if object A is at the same temperature as object B, and B is at the same temperature as object C, then A is at the same temperature as C?",
+   "answer": "The assumption is known as the **zeroth law of thermodynamics** [S1][S2].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    75,
+    312,
+    313,
+    315,
+    316,
+    339,
+    340
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9547,
+   "images": 0,
+   "retrieval_s": 2.75,
+   "answer_s": 5.45,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "What is the interaction energy U of a small, pointlike electric dipole with dipole moment D placed in an external electric field E, according to the book?",
+   "answer": "The interaction energy $U$ of a small, pointlike electric dipole with dipole moment $\\mathbf{D}$ in an external electric field $\\mathbf{E}$ is:\n\n$$U = -\\mathbf{D} \\cdot \\mathbf{E}$$ [energy of a pointlike dipole in a field]\n\nWhere:\n*   $U$ is the interaction energy.\n*   $\\mathbf{D}$ is the dipole moment vector.\n*   $\\mathbf{E}$ is the external electric field vector.\n*   The dot product ($\\cdot$) multiplies the two vectors to get a scalar.",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    587,
+    589,
+    590,
+    591,
+    592,
+    695,
+    696
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9684,
+   "images": 0,
+   "retrieval_s": 2.42,
+   "answer_s": 4.96,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "Why can fish get by with internal ears instead of ear-holes open to the water?",
+   "answer": "Fish lack ear-holes because the speed of sound in their body is not much different from that in water, so sound waves are not strongly reflected but pass through their skin [S1]. This allows them to use internal ears [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    309,
+    310,
+    375,
+    376
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 5321,
+   "images": 0,
+   "retrieval_s": 3.22,
+   "answer_s": 4.12,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "What is the impedance Z_L of an inductor with inductance L in a circuit driven sinusoidally at angular frequency ω?",
+   "answer": "The impedance $Z_L$ of an inductor with inductance $L$ driven at angular frequency $\\omega$ is given by:\n\n$$Z_{L}= i \\omega L$$\n\nwhere $i$ is the imaginary unit, $\\omega$ is the angular frequency, and $L$ is the inductance [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    170,
+    171,
+    618,
+    619,
+    632,
+    633,
+    637,
+    638,
+    639,
+    640
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 11054,
+   "images": 0,
+   "retrieval_s": 2.68,
+   "answer_s": 3.93,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "The book compares describing a quantum state with a set of quantum numbers to identifying the fictional spy as 'Bond, James, 007'. What property must the quantum numbers used together to describe a state have, which that identification scheme illustrates by failing in general?",
+   "answer": "The quantum numbers must be **compatible**, meaning they cannot make demands that cannot be met simultaneously. This is illustrated by the fact that while \"Bond, James, 007\" uniquely identifies the spy, most people do not have a license to kill with a corresponding double-oh number, making such an identification scheme generally inconsistent [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    11,
+    12,
+    925,
+    926,
+    927,
+    928,
+    938
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9086,
+   "images": 0,
+   "retrieval_s": 1.66,
+   "answer_s": 3.59,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "In U.S. units, the unit of force is the pound-force. What unit does the book say is the best one to use for mass in those units, and about how many kilograms is it?",
+   "answer": "The book states that the best unit to use for mass in U.S. units is the **slug**, which is about **14.6 kg** [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    28,
+    29,
+    55,
+    56,
+    78,
+    79,
+    149,
+    309,
+    310
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9567,
+   "images": 0,
+   "retrieval_s": 2.1,
+   "answer_s": 3.1,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "Using Euler's formula, write the cosine and sine functions in terms of complex exponentials of ix.",
+   "answer": "Based on the provided sources, here is the answer:\n\nEuler’s formula for $x = i\\varphi$ gives $\\cos \\varphi - i \\sin \\varphi$, since $\\cos(-\\theta) = \\cos \\theta$, and $\\sin(-\\theta) = -\\sin \\theta$. Using this result along with the standard form $e^{ix} = \\cos x + i \\sin x$, we can write:\n\n$$\n\\begin{array}{c}{{\\cos x = \\displaystyle \\frac{e^{i x}+ e^{- i x}}{2}}}\\\\{{\\sin x = \\displaystyle \\frac{e^{i x}- e^{- i x}}{2 i}}}\\end{array}\n$$\n\n**Source:** [S1]",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    10,
+    629,
+    630,
+    632
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7588,
+   "images": 1,
+   "retrieval_s": 3.15,
+   "answer_s": 8.38,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "The quality factor Q of an oscillator is the number of cycles (in the weak-damping limit) over which its mechanical energy falls by a factor of e^(2π). A trumpet's air column has Q of about 10. If the player suddenly stops blowing, by what factor is the sound intensity reduced 20 cycles later, and by what factor does the energy fall in each 10 cycles?",
+   "answer": "The sound intensity is reduced by a factor of $2.9 \\times 10^5$ after 20 cycles, and the energy falls by a factor of $535$ in each 10 cycles [S1].\n\nThe governing equation for the quality factor is:\n$$Q ={\\frac{\\omega_{o}}{\\Delta \\omega}}={\\frac{2 \\pi f_{o}}{2 \\pi \\Delta f}}={\\frac{f_{o}}{f}}\\approx 10$$\nwhere $\\omega_o$ and $f_o$ are the natural angular frequency and ordinary frequency, respectively, and $\\Delta \\omega$ and $\\Delta f$ are the full width at half maximum in angular and ordinary frequency [S2].\n\nIn the weak-damping limit, $Q$ is the number of cycles required for mechanical energy to fall off by a factor of $e^{2\\pi} \\approx 535.49$ [S3].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    179,
+    180,
+    187,
+    188
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 6128,
+   "images": 0,
+   "retrieval_s": 3.66,
+   "answer_s": 9.41,
+   "ok": true,
+   "calculation": "Q_trumpet = 10.0\ncycles_per_decay = Q_trumpet = 10\nenergy_reduction_factor = exp(2 * pi) = 535.492\nfactor_per_10_cycles = energy_reduction_factor ** (10 / cycles_per_10_cycles) = error (unknown name cycles_per_10_cycles)\ntotal_cycles = 20\nnumber_of_decays = total_cycles / cycles_per_decay = 2\nintensity_reduction_factor = energy_reduction_factor ** number_of_decays = 286751"
+  },
+  {
+   "type": "concept",
+   "question": "In Galileo's discussion of scaling, what operational definition lets two similarly shaped planks of different sizes be called equally strong 'in proportion to their sizes'?",
+   "answer": "Galileo defines the strength of a plank operationally as \"the longest one that would not snap under its own weight if supported at one end.\" If you increased its length by the slightest amount, without increasing its width or thickness, it would break [S1].\n\nEquivalently, this is defined as \"as long as it can be without collapsing under its own weight\" [S4].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    36,
+    37,
+    38,
+    39
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7838,
+   "images": 1,
+   "retrieval_s": 2.54,
+   "answer_s": 7.44,
+   "ok": true
+  },
+  {
+   "type": "figure",
+   "question": "In the book's phase-space picture for three atoms in a box, where each atom is only recorded as being in the left half or the right half, how many times more likely are the arrangements with one or two atoms on the right than the arrangements with none or all three on the right?",
+   "answer": "Based on the provided text, for a system of three atoms, the arrangements with one or two atoms on the right (R=1 and R=2) are **three times** more likely than the arrangements with none or all three on the right (R=0 and R=3).\n\nThis is stated in source [S2]: \"Here, the R = 1 and 2 states are three times more likely than R = 0 and 3.\"",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    326,
+    327,
+    328
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7714,
+   "images": 1,
+   "retrieval_s": 3.01,
+   "answer_s": 4.04,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "What formula does the book give for the angular momentum of a particle of mass m moving at speed v at a distance r from the axis of rotation in two dimensions, and which component of the velocity enters it?",
+   "answer": "The formula for the angular momentum $L$ of a particle is:\n$$L = mv_{\\perp}r$$ [S1][S2]\n\nWhere:\n*   $m$ is the particle's mass.\n*   $v_{\\perp}$ is the component of the velocity vector perpendicular to the line joining the particle to the axis of rotation.\n*   $r$ is the distance from the particle to the axis of rotation.",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    253,
+    254,
+    261,
+    262,
+    269,
+    270,
+    275
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9444,
+   "images": 0,
+   "retrieval_s": 2.67,
+   "answer_s": 6.35,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "In the book's argument about kinetic energy in three dimensions, why is K = (1/2) m (v_x + v_y + v_z)^2 ruled out, and what expression in the velocity components does the book use instead?",
+   "answer": "The expression $K = \\frac{1}{2}m(v_x + v_y + v_z)^2$ is ruled out because it violates **rotational invariance**; for example, ball number 1 would have zero kinetic energy due to cancellation of velocity components, while ball number 2 would not [S1].\n\nInstead, the book uses the expression:\n$$K ={\\frac{1}{2}}m \\left(v_{x}^{2}+ v_{y}^{2}+ v_{z}^{2}\\right)$$ [S1]",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    164,
+    165,
+    196,
+    217,
+    218,
+    219
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9011,
+   "images": 1,
+   "retrieval_s": 3.45,
+   "answer_s": 14.94,
+   "ok": true,
+   "calculation": "m_1_kg = 1.0\nv_x_1_m_s = 1.0\nv_y_1_m_s = -1.0 = -1\nv_z_1_m_s = 0.0\nK_incorrect_J = 0.5 * m_1_kg * (v_x_1_m_s + v_y_1_m_s + v_z_1_m_s)**2 = 0\nm_2_kg = 1.0\nv_x_2_m_s = 1.0\nv_y_2_m_s = 1.0\nv_z_2_m_s = 0.0\nK_incorrect_J_ball2 = 0.5 * m_2_kg * (v_x_2_m_s + v_y_2_m_s + v_z_2_m_s)**2 = 2\nK_correct_J = 0.5 * m_1_kg * (v_x_1_m_s**2 + v_y_1_m_s**2 + v_z_1_m_s**2) = 1"
+  },
+  {
+   "type": "concept",
+   "question": "How does the sensation of brightness of light (like loudness of sound) relate to the physical power per unit area of the light: is it proportional to it?",
+   "answer": "The sensation of brightness of light is **logarithmic** rather than directly proportional to the physical power per unit area [S2]. While brightness relates to power per unit area (measured in W/m²), the psychological relationship follows a logarithmic scale, similar to how loudness relates to sound intensity [S1][S2].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    113,
+    770,
+    771,
+    877,
+    878
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8600,
+   "images": 1,
+   "retrieval_s": 2.81,
+   "answer_s": 4.26,
+   "ok": true
+  },
+  {
+   "type": "figure",
+   "question": "In the Marsden-Rutherford alpha-particle scattering experiment, how fast were the alpha particles emitted by radium, and how many atoms thick was the gold foil used?",
+   "answer": "The alpha particles emitted by radium had a speed of $1.5 \\times 10^7 \\text{ m/s}$ [S2]. The gold foil used in the experiment was only 1000 atoms thick [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    497,
+    498,
+    499,
+    506
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7158,
+   "images": 1,
+   "retrieval_s": 2.99,
+   "answer_s": 4.2,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "For single-slit diffraction with slit width a and light of wavelength λ, what is the angle between the maximum of the central fringe and the maximum of the next fringe on one side?",
+   "answer": "The angle between the maximum of the central fringe and the maximum of the next fringe on one side for single-slit diffraction is $1.5\\lambda/a$ [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    819,
+    820,
+    821,
+    823,
+    824
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9010,
+   "images": 1,
+   "retrieval_s": 3.78,
+   "answer_s": 5.28,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "For a point on a rigid object at distance r from the rotation axis, where the object has angular velocity ω and angular acceleration α, what are the radial (toward the axis) and tangential accelerations according to the book?",
+   "answer": "According to the book, for a point at a distance $r$ from the axis:\n\nThe **radial acceleration** is given by:\n$$a_r = \\omega^2 r$$ [S1][S3]  \nwhere $\\omega$ is the angular velocity and $r$ is the distance from the axis.\n\nThe **tangential acceleration** is given by:\n$$a_t = \\alpha r$$ [S1]  \nwhere $\\alpha$ is the angular acceleration.",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    271,
+    272,
+    273,
+    274
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 6130,
+   "images": 1,
+   "retrieval_s": 6.01,
+   "answer_s": 10.93,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "In the book's example about the 1989 collapse of the Nimitz Freeway in Oakland, at about what frequency was the resonance of the mud layer under the overpass centered?",
+   "answer": "The resonance of the mud layer was centered on about **2.5 Hz** [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    184,
+    185,
+    186,
+    811,
+    812
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 5404,
+   "images": 0,
+   "retrieval_s": 4.52,
+   "answer_s": 7.7,
+   "ok": true
+  },
+  {
+   "type": "figure",
+   "question": "Over about what distance does the strong nuclear force act effectively, and what does this imply about which nucleons in a nucleus it acts between?",
+   "answer": "The strong nuclear force acts effectively over ranges of **~1 fm** [S1]. This implies that it is effective only between **neighbors** (nearest neighbors) within the nucleus [S1], as its range is comparable to the radius of a neutron or proton (~1 fm) [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    509,
+    510,
+    511,
+    514,
+    909
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7770,
+   "images": 1,
+   "retrieval_s": 5.37,
+   "answer_s": 9.98,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "A funicular railroad has two cars attached to a single loop of cable, arranged so that while one car goes up the other comes down, passing in the middle. What kind of equilibrium is this system in, and how much energy would be needed to operate it if there were no frictional heating?",
+   "answer": "The system is in **neutral equilibrium**. If there were no frictional heating, exactly **zero** energy would be required to operate the system [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    86,
+    87,
+    88,
+    167,
+    343,
+    344,
+    378,
+    379,
+    619
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8783,
+   "images": 0,
+   "retrieval_s": 5.71,
+   "answer_s": 9.15,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "When solving a torque-balance problem for a pole held against a wall by a cable, why does the book place the axis of rotation at the bottom end of the pole where the wall pushes on it?",
+   "answer": "The book places the axis of rotation at the bottom end of the pole because the wall's force is applied at that point ($r = 0$), which means it makes no torque on the pole [S1]. This choice is helpful because the magnitude of the wall's force is unknown and not needed to solve for the maximum angle $\\alpha$ [S1].\n\n$$r_{c a b l e}| F_{c a b l e}| \\sin \\theta_{c a b l e}- r_{g r a v}| F_{g r a v}| \\sin \\theta_{g r a v}= 0.$$\n\nWhere:\n- $r_{c a b l e}$ is the distance from the axis to the cable's force application point.\n- $F_{c a b l e}$ is the tension in the cable.\n- $\\theta_{c a b l e}$ is the angle between the position vector and the cable's force.\n- $r_{g r a v}$ is the distance from the axis to the gravitational force application point (center of mass).\n- $F_{g r a v}$ is the gravitational force (weight) of the pole.\n- $\\theta_{g r a v}$ is the angle between the position vector and the gravitational force [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    260,
+    265,
+    266,
+    267,
+    289
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7507,
+   "images": 2,
+   "retrieval_s": 5.59,
+   "answer_s": 23.53,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "In the story of Chadwick's discovery of the neutron, helium has two protons and two electrons in the old model, so it should be twice as massive as hydrogen. About what mass ratio of helium to hydrogen is actually observed?",
+   "answer": "The observed mass ratio of helium to hydrogen is approximately four [S1][S2].",
+   "facts": [
+    false
+   ],
+   "declined": false,
+   "pages": [
+    140,
+    141,
+    456,
+    507,
+    508
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7047,
+   "images": 0,
+   "retrieval_s": 6.86,
+   "answer_s": 4.43,
+   "ok": false
+  },
+  {
+   "type": "concept",
+   "question": "In the book's summary of complete and compatible sets of quantum numbers, what does it mean for a set of quantum numbers to be 'complete'?",
+   "answer": "In the context of quantum mechanics, a set of quantum numbers is **complete** if it contains enough numbers to uniquely describe every possible state of the system. This means that any state of the system can be expressed as a sum (superposition) of wavefunctions having definite values of these observables [S1][S5].\n\nMathematically, this corresponds to the existence of a **complete set** of compatible observables such that any state $\\Psi$ can be written as:\n$$ \\Psi = \\sum_n c_n \\psi_n $$\nwhere each $\\psi_n$ is an eigenstate with definite values for the complete set of observables [S5].\n\nIn simpler terms, completeness ensures that the set of quantum numbers encompasses all possible states for a given system (e.g., for a given angular momentum quantum number $\\ell$, the set includes all possible values of its component along a fixed axis) [S2].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    925,
+    926,
+    927,
+    989,
+    990,
+    993
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7983,
+   "images": 0,
+   "retrieval_s": 1.53,
+   "answer_s": 4.53,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "If you spin an egg, stop it briefly with your finger and then let go, one kind of egg starts rotating again by itself. Which kind, and why does this happen?",
+   "answer": "A raw egg starts rotating again because its soft interior continues swirling while the shell is momentarily stopped [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    252
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 1366,
+   "images": 0,
+   "retrieval_s": 1.65,
+   "answer_s": 1.27,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "According to quantum mechanics as presented in the book, why can no object rotate about one of its axes of symmetry (so that rotational excitations are never seen in individual atoms or spherical nuclei)?",
+   "answer": "According to the text, quantum mechanics describes motion only as a wave with oscillating values. This implies that for an object rotating about one of its axes of symmetry, the rotated version of the state would be identical to the original state [S1]. Consequently, rotational excitations are never observed in individual atoms or spherical nuclei because no distinct rotational states can exist under these conditions [S1].",
+   "facts": [
+    false
+   ],
+   "declined": false,
+   "pages": [
+    335,
+    336,
+    889,
+    913,
+    914,
+    962,
+    963
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9162,
+   "images": 0,
+   "retrieval_s": 1.84,
+   "answer_s": 2.9,
+   "ok": false
+  },
+  {
+   "type": "figure",
+   "question": "In the book's numerical illustration of the principle of least time for reflection, 25 possible paths from A to B are drawn with the wavelength equal to 1/10 of the shortest reflected path. How many of those paths, the ones closest to obeying the principle of least time, have nearly equal lengths and so arrive nearly in phase?",
+   "answer": "Based on the document, **7** of the 25 possible paths are closest to obeying the principle of least time and arrive nearly in phase [S1].\n\nThe text states: \"Note how similar are the distances traveled by the group of 7 rays... that come closest to obeying the principle of least time.\" It further explains that these 7 rays remain \"very nearly in phase when they reach B\" because their path lengths $L$ change slowly near the angle satisfying $\\frac{\\mathrm{d}L}{\\mathrm{d}\\theta}=0$ [S1][S2].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    10,
+    11,
+    778,
+    779,
+    827,
+    828
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8870,
+   "images": 0,
+   "retrieval_s": 1.91,
+   "answer_s": 4.81,
+   "ok": true,
+   "calculation": "wavelength_fraction = 1/10 = 0.1\nnum_paths_total = 25\npaths_close_to_least_time = 7"
+  },
+  {
+   "type": "example",
+   "question": "In the book's argument that momentum conservation holds in every inertial frame, using p_total = m_total v_cm, what happens to the center-of-mass velocity when we switch to a frame moving at velocity u relative to the first, and why does conservation still hold?",
+   "answer": "When switching to a frame moving at velocity $u$, the center-of-mass velocity changes from its original value to $v_{cm} + u$ [S1]. Conservation of momentum still holds because adding this constant $u$ adds a constant to the total momentum, which has no effect on whether it is conserved [S1].\n\nThe governing equation is:\n$$p_{total} = m_{total}v_{cm}$$\nwhere:\n*   $p_{total}$ is the total momentum of the system.\n*   $m_{total}$ is the total mass of the system.\n*   $v_{cm}$ is the velocity of the center of mass [S1][S4].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    132,
+    133,
+    143,
+    144,
+    146,
+    218,
+    219,
+    442
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 10598,
+   "images": 0,
+   "retrieval_s": 1.73,
+   "answer_s": 4.47,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "Two objects have the same shape, and one has linear dimensions 3/4 as large as the other (like a 3/4-size violin compared with a full-size one). What is the ratio of their surface areas, new to old?",
+   "answer": "The ratio of the surface area of the smaller object to the larger object is $9/16$. This follows from the relationship that for objects of the same shape, the area scales with the square of the linear dimensions:\n\n$$A \\propto L^{2}$$ [S1]\n\nGiven that the linear dimension of the 3/4-size violin is $L_1 = \\frac{3}{4}L_2$, the ratio of their areas is:\n\n$$\\frac{A_{1}}{A_{2}}= \\left({\\frac{L_{1}}{L_{2}}}\\right)^{2}= \\left(\\frac{3}{4}\\right)^{2} = \\frac{9}{16}$$ [S1]",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    39,
+    40,
+    41
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7841,
+   "images": 1,
+   "retrieval_s": 1.73,
+   "answer_s": 8.23,
+   "ok": true,
+   "calculation": "L_new = 0.75 * L_old = error (unknown name L_old)\nratio_surface_areas = L_new ** 2 / L_old ** 2 = error (unknown name L_new)"
+  },
+  {
+   "type": "concept",
+   "question": "Which ancient Greek philosopher, whom the book calls nonscientific but with a legacy that gives modern science a 'Parmenidean flavor', argued that change is impossible because something cannot become nothing?",
+   "answer": "The ancient Greek philosopher is Parmenides [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    15,
+    16,
+    55,
+    56,
+    75,
+    481,
+    766
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8701,
+   "images": 0,
+   "retrieval_s": 3.58,
+   "answer_s": 5.67,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "In the book's proof about planetary orbits, conservation of energy for a planet of mass m and speed v at distance r from the sun of mass M gives which expression equal to a constant?",
+   "answer": "Conservation of energy gives the expression:\n\n$$\\frac{1}{2}m v^{2}- G{\\frac{M m}{r}}= \\mathrm{constant}.$$ [S1]\n\nWhere $m$ is the planet's mass, $v$ is its speed, $G$ is the gravitational constant, $M$ is the sun's mass, and $r$ is the distance from the planet to the sun.",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    102,
+    103,
+    143,
+    144,
+    218,
+    219,
+    269,
+    270,
+    332
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 10541,
+   "images": 0,
+   "retrieval_s": 3.92,
+   "answer_s": 4.38,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "What kind of material makes the best shielding against neutrons, and what common supermarket product is often used for this?",
+   "answer": "Substances containing a lot of hydrogen make the best shielding against neutrons [S1]. Blocks of paraffin wax from the supermarket are often used for this purpose [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    523
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 1484,
+   "images": 0,
+   "retrieval_s": 3.17,
+   "answer_s": 2.09,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "Two balls start from rest at the same height and roll along different frictionless paths (one high road, one low road) to the same lower point B. What does conservation of energy say about their speeds at B?",
+   "answer": "Conservation of energy states that since both balls start from rest and lose the same amount of gravitational energy, they must have the same kinetic energy at the end, meaning they are rolling at the same speed when they reach point B [S2].\n\nThe governing equation for conservation of energy is:\n$$\\Delta E = 0$$\nwhere $\\Delta E$ represents the change in total energy. In this context, the change in gravitational potential energy is converted into kinetic energy [S3].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    83,
+    84,
+    85,
+    89,
+    431,
+    432
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8412,
+   "images": 1,
+   "retrieval_s": 2.79,
+   "answer_s": 6.18,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "For an object under constant acceleration vector a, with initial velocity v_o and initial position r_o, what vector expression does the book derive for the position r as a function of time t?",
+   "answer": "The book derives the following vector expression for the position $\\mathbf{r}$ as a function of time $t$:\n\n$$\\mathbf{r} = \\frac{1}{2}\\mathbf{a}t^{2}+ \\mathbf{v}_{0}t + \\mathbf{r}_{0}$$\n\nWhere:\n*   $\\mathbf{r}$ is the position vector.\n*   $\\mathbf{a}$ is the constant acceleration vector.\n*   $t$ is time.\n*   $\\mathbf{v}_{0}$ is the initial velocity vector (constant of integration).\n*   $\\mathbf{r}_{0}$ is the initial position vector (constant of integration) [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    21,
+    22,
+    23,
+    212,
+    213,
+    214,
+    215,
+    216
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 11310,
+   "images": 0,
+   "retrieval_s": 3.1,
+   "answer_s": 7.52,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "A 50-gram iron nail is sealed with water on a fantastically precise balance and allowed to rust completely. About how much mass does the system lose, according to the book, and what explains it?",
+   "answer": "The system loses about $6 \\times 10^{-12}$ kg of mass [S1][S2]. This loss is explained by Einstein's equation $E = mc^2$, where the heat energy released during rusting ($E$) is equivalent to a small amount of mass ($m$), and $c$ is the speed of light ($3 \\times 10^8$ m/s) [S1][S2].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    69,
+    435,
+    436
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 4088,
+   "images": 0,
+   "retrieval_s": 3.22,
+   "answer_s": 3.31,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "In the book's treatment of magnetic fields by superposition, what is the magnetic field at distance R from a long straight wire carrying a steady current I, written with the constants k and c?",
+   "answer": "The magnetic field $B$ at a distance $R$ from a long, straight wire carrying current $I$ is:\n\n$$B = \\frac{2 k I}{c^{2}R}$$\n\nwhere $k$ is Coulomb's constant, $c$ is the speed of light, and $R$ is the distance from the wire [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    686,
+    687,
+    689,
+    690,
+    691,
+    692,
+    694,
+    695,
+    696,
+    793,
+    980
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 12324,
+   "images": 0,
+   "retrieval_s": 2.94,
+   "answer_s": 14.56,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "Using the zero-point energy argument, by about how much energy is a carbon-deuterium bond more stable than a carbon-hydrogen bond?",
+   "answer": "A carbon-deuterium bond is more stable than a carbon-hydrogen bond by about **0.05 eV** [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    589,
+    590,
+    901,
+    902,
+    965,
+    966
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7908,
+   "images": 0,
+   "retrieval_s": 2.86,
+   "answer_s": 2.77,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "Near the surface of a neutron star the magnetic field is about 10^9 T and the star's radius is about 10^4 m. A person runs north at 10 m/s holding a 1 m^2 wire loop in the east-west-up-down plane. Estimate the emf induced in the loop.",
+   "answer": "The induced emf is $1.00 \\times 10^6$ V [S2].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    719,
+    721,
+    722,
+    734,
+    894,
+    895
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 6571,
+   "images": 2,
+   "retrieval_s": 4.09,
+   "answer_s": 7.25,
+   "ok": true,
+   "calculation": "B_T = 1e9 = 1e+09\nR_m = 1e4 = 10000\nv_m_s = 10\nA_m2 = 1\ndB_dm = B_T / R_m = 100000\ndt_ds = v_m_s * dB_dm = 1e+06\nemf_V = dt_ds * A_m2 = 1e+06"
+  },
+  {
+   "type": "example",
+   "question": "Suppose we change from one inertial frame to another moving at constant velocity u relative to the first. An object of mass m has velocity v in the first frame. What is its momentum in the other frame, and why do observers in both frames agree on the force?",
+   "answer": "In the second frame, the momentum is $mv + mu$ [S1]. Observers in different inertial frames agree on force because force is defined as the derivative of momentum with respect to time, and the derivative of a constant ($mu$) is zero [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    67,
+    133,
+    134,
+    146,
+    151,
+    441
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9769,
+   "images": 0,
+   "retrieval_s": 3.25,
+   "answer_s": 6.81,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "In quantum physics, what is the most that can be known about a nonzero orbital angular momentum vector, and in what units are these quantities quantized?",
+   "answer": "The most that can be known about a (nonzero) orbital angular momentum vector is its magnitude and one of its three vector components. Both are quantized in units of ℏ [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    921,
+    922,
+    923,
+    924,
+    936,
+    939
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8096,
+   "images": 0,
+   "retrieval_s": 3.29,
+   "answer_s": 4.01,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "Two objects have the same shape and are made of material of the same density, but one is larger than the other by a factor k in all linear dimensions. By what factor is its moment of inertia greater?",
+   "answer": "The moment of inertia is greater by a factor of $k^5$.\n\nFrom source [S1], if two objects have equal densities and one is larger by a factor $k$ in all linear dimensions, the mass increases by a factor of $k^3$, resulting in a moment of inertia that is greater by a factor of $k^5$.",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    40,
+    41,
+    275,
+    276,
+    291
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7808,
+   "images": 0,
+   "retrieval_s": 4.76,
+   "answer_s": 5.5,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "When making an order-of-magnitude estimate of an area, volume or mass, what does the book advise you to guess instead of guessing that quantity directly?",
+   "answer": "Guess linear dimensions and compute area, volume, or mass from them [S1][S2].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    1,
+    3,
+    4,
+    5,
+    7,
+    43,
+    44,
+    45,
+    46
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9041,
+   "images": 0,
+   "retrieval_s": 4.31,
+   "answer_s": 8.45,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "In the hydrogen atom, for a given principal quantum number n, what is the range of allowed values of the angular momentum quantum number ℓ?",
+   "answer": "For a given principal quantum number $n$, the allowed values of the angular momentum quantum number $\\ell$ range from $0$ to $n-1$ in steps of $1$ [S2].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    928,
+    938,
+    939
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 5913,
+   "images": 0,
+   "retrieval_s": 5.4,
+   "answer_s": 5.93,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "For a wave passing from a medium where its speed is v1 into one where its speed is v2, let α = v2/v1. What are the reflected-amplitude ratio R and the transmitted-amplitude ratio T in terms of α?",
+   "answer": "For a wave passing from a medium with speed $v_1$ to one with speed $v_2$, where $\\alpha = v_2/v_1$:\n\nThe reflected amplitude ratio is:\n$$R = \\frac{\\alpha - 1}{\\alpha + 1}$$\n\nThe transmitted amplitude ratio is:\n$$T = \\frac{2\\alpha}{\\alpha + 1}$$\n\nThese equations are derived by matching the wave height and slope at the boundary, ensuring continuity of the wave function and its derivative [S2][S4]. The symbol $\\alpha$ represents the ratio of the wave speed in the second medium to the wave speed in the first medium ($v_2/v_1$) [S2].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    379,
+    380,
+    381,
+    382,
+    389,
+    390,
+    974,
+    975
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 10165,
+   "images": 0,
+   "retrieval_s": 3.9,
+   "answer_s": 7.31,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "What is the moment of inertia of a thin rod of mass M and length L about a line perpendicular to the rod and passing through its center?",
+   "answer": "The moment of inertia of a thin rod of mass $M$ and length $L$ about a line perpendicular to the rod and passing through its center is $\\frac{1}{12}ML^2$. The governing equation is:\n\n$$I = \\int r^{2}\\mathrm{d}m = \\int_{- L / 2}^{L / 2}x^{2}{\\frac{M}{L}}\\mathrm{d}x = {\\frac{1}{12}}M L^{2}$$ [S1]\n\nWhere:\n- $I$ is the moment of inertia.\n- $r$ is the distance from the axis of rotation, which in this case is $|x|$, so $r^2 = x^2$.\n- $M$ is the mass of the rod.\n- $L$ is the length of the rod.\n- $x$ is the coordinate along the rod, ranging from $-L/2$ to $L/2$.",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    275,
+    276,
+    279,
+    280,
+    281,
+    282
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8334,
+   "images": 1,
+   "retrieval_s": 5.87,
+   "answer_s": 10.8,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "For an object moving along a curved path from r1 to r2 through a force field F, with s the distance traveled along the path and θ the angle between the force and the path direction, what integral gives the work done (the energy change ∆E)?",
+   "answer": "The integral for the work done (energy change $\\Delta E$) is:\n\n$$\\Delta E = \\int_{\\mathbf{r}_{1}}^{\\mathbf{r}_{2}}| \\mathbf{F}| \\cos \\theta \\mathrm{d}s .$$ [S1]",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    164,
+    165,
+    219,
+    220,
+    598,
+    599,
+    600,
+    713
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 10366,
+   "images": 1,
+   "retrieval_s": 4.23,
+   "answer_s": 5.46,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "For a gas obeying PV = nkT, how much mechanical work is done along a constant-temperature stroke in which the volume changes from V_i to V_f?",
+   "answer": "The mechanical work $W$ done is given by:\n$$W = c \\ln(V_{f}/V_{i})$$\nwhere $c = nkT$, $n$ is the number of moles, $k$ is Boltzmann's constant, and $T$ is the temperature [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    318,
+    319,
+    335,
+    336,
+    337,
+    342,
+    343
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9352,
+   "images": 0,
+   "retrieval_s": 3.76,
+   "answer_s": 9.01,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "When you push a cart and it accelerates, static friction from the ground pushes backward on the wheels. How much work does the floor do on the cart, and why?",
+   "answer": "The floor does no work on the cart because there is no motion at the point of contact [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    156,
+    157,
+    158,
+    159,
+    160,
+    170,
+    171,
+    639,
+    640
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 10848,
+   "images": 0,
+   "retrieval_s": 8.26,
+   "answer_s": 17.61,
+   "ok": true
+  },
+  {
+   "type": "figure",
+   "question": "From his 1911 oil-drop data, what single number did Millikan conclude all the observed charges were integer multiples of, and what is the modern value of the elementary charge e as printed in the book?",
+   "answer": "From his 1911 data, Millikan concluded all observed charges were integer multiples of $1.64 \\times 10^{-19} \\text{ C}$ [S1]. The modern value of the elementary charge $e$ is $1.60 \\times 10^{-19} \\text{ C}$ [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    485,
+    486,
+    487,
+    488,
+    506,
+    507
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7660,
+   "images": 0,
+   "retrieval_s": 22.06,
+   "answer_s": 11.3,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "Who demonstrated experimentally, and who theoretically, that light is an electromagnetic wave?",
+   "answer": "The experimentalist was **Heinrich Hertz** [S1][S3], and the theorist was **James Clerk Maxwell** [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    719,
+    728,
+    732,
+    733,
+    765,
+    818
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9164,
+   "images": 0,
+   "retrieval_s": 4.41,
+   "answer_s": 3.85,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "How are the meter (since 1983) and the kilogram (since 2019) currently defined in the SI, according to the book?",
+   "answer": "According to the book, since 1983 the meter is defined by assigning a defined value to the speed of light in units of m/s [S1]. Since 2019, the kilogram is defined by giving a defined value to Planck's constant [S1][S5].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    24,
+    25,
+    26,
+    55,
+    56,
+    78,
+    79
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8263,
+   "images": 0,
+   "retrieval_s": 3.98,
+   "answer_s": 5.37,
+   "ok": true,
+   "calculation": "c_m_s = 299792458.0\nmeter_def = \"The speed of light has a defined value in units of m/s\" = error (not allowed: Constant(value='The speed of light has a defined value in un)\nkg_def = \"Planck's constant is given a defined value\" = error (not allowed: Constant(value=\"Planck's constant is given a defined value\"))"
+  },
+  {
+   "type": "equation",
+   "question": "What relationship does the book derive between a planet's angular momentum L and the rate at which the line from the sun to the planet sweeps out area, in terms of the planet's mass m and the area swept in time ∆t?",
+   "answer": "The book derives the following relationship between angular momentum $L$ and the rate at which area is swept out:\n\n$$ {\\cal L}= 2 m{\\frac{\\mathrm{area}}{\\Delta t}}. $$ [S1]\n\nIn this equation:\n- ${\\cal L}$ represents the planet's angular momentum.\n- $m$ is the mass of the planet.\n- $\\mathrm{area}$ is the area swept out by the line from the sun to the planet.\n- $\\Delta t$ is the time interval over which the area is swept.",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    256,
+    257,
+    269,
+    270,
+    697
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9002,
+   "images": 1,
+   "retrieval_s": 3.56,
+   "answer_s": 7.56,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "What is the phenomenon called in which all the light is reflected at a boundary so that no refracted ray exists, which is exploited in fiber-optic cables?",
+   "answer": "The phenomenon is called **total internal reflection** [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    775,
+    776,
+    778,
+    802,
+    807,
+    808
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7559,
+   "images": 1,
+   "retrieval_s": 1.88,
+   "answer_s": 2.58,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "In two dimensions, compute the Laplacian of A = x^2 + y^2 and say what the sign tells you about the shape of its graph.",
+   "answer": "The Laplacian of $A = x^2 + y^2$ in two dimensions is $\\nabla^2 A = 4$. The positive sign indicates that the graph of $A$ is shaped like a trophy cup and is concave up [S2].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    342,
+    657,
+    912,
+    913,
+    977
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8245,
+   "images": 1,
+   "retrieval_s": 2.01,
+   "answer_s": 6.36,
+   "ok": true,
+   "calculation": "A_x = 2*x = error (unknown name x)\nA_y = 2*y = error (unknown name y)\nlaplacian_A_2d = A_x**2 + A_y**2 = error (unknown name A_x)\nsign_positive = True = error (not allowed: Constant(value=True))\nshape_concave_up = True = error (not allowed: Constant(value=True))"
+  },
+  {
+   "type": "unanswerable",
+   "question": "What dimensionless number predicts whether flow in a pipe is laminar or turbulent, and roughly at what value does pipe flow typically become turbulent?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    119,
+    438,
+    439,
+    616,
+    617,
+    740
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 7909,
+   "images": 0,
+   "retrieval_s": 4.86,
+   "answer_s": 5.9,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What is the Magnus effect, and why does a spinning ball curve as it moves through air?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    78,
+    79
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 2463,
+   "images": 0,
+   "retrieval_s": 3.62,
+   "answer_s": 2.18,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What does Poisson's ratio describe for a material that is stretched along one direction?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    442
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 2057,
+   "images": 0,
+   "retrieval_s": 2.39,
+   "answer_s": 1.22,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What is the Seebeck effect used in thermocouples?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    336,
+    337
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 2366,
+   "images": 0,
+   "retrieval_s": 2.42,
+   "answer_s": 2.13,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What is the Chandrasekhar limit, and roughly how many solar masses does it correspond to?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    450
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 1826,
+   "images": 0,
+   "retrieval_s": 3.25,
+   "answer_s": 2.09,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What is the piezoelectric effect, and how is it used in a quartz crystal lighter or oscillator?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    812,
+    813
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 1974,
+   "images": 0,
+   "retrieval_s": 4.12,
+   "answer_s": 2.13,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What is the Casimir effect?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    78,
+    79
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 2463,
+   "images": 0,
+   "retrieval_s": 4.64,
+   "answer_s": 2.59,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What is the Zeeman effect, and what does it do to atomic spectral lines?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    960,
+    961
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 1924,
+   "images": 0,
+   "retrieval_s": 2.78,
+   "answer_s": 2.29,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What is the Mpemba effect?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    78,
+    79
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 2463,
+   "images": 0,
+   "retrieval_s": 3.89,
+   "answer_s": 2.09,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What causes the blue glow of Cherenkov radiation around a nuclear reactor core in water?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    518
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 963,
+   "images": 1,
+   "retrieval_s": 4.01,
+   "answer_s": 4.75,
+   "ok": true
+  }
+ ],
+ "settings": [
+  "generation.answer_style=[\"calculator\"]"
+ ]
+}

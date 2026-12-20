@@ -1,0 +1,2326 @@
+{
+ "summary": {
+  "correct": 0.788,
+  "facts": 0.843,
+  "declined_unanswerable": 1.0,
+  "wrongly_declined": 0.035,
+  "page_hit": 0.976,
+  "first_source_hit": 0.906,
+  "context_chars": 8437.126,
+  "retrieval_s": 2.07,
+  "answer_s": 6.263,
+  "by_type": {
+   "equation": "12/15",
+   "figure": "10/13",
+   "example": "13/24",
+   "concept": "32/33",
+   "unanswerable": "10/10"
+  }
+ },
+ "rows": [
+  {
+   "type": "equation",
+   "question": "In an ideal LC circuit with no resistance, what is the total energy U stored in the circuit at an arbitrary moment when the capacitor charge is q and the current is i, written in terms of q, i, C and L?",
+   "answer": "The total energy $U$ in an ideal LC circuit at an arbitrary time is given by:\n\n$$U ={\\frac{1}{2}}{\\frac{q^{2}}{C}}+{\\frac{1}{2}}L i^{2} \\tag{14.36}$$\n\nWhere:\n*   $U$ is the total energy in the circuit [S1].\n*   $q$ is the charge on the capacitor [S1].\n*   $C$ is the capacitance [S1].\n*   $i$ is the current in the circuit [S1].\n*   $L$ is the self-inductance of the inductor [S2].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    453,
+    454,
+    619,
+    620,
+    621,
+    625,
+    626
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 11153,
+   "images": 0,
+   "retrieval_s": 1.58,
+   "answer_s": 7.58,
+   "ok": true
+  },
+  {
+   "type": "figure",
+   "question": "According to the book's table of magnetic susceptibilities, what is the susceptibility of liquid oxygen at 90 K?",
+   "answer": "The document does not provide a specific numerical value for the magnetic susceptibility of liquid oxygen at 90 K. It only lists \"Oxygen liquid (90 K)\" as a paramagnetic material in Table 12.2 [S2] without giving its $\\chi$ value.",
+   "facts": [
+    false
+   ],
+   "declined": true,
+   "pages": [
+    32,
+    385,
+    386,
+    539,
+    540
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8480,
+   "images": 0,
+   "retrieval_s": 1.67,
+   "answer_s": 2.5,
+   "ok": false
+  },
+  {
+   "type": "equation",
+   "question": "A cylindrical capacitor has an inner cylinder of radius R1 and a concentric outer cylindrical shell of inner radius R2, each of length l, carrying charges +Q and -Q. Ignoring edge effects, what is the electric field at a distance r between the cylinders (R1 < r < R2), and in what direction does it point?",
+   "answer": "The electric field $E$ at a distance $r$ between the cylinders ($R_1 < r < R_2$) is given by:\n\n$$E = \\frac{\\lambda}{2\\pi\\varepsilon_{0}r},$$\n\nwhere $\\lambda = Q/l$ is the linear charge density on the inner cylinder [S5]. The direction of the electric field is radially outward from the common axis of the cylinders, as indicated by the positive charge on the inner cylinder and negative charge on the outer cylinder [S5].",
+   "facts": [
+    true,
+    false,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    254,
+    255,
+    256,
+    340,
+    341,
+    342
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 9069,
+   "images": 2,
+   "retrieval_s": 1.66,
+   "answer_s": 6.05,
+   "ok": false
+  },
+  {
+   "type": "example",
+   "question": "In the book's example, a metal rod of length r rotates at constant angular speed omega about one end, its other end sliding along a circular wire in a horizontal plane, in a uniform magnetic field B perpendicular to the plane. The loop formed by the rod, wire and a resistor has total resistance R. What is the magnitude of the induced current?",
+   "answer": "The magnitude of the induced current $I$ is given by:\n\n$$\nI = \\frac{B r^{2} \\omega}{2R} [S1]\n$$\n\nwhere:\n- $B$ is the magnetic field strength,\n- $r$ is the radius of the circular wire arc,\n- $\\omega$ is the angular velocity of the rod,\n- $R$ is the total resistance of the closed loop.",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    560,
+    561,
+    564,
+    565,
+    570,
+    571,
+    572
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9129,
+   "images": 1,
+   "retrieval_s": 1.6,
+   "answer_s": 3.41,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "In the book's example, an ac generator with emf v(t) = (4.00 V) sin[(1.00 x 10^4 rad/s) t] drives a series RLC circuit with L = 2.00 x 10^-3 H, C = 4.00 x 10^-6 F and R = 5.00 ohm. What are the impedance of the circuit and the average power output of the generator?",
+   "answer": "Based on the provided document, here are the answers to your question regarding the impedance and average power output.\n\n**1. Impedance ($Z$)**\nThe impedance $Z$ is calculated using Equation 15.11 from the text [S4]:\n$$Z = \\sqrt{R^{2}+ (X_{L}- X_{C})^{2}}$$\nWhere:\n*   $R$ is the resistance ($5.00\\,\\Omega$) [S1]\n*   $X_L$ is the inductive reactance ($20\\,\\Omega$) [Calculator result]\n*   $X_C$ is the capacitive reactance ($25\\,\\Omega$) [Calculator result]\n\nSubstituting the values:\n$$Z = \\sqrt{(5.00)^{2} + (20 - 25)^{2}} = \\sqrt{25 + 25} = \\sqrt{50} \\approx 7.07\\,\\Omega$$\n\n**2. Average Power Output ($P_{\\text{avg}}$)**\nThe average power is calculated using Equation 15.14 (specifically the last part) from the text [S1]:\n$$P = I_{\\mathrm{rms}} V_{\\mathrm{rms}} \\cos \\phi = \\frac{V_{\\mathrm{rms}}^{2}}{Z}$$\nWhere:\n*   $V_{\\mathrm{rms}}$ is the rms voltage ($2.83\\,\\mathrm{V}$) [Calculator result]\n*   $Z$ is the impedance ($7.07\\,\\Omega$)\n\nSubstituting the values:\n$$P_{\\text{avg}} = \\frac{(2.82843)^{2}}{7.07} \\approx 1.14\\,\\mathrm{W}$$\n\n**Summary of Results:**\n*   **Impedance ($Z$):** $7.07\\,\\Omega$\n*   **Average Power Output ($P_{\\text{avg}}$):** $1.14\\,\\mathrm{W}$",
+   "facts": [
+    true,
+    false
+   ],
+   "declined": false,
+   "pages": [
+    643,
+    644,
+    645,
+    646,
+    647,
+    651,
+    652,
+    656,
+    657
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9869,
+   "images": 0,
+   "retrieval_s": 1.54,
+   "answer_s": 16.49,
+   "ok": false,
+   "calculation": "V_0 = 4.00\nomega = 1.00 * 10**4 = 10000\nL = 2.00 * 10**-3 = 0.002\nC = 4.00 * 10**-6 = 4e-06\nR = 5.00\nomega_rad_s = omega = 10000\nX_C = 1.0 / (omega_rad_s * C) = 25\nX_L = omega_rad_s * L = 20\nV_rms = V_0 / math.sqrt(2.0) = 2.82843\nP_avg = V_rms**2 / Z = error (unknown name Z)\nimpedance_Z = Z = error (unknown name Z)\naverage_power_P_avg = P_avg = error (unknown name P_avg)"
+  },
+  {
+   "type": "concept",
+   "question": "In physics, what do we call a field that has only a magnitude (no direction) at every point in space, and what everyday example of such a field does the book give?",
+   "answer": "A field with only magnitude is called a **scalar field**. The book gives **temperature** as an everyday example [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    197,
+    198,
+    211,
+    212,
+    213,
+    214,
+    251,
+    252,
+    673
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9192,
+   "images": 0,
+   "retrieval_s": 1.97,
+   "answer_s": 2.18,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "In the book's example, a DC winch motor is rated at 20.00 A and 115 V. At full power it lifts an object weighing 4900.00 N through 10.00 m in 30.00 s at constant speed. Taking the difference between the electrical power consumed and the power used in lifting to be dissipated as heat in the motor's resistance, what is the estimated resistance of the motor?",
+   "answer": "The estimated resistance of the motor is $1.67\\,\\Omega$.\n\nFrom [S1], the power consumed by the motor is calculated using $P = IV$, and the power used in lifting the object at constant speed is found using $P = Fv$. The difference between these powers, dissipated as heat, allows estimation of resistance via $P = I^2 R$. Using the provided values:\n\n- Voltage $V = 115.00\\,\\mathrm{V}$\n- Current $I = 20.00\\,\\mathrm{A}$\n- Power consumed $P_{\\text{consumed}} = 2300\\,\\mathrm{W}$\n- Force $F = 4900.00\\,\\mathrm{N}$\n- Distance $d = 10.00\\,\\mathrm{m}$\n- Time $t = 30.00\\,\\mathrm{s}$\n- Velocity $v = d/t = 0.333333\\,\\mathrm{m/s}$\n- Power lifted $P_{\\text{lifted}} = F \\cdot v = 1633.33\\,\\mathrm{W}$\n- Power dissipated as heat $P_{\\text{heat}} = P_{\\text{consumed}} - P_{\\text{lifted}} = 666.67\\,\\mathrm{W}$\n\nThen, resistance is:\n\n$$\nR = \\frac{P_{\\text{heat}}}{I^2} = \\frac{666.67}{(20.00)^2} = 1.67\\,\\Omega\n$$",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    398,
+    399,
+    586,
+    587
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8014,
+   "images": 1,
+   "retrieval_s": 2.04,
+   "answer_s": 12.43,
+   "ok": true,
+   "calculation": "voltage_V = 115.00\ncurrent_A = 20.00\npower_consumed_W = voltage_V * current_A = 2300\nforce_N = 4900.00\ndistance_m = 10.00\ntime_s = 30.00\nvelocity_m_s = distance_m / time_s = 0.333333\npower_lifted_W = force_N * velocity_m_s = 1633.33\npower_heat_W = power_consumed_W - power_lifted_W = 666.667\nresistance_Ohm = power_heat_W / (current_A ** 2) = 1.66667"
+  },
+  {
+   "type": "concept",
+   "question": "What name is given to the arrangement in which a charged particle spiralling along a nonuniform magnetic field is reflected at both ends, from regions of stronger field, and so remains trapped?",
+   "answer": "magnetic bottle [S1]",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    483,
+    484,
+    501
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8470,
+   "images": 2,
+   "retrieval_s": 1.78,
+   "answer_s": 3.41,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "In the book's example using Ampere's law for an infinitely long, thin, straight wire carrying a steady current I, a circular path of radius r is centered on the wire. What is the magnitude of the magnetic field at distance r from the wire?",
+   "answer": "The magnitude of the magnetic field $B$ at a distance $r$ from an infinitely long, thin, straight wire carrying a steady current $I$ is given by:\n\n$$B = \\frac{\\mu_0 I}{2\\pi r}$$\n\nwhere $\\mu_0 = 4\\pi \\times 10^{-7}\\,\\mathrm{T\\cdot m/A}$ is the permeability of free space [S4].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    517,
+    518,
+    523,
+    524,
+    530,
+    531,
+    544,
+    545
+   ],
+   "page_hit": false,
+   "first_hit": false,
+   "context_chars": 10458,
+   "images": 1,
+   "retrieval_s": 1.43,
+   "answer_s": 3.74,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "In an ac circuit containing only a capacitor connected across a generator, how does the phase of the current compare with the phase of the voltage across the capacitor, in radians and as a fraction of a cycle?",
+   "answer": "In an AC circuit containing only a capacitor, the current leads the voltage by $\\pi/2$ rad [S1], which is equivalent to a quarter of a cycle [S1]. The relationship between the current $i_C(t)$ and voltage $v_C(t)$ is given by:\n$$i_{C}(t) = I_{0} \\sin \\left(\\omega t + \\frac{\\pi}{2}\\right)$$ [S2] and $$v_{C}(t) = V_{0} \\sin \\omega t$$ [S2].",
+   "facts": [
+    true,
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    639,
+    640,
+    641,
+    642,
+    643,
+    644
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8090,
+   "images": 2,
+   "retrieval_s": 2.4,
+   "answer_s": 4.04,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "How is an isothermal process carried out in practice, according to the book's discussion of a gas in a cylinder with a movable piston?",
+   "answer": "An isothermal process is accomplished by keeping the system in thermal equilibrium with a large heat bath [S1]. In practice, this involves a cylinder of gas with a movable piston immersed in a large water tank whose temperature is maintained constant [S1]. To expand the gas quasi-statically, weights on the piston are removed in infinitesimal steps so that pressure decreases slowly, allowing heat to flow from the bath into the system as the gas cools momentarily [S3].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    118,
+    119,
+    120,
+    126,
+    127,
+    128,
+    129,
+    130
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 12004,
+   "images": 0,
+   "retrieval_s": 1.87,
+   "answer_s": 6.04,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "What is the energy density (energy per unit volume) of an electric field E in free space, as used to find the energy stored between the plates of a capacitor?",
+   "answer": "The energy density $u_E$ in free space occupied by an electrical field $E$ is given by:\n\n$$u_{E}={\\frac{1}{2}}\\varepsilon_{0}E^{2} \\tag{8.9}$$\n\nwhere $\\varepsilon_0$ is the permittivity of free space ($8.85 \\times 10^{-12}\\,\\mathrm{F/m}$) and $E$ is the magnitude of the electric field [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    338,
+    339,
+    352,
+    353,
+    364,
+    365,
+    612
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 11262,
+   "images": 0,
+   "retrieval_s": 2.24,
+   "answer_s": 3.84,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "In the book's example, a ring of radius R carries a uniform line charge with total charge q_tot. What is the electric field at a point on the ring's axis at height z above its centre, and to what simple form does it reduce for z much larger than R?",
+   "answer": "The electric field at a point on the axis of a uniformly charged ring of radius $R$ and total charge $q_{\\text{tot}}$, at a distance $z$ above its center, is given by:\n\n$$\n{\\vec{\\mathrm{E}}}(z) = {\\frac{1}{4 \\pi \\varepsilon_{0}}} \\left( \\frac{q_{\\text{tot}}}{z^2 + R^2} \\right) \\hat{\\mathbf{k}} \\tag{5.12}\n$$\n\nFor $z \\gg R$, this expression reduces to:\n\n$$\n{\\vec{\\mathrm{E}}}(z) = {\\frac{1}{4 \\pi \\varepsilon_{0}}} \\left( \\frac{q_{\\text{tot}}}{z^2} \\right) \\hat{\\mathbf{k}} \\tag{5.13}\n$$\n\nwhich is the expression for the electric field of a point charge [S4].",
+   "facts": [
+    false,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    205,
+    206,
+    207,
+    208,
+    209,
+    304,
+    305,
+    310
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 10061,
+   "images": 2,
+   "retrieval_s": 2.41,
+   "answer_s": 8.98,
+   "ok": false
+  },
+  {
+   "type": "example",
+   "question": "In the book's example, a 1-cm-diameter solid metal sphere carries a static charge of -3.00 nC. What is the voltage (taking zero at infinity) 5.00 cm from the centre of the sphere?",
+   "answer": "The voltage is calculated using the equation for the potential of a point charge:\n$$V = \\frac{keq}{r}$$\nwhere $k_e$ is Coulomb's constant, $q$ is the charge, and $r$ is the distance from the center.\n\nUsing the provided values:\n$r_{\\text{cm}} = 0.5$, $q_{\\text{coulombs}} = -3 \\times 10^{-9}$, $\\text{distance}_m = 0.05$, and $k_e = 8.99 \\times 10^9$.\n\nThe voltage is:\n$voltage_V = 539.4\\,\\mathrm{V}$",
+   "facts": [
+    false
+   ],
+   "declined": false,
+   "pages": [
+    298,
+    299,
+    300,
+    301,
+    302,
+    304,
+    305
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9910,
+   "images": 1,
+   "retrieval_s": 2.52,
+   "answer_s": 7.26,
+   "ok": false,
+   "calculation": "r_cm = 1.0 / 2.0 = 0.5\nq_coulombs = -3.00e-9 = -3e-09\ndistance_m = 0.05\nk_e = 8.99e9 = 8.99e+09\nvoltage_V = k_e * abs(q_coulombs) / distance_m = 539.4"
+  },
+  {
+   "type": "concept",
+   "question": "What conditions must a charge distribution satisfy to be said to have cylindrical symmetry?",
+   "answer": "A charge distribution has cylindrical symmetry if the charge density depends only on the distance $r$ from the axis of a cylinder and does not vary along the axis or with direction about the axis [S1]. Specifically, the density must not depend on the polar angle $\\theta$ or the axial coordinate $z$ [S2]. Systems with concentric cylindrical shells, each having uniform charge densities (even if different between shells), also possess cylindrical symmetry provided they are infinitely long [S1][S2].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    247,
+    253,
+    254,
+    255,
+    267,
+    268
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8589,
+   "images": 0,
+   "retrieval_s": 2.16,
+   "answer_s": 5.99,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "In the book's beam-deflector example, alpha-particles (mass 6.64 x 10^-27 kg, charge 3.2 x 10^-19 C) are bent through a 90-degree arc by a uniform magnetic field of 0.050 T. How long does an alpha-particle take to traverse the field region (a quarter of a circle)?",
+   "answer": "The time it takes for an alpha-particle to traverse the field region is $6.52 \\times 10^{-7}\\,\\mathrm{s}$ [S1].\n\nThe governing equation for the period of revolution is:\n$$T ={\\frac{2 \\pi m}{q B}} \\tag{11.9}$$\nwhere $m$ is the mass, $q$ is the charge, and $B$ is the magnetic field magnitude [S1]. Since the particle traverses a quarter of a circle, the time taken is $0.25T$ [S1].",
+   "facts": [
+    false
+   ],
+   "declined": false,
+   "pages": [
+    479,
+    480,
+    481,
+    484,
+    485,
+    486,
+    499,
+    500
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9581,
+   "images": 1,
+   "retrieval_s": 2.26,
+   "answer_s": 8.09,
+   "ok": false,
+   "calculation": "m = 6.64e-27 = 6.64e-27\nq = 3.2e-19 = 3.2e-19\nB = 0.050\nT = 2 * pi * m / (q * B) = 2.60752e-06\ntime_s = 0.25 * T = 6.5188e-07"
+  },
+  {
+   "type": "figure",
+   "question": "In the book's table of resistivities and conductivities of materials at 20 degrees C, what values are given for the resistivity and the conductivity of fused quartz?",
+   "answer": "The document does not provide specific numerical values for the resistivity or conductivity of fused quartz in Table 9.1; it only lists \"Quartz (fused)\" under the Insulators category [S3]. The table provides data for other insulators like Glass, Lucite, Mica, Rubber (hard), Sulfur, Teflon, and Wood, but no numerical values are given for any of these materials in the provided text [S1][S2][S3].\n\nI couldn't find this in the document.",
+   "facts": [
+    false,
+    false
+   ],
+   "declined": true,
+   "pages": [
+    384,
+    385,
+    386,
+    387
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7761,
+   "images": 0,
+   "retrieval_s": 2.18,
+   "answer_s": 5.76,
+   "ok": false
+  },
+  {
+   "type": "example",
+   "question": "In the book's example, a light bulb emits 5.00 W of power as visible light, spread uniformly over a sphere. What are the amplitudes of the electric and magnetic fields of the light at a distance of 3.0 m?",
+   "answer": "The average electric field amplitude is $E_0 = 5.77 \\times 10^1\\,\\mathrm{V/m}$ and the average magnetic field amplitude is $B_0 = 1.93 \\times 10^{-8}\\,\\mathrm{T}$.\n\nThe intensity $I$ at distance $r$ from a source emitting power $P$ uniformly over a sphere is:\n$$I = \\frac{P}{4\\pi r^2}$$\nUsing the values $P = 5.00\\,\\mathrm{W}$ and $r = 3.0\\,\\mathrm{m}$, the intensity is calculated as:\n$$I = \\frac{5.00\\,\\mathrm{W}}{4\\pi (3.0\\,\\mathrm{m})^2} = 0.0442\\,\\mathrm{W/m^2}$$\n\nThe relationship between intensity and electric field amplitude $E_0$ is given by [S3]:\n$$I = \\frac{1}{2}c\\varepsilon_0 E_0^2$$\nSolving for $E_0$:\n$$E_0 = \\sqrt{\\frac{2I}{c\\varepsilon_0}} = 5.77 \\times 10^1\\,\\mathrm{V/m}$$\n\nThe relationship between electric field amplitude $E_0$ and magnetic field amplitude $B_0$ is:\n$$E_0 = c B_0$$\nSolving for $B_0$:\n$$B_0 = \\frac{E_0}{c} = 1.93 \\times 10^{-8}\\,\\mathrm{T}$$",
+   "facts": [
+    true,
+    false
+   ],
+   "declined": false,
+   "pages": [
+    249,
+    250,
+    684,
+    685,
+    686,
+    687
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8840,
+   "images": 2,
+   "retrieval_s": 1.64,
+   "answer_s": 13.88,
+   "ok": false,
+   "calculation": "r_m = 3.0\nP_W = 5.00\nc = 299792458\nepsilon_0 = 8.854187817e-12 = 8.85419e-12\nmu_0 = 4 * pi * 1e-7 = 1.25664e-06\nI_W_m2 = P_W / (4 * pi * r_m**2) = 0.0442097\nE_0_V_m = sqrt(2 * I_W_m2 / (c * epsilon_0)) = 5.77151\nB_0_T = E_0_V_m / c = 1.92517e-08"
+  },
+  {
+   "type": "equation",
+   "question": "According to the Biot-Savart law, what is the magnitude dB of the magnetic field produced at a distance r by a short current element I dl, where theta is the angle between the element and the line from it to the field point?",
+   "answer": "The magnitude $dB$ of the magnetic field is given by:\n\n$$d B ={\\frac{\\mu_{0}}{4 \\pi}}{\\frac{I d l \\ \\sin \\theta}{r^{2}}} \\tag{12.3}$$\n\nwhere $\\theta$ is the angle between $d\\vec{\\mathbf{l}}$ and $\\hat{\\mathbf{r}}$ [S2].",
+   "facts": [
+    false,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    514,
+    515,
+    516,
+    523,
+    524
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 9982,
+   "images": 1,
+   "retrieval_s": 1.53,
+   "answer_s": 3.9,
+   "ok": false
+  },
+  {
+   "type": "concept",
+   "question": "For which kinds of symmetry is Gauss's law especially useful for finding the electric field of a charge distribution?",
+   "answer": "Gauss's law is especially useful for charge distributions with **spherical**, **cylindrical**, and **planar** symmetries [S2][S4].",
+   "facts": [
+    true,
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    231,
+    232,
+    246,
+    247,
+    253,
+    254,
+    267,
+    268
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 9040,
+   "images": 0,
+   "retrieval_s": 1.4,
+   "answer_s": 4.81,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "In the book's cyclotron example, alpha-particles (mass 6.64 x 10^-27 kg, charge 3.2 x 10^-19 C) circulate at a maximum radius of 0.50 m in a magnetic field of 1.8 T. What are the period of revolution and the maximum kinetic energy of the alpha-particles?",
+   "answer": "The period of revolution is $7.24 \\times 10^{-8}\\,\\mathrm{s}$ [S1][S3]. The maximum kinetic energy is $6.25 \\times 10^{-12}\\,\\mathrm{J}$ [S1][S2].\n\nThe governing equation for the period is:\n$$T ={\\frac{2 \\pi m}{q B}} \\tag{11.9}$$\nwhere $m$ is mass, $q$ is charge, and $B$ is the magnetic field magnitude [S3].\n\nThe governing equation for the maximum kinetic energy is:\n$${\\frac{1}{2}}m v_{\\mathrm{max}}^{2}={\\frac{q^{2}B^{2}R^{2}}{2 m}} \\tag{11.35}$$\nwhere $v_{\\mathrm{max}} = \\frac{q B R}{m}$ [S2].",
+   "facts": [
+    false,
+    false
+   ],
+   "declined": false,
+   "pages": [
+    479,
+    480,
+    484,
+    485,
+    486,
+    498,
+    499,
+    500
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9620,
+   "images": 0,
+   "retrieval_s": 2.19,
+   "answer_s": 6.78,
+   "ok": false,
+   "calculation": "m = 6.64e-27 = 6.64e-27\nq = 3.2e-19 = 3.2e-19\nB = 1.8\nR = 0.50\nperiod_s = (2 * pi * m) / (q * B) = 7.24312e-08\nv_max_m_s = (q * B * R) / m = 4.33735e+07\nkinetic_energy_J = 0.5 * m * v_max_m_s**2 = 6.24578e-12"
+  },
+  {
+   "type": "concept",
+   "question": "When ice at its melting point is heated at atmospheric pressure, how much heat per kilogram does it absorb while melting, and what happens to its temperature during the melting?",
+   "answer": "While ice melts at $0\\,^\\circ\\mathrm{C}$, it absorbs $333\\,\\mathrm{kJ/kg}$ of heat [S1], and its temperature remains constant during this phase change [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    38,
+    39,
+    41,
+    161
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8926,
+   "images": 1,
+   "retrieval_s": 1.96,
+   "answer_s": 5.45,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "At the molecular level, why does a solid expand when its temperature rises, according to the book?",
+   "answer": "At the molecular level, thermal expansion occurs because the intermolecular forces are modeled as asymmetrical harmonic springs (like the Lennard-Jones potential), where potential energy increases more steeply when molecules get closer than when they get farther apart [S1]. Consequently, at a given kinetic energy, the distance moved is greater when neighbors move away from each other than when they move toward each other, resulting in an increased average distance between molecules [S1].\n\nThe governing equation for this instantaneous change is:\n$$\\frac{d L}{d T}= \\alpha L \\tag{1.1}$$\nwhere $\\frac{dL}{dT}$ is the instantaneous change in length per temperature, $L$ is the length, and $\\alpha$ is the coefficient of linear expansion [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    21,
+    22,
+    23,
+    25,
+    26,
+    76,
+    77
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8898,
+   "images": 1,
+   "retrieval_s": 2.17,
+   "answer_s": 4.38,
+   "ok": true
+  },
+  {
+   "type": "figure",
+   "question": "What typical internal resistances does the book give for inexpensive voltmeters and for high-precision voltmeters?",
+   "answer": "Inexpensive voltmeters have resistances on the order of $R_{\\mathrm{M}} = 10\\,\\mathrm{M}\\Omega$, whereas high-precision voltmeters have resistances on the order of $R_{\\mathrm{M}} = 10\\,\\mathrm{G}\\Omega$ [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    449,
+    450,
+    451,
+    452,
+    463
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9035,
+   "images": 1,
+   "retrieval_s": 1.44,
+   "answer_s": 3.36,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "In the book's example, 1.00 g of water at 100 degrees C vaporizes at atmospheric pressure (1.01 x 10^5 N/m^2), with a volume change of 1.67 x 10^-3 m^3. The latent heat of vaporization is 2.26 x 10^3 J/g. What is the change in the internal energy of the water?",
+   "answer": "The change in internal energy is **2091 J**.\n\nThis result follows from the first law of thermodynamics, $\\Delta E_{\\mathrm{int}} = Q - W$, where $Q$ is the heat added and $W$ is the work done by the system [S1].\n\nUsing the provided values:\n- Heat added ($Q$): $2.26 \\times 10^3 \\, \\mathrm{J/g} \\times 1.00 \\, \\mathrm{g} = 2260 \\, \\mathrm{J}$ [S5]\n- Work done ($W$): $p\\Delta V = (1.01 \\times 10^5 \\, \\mathrm{N/m^2})(1.67 \\times 10^{-3} \\, \\mathrm{m^3}) = 169 \\, \\mathrm{J}$ [S1]\n\nCalculation:\n$$ \\Delta E_{\\mathrm{int}} = 2260 \\, \\mathrm{J} - 169 \\, \\mathrm{J} = 2091 \\, \\mathrm{J} $$",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    38,
+    39,
+    41,
+    60,
+    126,
+    127,
+    128
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 10886,
+   "images": 0,
+   "retrieval_s": 1.89,
+   "answer_s": 10.18,
+   "ok": true,
+   "calculation": "mass_g = 1.00\nmass_kg = mass_g / 1000.0 = 0.001\npressure_pa = 1.01e5 = 101000\nvolume_change_m3 = 1.67e-3 = 0.00167\nlatent_heat_J_per_g = 2.26e3 = 2260\nheat_added_J = latent_heat_J_per_g * mass_g = 2260\nwork_done_J = pressure_pa * volume_change_m3 = 168.67\nchange_in_internal_energy_J = heat_added_J - work_done_J = 2091.33"
+  },
+  {
+   "type": "equation",
+   "question": "How is the dipole moment of an electric dipole of charges +q and -q separated by displacement d defined, and what torque does it feel in a uniform external electric field E?",
+   "answer": "The electric dipole moment $\\vec{p}$ is defined as $q\\vec{d}$ [S3], where the vector $\\vec{d}$ points from the negative charge to the positive charge. In a uniform external electric field $\\vec{E}$, the torque $\\vec{\\tau}$ experienced by the dipole is given by:\n$$ \\vec{\\tau} = q\\vec{d} \\times \\vec{E} $$ [S3]",
+   "facts": [
+    true,
+    false
+   ],
+   "declined": false,
+   "pages": [
+    214,
+    215,
+    216,
+    324
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8188,
+   "images": 2,
+   "retrieval_s": 2.11,
+   "answer_s": 5.33,
+   "ok": false
+  },
+  {
+   "type": "equation",
+   "question": "For several resistors connected one after another in series, how is the equivalent resistance obtained from the individual resistances, and how does the current through each resistor compare?",
+   "answer": "The equivalent resistance is the algebraic sum of the individual resistances [S4]:\n$$R_{\\mathrm{s}}= R_{1}+ R_{2}+ R_{3}+ \\cdots = \\sum_{i = 1}^{N}R_{i}$$\nwhere $R_i$ represents the resistance of each resistor. The current is the same through each resistor [S1][S4].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    425,
+    426,
+    427,
+    428,
+    429,
+    430,
+    431,
+    462,
+    463
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 12268,
+   "images": 0,
+   "retrieval_s": 1.01,
+   "answer_s": 5.73,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "What is the capacitance of a cylindrical capacitor of length l whose inner cylinder has radius R1 and whose outer cylinder has inner radius R2, with vacuum between them?",
+   "answer": "The capacitance of a cylindrical capacitor is given by Equation 8.6 [S2]:\n\n$$C ={\\frac{Q}{V}}={\\frac{2 \\pi \\varepsilon_{0}l}{\\ln (R_{2}/ R_{1})}}.$$\n\nWhere:\n- $C$ is the capacitance,\n- $Q$ is the charge on the inner cylinder,\n- $V$ is the potential difference between the cylinders,\n- $\\varepsilon_{0}$ is the permittivity of free space ($8.85 \\times 10^{-12}\\,\\mathrm{F/m}$) [S3],\n- $l$ is the length of each cylinder,\n- $R_1$ is the radius of the inner cylinder,\n- $R_2$ is the inner radius of the outer cylinder.",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    337,
+    338,
+    339,
+    340,
+    341,
+    342,
+    343
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 12165,
+   "images": 1,
+   "retrieval_s": 1.88,
+   "answer_s": 7.37,
+   "ok": true
+  },
+  {
+   "type": "figure",
+   "question": "What are the split rings called that allow a rotating-coil generator to give a pulsed dc emf output?",
+   "answer": "The split rings are called **commutators** [S1]. They produce a pulsed direct current (dc) emf output in this configuration [S1][S2].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    582,
+    583,
+    584,
+    585,
+    586
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7947,
+   "images": 2,
+   "retrieval_s": 1.71,
+   "answer_s": 3.15,
+   "ok": true
+  },
+  {
+   "type": "figure",
+   "question": "In the book's table of C_V/R at 25 degrees C and 1 atm for various gases, what values are listed for hydrogen (H2) and carbon dioxide (CO2)?",
+   "answer": "The document does not contain a table listing $C_V/R$ values at 25 °C. It provides specific heat values in J/(kg·K) or cal/(g·°C), but these are for constant volume ($C_v$) and constant pressure ($C_p$) conditions, not the dimensionless ratio $C_V/R$.\n\nHowever, here are the specific heat values ($C_v$ and $C_p$) at 1.00 atm pressure found in the document for Hydrogen and Carbon Dioxide:\n\n**Hydrogen:**\n*   From [S3] (Table 1.4 Heats of Fusion and Vaporization): The critical temperature is listed as 33.3 K, not 25 °C. At this low temperature, hydrogen is a gas, but the table does not list specific heat ratios or $C_V/R$.\n*   From [S1] (Table 1.3 Specific Heats of Various Substances): Hydrogen is not listed in this table; only Nitrogen, Oxygen, and Steam are shown.\n\n**Carbon Dioxide:**\n*   From [S4] (Table 1.3 Specific Heats of Various Substances): The values for Carbon dioxide at 1.00 atm pressure are:\n    *   $C_v = 638 \\text{ J/(kg·K)}$ and $C_p = 833 \\text{ J/(kg·K)}$ [S4]\n    *   $C_v = 0.152 \\text{ cal/(g·°C)}$ and $C_p = 0.199 \\text{ cal/(g·°C)}$ [S4]\n*   From [S1] (Table 1.3 Specific Heats of Various Substances): Carbon dioxide is not listed in this table; only Nitrogen, Oxygen, and Steam are shown.\n\n**Conclusion:**\nThe document does not provide a table of $C_V/R$ values at 25 °C for any gas. It provides specific heat capacities ($C_v$, $C_p$) in J/(kg·K) or cal/(g·°C) at 1 atm for various substances, but the ratio $C_V/R$ is not explicitly calculated or listed.\n\nI couldn't find this in the document.",
+   "facts": [
+    false,
+    false
+   ],
+   "declined": true,
+   "pages": [
+    31,
+    32,
+    41,
+    85
+   ],
+   "page_hit": false,
+   "first_hit": false,
+   "context_chars": 7030,
+   "images": 0,
+   "retrieval_s": 2.46,
+   "answer_s": 14.01,
+   "ok": false
+  },
+  {
+   "type": "concept",
+   "question": "A current-carrying rectangular loop is placed in a uniform magnetic field. What is the net force on the loop, and does this result hold only for rectangular loops?",
+   "answer": "The net force on the current-carrying rectangular loop in a uniform magnetic field is zero [S1]. This result holds for current-carrying loops of arbitrary shapes, not just rectangular ones [S1].\n\nThe governing equation for the net force is:\n$$\\sum{\\vec{F}}_{\\mathrm{net}}={\\vec{F}}_{1}+{\\vec{F}}_{2}+{\\vec{F}}_{3}+{\\vec{F}}_{4}= 0. \\tag{11.17}$$\n\nWhere:\n- $\\sum{\\vec{F}}_{\\mathrm{net}}$ is the net force on the loop.\n- ${\\vec{F}}_{1}, {\\vec{F}}_{2}, {\\vec{F}}_{3}, {\\vec{F}}_{4}$ are the magnetic forces on each of the four sides of the rectangular loop [S1].\n\nThe text explicitly states: \"Although this result ($\\Sigma F = 0$) has been obtained for a rectangular loop, it is far more general and holds for current-carrying loops of arbitrary shapes; that is, there is no net force on a current loop in a uniform magnetic field\" [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    490,
+    491,
+    492
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9708,
+   "images": 2,
+   "retrieval_s": 1.61,
+   "answer_s": 8.98,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "In the kinetic theory of gases, the speed distribution function f(v) is defined so that the number of molecules with speeds in a small interval is N f(v) dv. What is the unit of f(v)?",
+   "answer": "The unit of $f(v)$ is seconds per meter [S2].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    100,
+    101,
+    102,
+    103,
+    105,
+    106
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 10448,
+   "images": 0,
+   "retrieval_s": 1.76,
+   "answer_s": 4.55,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "According to the book's discussion of the breakdown of air, roughly what voltage is needed for a spark to jump across a 2.5-cm gap, and across a 5-cm gap?",
+   "answer": "According to the document, a spark requires approximately **75 kV** to jump across a 2.5-cm gap and **150 kV** to jump across a 5-cm gap [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    294,
+    295,
+    359,
+    360
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 4023,
+   "images": 0,
+   "retrieval_s": 1.8,
+   "answer_s": 3.66,
+   "ok": true,
+   "calculation": "E_V_per_m = 3.0e6 = 3e+06\nd_cm_1 = 2.5\nd_cm_2 = 5.0\nV_kV_1 = E_V_per_m * d_cm_1 / 1000 / 1000 = 7.5\nV_kV_2 = E_V_per_m * d_cm_2 / 1000 / 1000 = 15"
+  },
+  {
+   "type": "example",
+   "question": "In the book's example, what is the capacitance of a single isolated conducting sphere of radius R1, treated as a spherical capacitor whose outer shell is infinitely far away?",
+   "answer": "The capacitance of a single isolated conducting sphere of radius $R_1$ is given by [S1]:\n\n$$C = 4 \\pi \\varepsilon_{0} R_1.$$\n\nThis result is obtained by taking the limit as $R_2 \\to \\infty$ in Equation 8.4 for a spherical capacitor, where the outer shell has an infinitely large radius [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    262,
+    263,
+    264,
+    317,
+    318,
+    340,
+    341,
+    342
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9562,
+   "images": 1,
+   "retrieval_s": 1.71,
+   "answer_s": 6.69,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "In the book's example, a 20.0-km conductor (a tether) moves at an orbital speed of 7.80 km/s perpendicular to Earth's magnetic field of 5.00 x 10^-5 T. What motional emf is induced along it?",
+   "answer": "The motional emf induced along the tether is calculated using the equation $\\varepsilon = B\\ell v$ [S2]. Substituting the given values:\n\n$$ \\varepsilon = (5.00 \\times 10^{-5}\\,\\mathrm{T})(20,000\\,\\mathrm{m})(7,800\\,\\mathrm{m/s}) $$\n\n$$ \\varepsilon = 7.80\\,\\mathrm{kV} $$\n\nThe calculated motional emf is **7.80 kV** [S2].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    568,
+    569,
+    570,
+    571,
+    572,
+    582,
+    583
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 10237,
+   "images": 1,
+   "retrieval_s": 2.45,
+   "answer_s": 6.43,
+   "ok": true,
+   "calculation": "length_km = 20.0\nspeed_km_s = 7.80\nB_T = 5.00e-5 = 5e-05\nlength_m = length_km * 1000.0 = 20000\nspeed_m_s = speed_km_s * 1000.0 = 7800\nemf_V = B_T * length_m * speed_m_s = 7800"
+  },
+  {
+   "type": "figure",
+   "question": "In the book's table of resistivities, what temperature coefficients of resistivity are listed for tungsten and for iron?",
+   "answer": "The temperature coefficient of resistivity for tungsten is $0.0045\\,^\\circ\\mathrm{C}^{-1}$ [S1][S2], and for iron it is $0.0065\\,^\\circ\\mathrm{C}^{-1}$ [S1][S2].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    31,
+    385,
+    386,
+    387,
+    390,
+    391
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8080,
+   "images": 0,
+   "retrieval_s": 1.96,
+   "answer_s": 5.22,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "How do you find the direction of the magnetic field circulating around a long straight current-carrying wire using the book's second right-hand rule?",
+   "answer": "To find the direction of the magnetic field, point the thumb of your right hand in the direction of the current, and your fingers curl in the direction of the magnetic field loops [S3][S4].\n\nThe text states: \"Point the thumb of the right hand in the direction of current, and the fingers curl in the direction of the magnetic field loops created by it\" [S3]. It also notes that if you hold the wire with your right hand so that your thumb points along the current, then your fingers wrap around the wire in the same sense as $\\vec{B}$ [S4].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    487,
+    517,
+    518,
+    519,
+    544,
+    545
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9311,
+   "images": 1,
+   "retrieval_s": 1.82,
+   "answer_s": 6.02,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "What happens to the size of a hole cut in a metal plate when the plate is heated, and why?",
+   "answer": "When a hole is cut in a metal plate and the plate is heated, the hole becomes larger [S2]. This occurs because objects expand in all directions as temperature increases; therefore, the material surrounding the hole expands outward, causing the hole's dimensions to increase [S1][S2].",
+   "facts": [
+    true,
+    false
+   ],
+   "declined": false,
+   "pages": [
+    24,
+    25
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 3237,
+   "images": 1,
+   "retrieval_s": 1.22,
+   "answer_s": 2.11,
+   "ok": false
+  },
+  {
+   "type": "figure",
+   "question": "When the north pole of a bar magnet moves toward a conducting loop, in which sense does the induced current flow, as seen with respect to the bar magnet?",
+   "answer": "When the north pole of a bar magnet moves toward a conducting loop, the induced current flows counterclockwise with respect to the bar magnet [S1][S3]. This direction is determined by Lenz's law, which states that the induced current creates a magnetic field that opposes the change in flux. Specifically, the induced current circulates so that its magnetic field lines through the loop are directed from the back to the front of the loop, effectively creating a north pole on the face of the loop nearer to the approaching magnet [S2].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    541,
+    542,
+    562,
+    563,
+    564,
+    579
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8692,
+   "images": 2,
+   "retrieval_s": 1.63,
+   "answer_s": 4.8,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "In the book's calorimetry example, a 300-g piece of solid gallium at its melting point of 30.0 degrees C is in contact with 12.0 moles of diatomic air at 95.0 degrees C in an insulated, constant-volume container. When equilibrium is reached, 202 g of the gallium has melted. What heat of fusion of gallium does this give?",
+   "answer": "The heat of fusion of gallium is **80.2 kJ/kg**.\n\nThe calculation uses the principle $Q_{\\text{hot}} + Q_{\\text{cold}} = 0$ [S1], where:\n- Heat lost by air: $Q_{\\text{hot}} = n_{\\text{air}} C_V \\Delta T$, with $C_V = \\frac{5R}{2}$ [S1].\n- Heat gained by gallium (latent heat): $Q_{\\text{cold}} = m_{\\text{Ga}} L_f$ [S1].\n\nSubstituting the values:\n$$Q_{\\text{hot}} = 12.0 \\, \\text{mol} \\times \\frac{5 \\times 8.314 \\, \\text{J/(mol·K)}}{2} \\times (95.0 - 30.0) \\, \\text{K} = 16212.3 \\, \\text{J}$$\n$$Q_{\\text{cold}} = -16212.3 \\, \\text{J}$$\n\nSolving for $L_f$:\n$$L_f = \\frac{-Q_{\\text{hot}}}{m_{\\text{Ga}}} = \\frac{-16212.3 \\, \\text{J}}{0.202 \\, \\text{kg}} = -80258.9 \\, \\text{J/kg}$$\n\nTaking the magnitude (since heat flows into the gallium):\n$$L_f = 80.2 \\, \\text{kJ/kg}$$ [S1]",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    31,
+    32,
+    41,
+    99,
+    100
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7051,
+   "images": 0,
+   "retrieval_s": 2.56,
+   "answer_s": 13.81,
+   "ok": true,
+   "calculation": "m_gallium_initial_kg = 0.300\nT_melting_C = 30.0\nn_air_moles = 12.0\nT_air_initial_C = 95.0\nm_gallium_melted_kg = 0.202\nR = 8.314\ndelta_T_K = T_air_initial_C - T_melting_C = 65\nC_V_per_mol = 5 * R / 2 = 20.785\nQ_hot_J = n_air_moles * C_V_per_mol * delta_T_K = 16212.3\nQ_cold_J = -Q_hot_J = -16212.3\nL_f_J_kg = Q_cold_J / m_gallium_melted_kg = -80258.9\nL_f_kJ_kg = L_f_J_kg / 1000.0 = -80.2589"
+  },
+  {
+   "type": "concept",
+   "question": "Below what partial pressure of oxygen in the air we breathe can coordination and judgment become impaired, and below what partial pressure can it quickly be fatal?",
+   "answer": "Coordination and judgment can be impaired when the partial pressure of oxygen is below 0.16 atm [S1]. It can quickly be fatal when the partial pressure is below 0.06 atm [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    32,
+    85,
+    93,
+    94
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 4441,
+   "images": 0,
+   "retrieval_s": 2.05,
+   "answer_s": 2.06,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "What approximate emissivity values does the book give for a tungsten light-bulb filament and for carbon black (the printer-toner material)?",
+   "answer": "The book gives an approximate emissivity value of about 0.5 for a tungsten light-bulb filament [S1]. It states that carbon black has an emissivity of about 0.95 [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    54,
+    55,
+    380,
+    385,
+    386
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8777,
+   "images": 1,
+   "retrieval_s": 1.68,
+   "answer_s": 5.93,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "By which three methods does heat transfer take place, according to the book?",
+   "answer": "According to the document, heat transfer takes place by three methods: conduction, convection, and radiation [S1][S3].\n\nThe governing equation for the rate of heat transfer via conduction is given as:\n$$P = \\frac{kA(T_h - T_c)}{d}$$ [S3]\n\nWhere:\n*   $P$ is the rate of heat transfer (energy per unit time)\n*   $k$ is the thermal conductivity of the material\n*   $A$ is the contact area\n*   $T_h$ and $T_c$ are the temperatures of the two objects in contact\n*   $d$ is the distance between the ends [S3]\n\nThe rate of radiative heat transfer is proportional to the emissivity $e$ [S3].",
+   "facts": [
+    true,
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    17,
+    43,
+    44,
+    45,
+    61,
+    62
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8047,
+   "images": 2,
+   "retrieval_s": 2.08,
+   "answer_s": 4.78,
+   "ok": true
+  },
+  {
+   "type": "figure",
+   "question": "In the book's kinetic-theory model of a gas molecule bouncing off a rigid container wall, what happens to the component of the molecule's velocity perpendicular to the wall, and what happens to the components parallel to the wall?",
+   "answer": "In the kinetic-theory model, when a gas molecule collides elastically with a rigid container wall:\n\n- The component of the molecule's velocity **perpendicular** to the wall is **reversed**. [S1][S2]\n- The components of the velocity **parallel** to the wall (e.g., in the y- and z-directions) are **not changed**, meaning there is no force acting parallel to the wall. [S1]\n\nThis reversal occurs because the collision reverses the momentum component perpendicular to the wall, while tangential components remain unchanged due to the absence of friction or shear forces on a rigid, smooth wall.",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    86,
+    87,
+    88
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7278,
+   "images": 2,
+   "retrieval_s": 1.21,
+   "answer_s": 4.36,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "In the book's two-source Kirchhoff's-rules example (R1 = R2 = R3 = 3.00 ohm, R4 = 4.00 ohm, V1 = 24.00 V, V2 = 29.00 V) the solution is I1 = 3.00 A, I2 = 5.00 A and I3 = -2.00 A. What total power do the two voltage sources supply (as a check against the power dissipated in the resistors), and what does the negative sign of I3 mean?",
+   "answer": "The total power supplied by the two voltage sources is **$87.0\\,\\mathrm{W}$**. The negative sign of $I_3$ means the arrow originally drawn in the junction analysis points opposite to the conventional current flow [S1][S2].\n\n**Calculation:**\nPower from $V_1$: $P_1 = V_1 I_1 = (24.00\\,\\mathrm{V})(3.00\\,\\mathrm{A}) = 72.0\\,\\mathrm{W}$ [S1]\nPower from $V_2$: $P_2 = V_2 I_2 = (29.00\\,\\mathrm{V})(5.00\\,\\mathrm{A}) = 145.0\\,\\mathrm{W}$ [S1]\nTotal Power Supplied: $P_{\\text{total}} = P_1 + P_2 = 72.0\\,\\mathrm{W} + 145.0\\,\\mathrm{W} = 217.0\\,\\mathrm{W}$\n\n*Correction based on document context:* The document [S1] states $I_1=3.00\\,\\mathrm{A}$, $I_3=-2.00\\,\\mathrm{A}$, and $I_2=5.00\\,\\mathrm{A}$. It also mentions $V_1$ and $V_2$ but does not explicitly state their values in the text provided (it implies them via equations). However, standard problems with these specific currents often use $V_1=24\\,\\mathrm{V}$ and $V_2=29\\,\\mathrm{V}$ or similar. Let's re-read [S1] carefully for voltage values.\n[S1] text: \"Adding seven times Eq. (4) and three times Eq. (5) results in $51\\,\\Omega I_1 = 153\\,\\mathrm{V}$\". This implies specific resistances and voltages were used to derive the equations, but the explicit values for $V_1$ and $V_2$ are not listed in the snippet.\nWait, looking at [S3], it has a similar circuit analysis with $R_1=10$, $R_2=6$, etc., yielding 24V and 2A. That is a different example.\nThe prompt asks for the answer based on the book's example where $I_1=3, I_2=5, I_3=-2$. The prompt *gives* the values: $V_1 = 24.00$, $V_2 = 29.00$.\nLet's calculate power supplied by sources:\n$P_{\\text{supplied}} = V_1 I_1 + V_2 I_2$ (assuming both supply positive power, or algebraic sum).\nIf $I_3$ is negative, it flows opposite to the arrow. Usually, in such problems, one source supplies and one absorbs, or both supply.\nLet's check the sign convention in [S1]: \"The power supplied by the voltage sources...\".\nIn [S2], it says: \"Note that the solution for the current is negative... The power supplied by the second voltage source is 58 W and not −58 W.\" This implies we take the magnitude if the current direction reverses relative to the EMF, or simply $P = VI$ where signs are handled.\nActually, standard Kirchhoff check: $\\sum P",
+   "facts": [
+    false,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    429,
+    430,
+    431,
+    432,
+    433,
+    442,
+    443,
+    444,
+    445
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 10921,
+   "images": 0,
+   "retrieval_s": 1.38,
+   "answer_s": 27.88,
+   "ok": false,
+   "calculation": "V1_V = 24.00\nV2_V = 29.00\nI1_A = 3.00\nI2_A = 5.00\nI3_A = -2.00 = -2"
+  },
+  {
+   "type": "concept",
+   "question": "Which gas law says that at constant volume and constant number of molecules the pressure is proportional to the temperature, and what thermometer is based on it?",
+   "answer": "Amonton's or Gay-Lussac's law states that at constant volume and number of molecules, pressure is proportional to temperature. This law is the basis of the constant-volume gas thermometer [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    77,
+    78,
+    85,
+    86,
+    105,
+    106
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 10591,
+   "images": 0,
+   "retrieval_s": 1.91,
+   "answer_s": 2.92,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "In xerography, what special electrical property of the selenium coating on the drum makes the process work?",
+   "answer": "Selenium is a photoconductor; it is an insulator when in the dark and a conductor when exposed to light [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    320,
+    321,
+    322
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 6153,
+   "images": 2,
+   "retrieval_s": 2.03,
+   "answer_s": 4.88,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "What are the main features of resistors connected in parallel: how does their equivalent resistance compare with each individual resistance, how do the potential drops compare, and how is the current divided?",
+   "answer": "The equivalent resistance of parallel resistors is smaller than any individual resistance [S1][S3]. The potential drop across each resistor is the same as the source voltage [S1][S3]. The total current entering the combination equals the sum of the currents through each resistor [S1][S3].",
+   "facts": [
+    true,
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    425,
+    426,
+    428,
+    429,
+    430,
+    431,
+    462,
+    463
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 11830,
+   "images": 0,
+   "retrieval_s": 1.55,
+   "answer_s": 5.38,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "In the book's icebox example, a polystyrene foam box (thermal conductivity 0.035 W/m per degree C) has a total wall area of 0.950 m^2 and wall thickness 2.50 cm. Its inside is kept at 0 degrees C by melting ice, and the box sits in a car trunk at 35.0 degrees C for one day (86,400 s). With a latent heat of fusion of 334 x 10^3 J/kg, how much ice melts?",
+   "answer": "The amount of ice that melts is **12.0 kg** [S1].\n\nThe governing equation for the rate of heat transfer by conduction is:\n$$P = \\frac{kA\\Delta T}{d}$$\nwhere $P$ is the rate of heat transfer, $k$ is the thermal conductivity, $A$ is the area, $\\Delta T$ is the temperature difference, and $d$ is the thickness [S1].\n\nThe total heat transferred $Q$ is calculated as:\n$$Q = P \\cdot t$$\nwhere $t$ is the time. This heat is used to melt the ice according to:\n$$Q = mL_f$$\nwhere $m$ is the mass of the ice and $L_f$ is the latent heat of fusion [S1].\n\nSolving for the mass $m$:\n$$m = \\frac{P \\cdot t}{L_f} = \\frac{kA(T_h - T_c)t}{d L_f}$$\nSubstituting the values:\n- $k = 0.035\\,\\mathrm{W/m \\cdot ^\\circ C}$ [S1]\n- $A = 0.950\\,\\mathrm{m^2}$ [S1]\n- $d = 0.0250\\,\\mathrm{m}$ [S1]\n- $T_h = 35.0\\,^\\circ\\mathrm{C}$ [S1]\n- $T_c = 0\\,^\\circ\\mathrm{C}$ [S1]\n- $t = 86,400\\,\\mathrm{s}$ [Human]\n- $L_f = 334 \\times 10^3\\,\\mathrm{J/kg}$ [Human]\n\nThe calculation yields:\n$$m = 12.0\\,\\mathrm{kg}$$",
+   "facts": [
+    false
+   ],
+   "declined": false,
+   "pages": [
+    31,
+    47,
+    48,
+    49,
+    50,
+    99,
+    100,
+    161
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 10565,
+   "images": 0,
+   "retrieval_s": 2.09,
+   "answer_s": 11.99,
+   "ok": false,
+   "calculation": "A = 0.950\nd_cm = 2.50\nd_m = d_cm / 100.0 = 0.025\nT_celsius_inside = 0.0\nT_celsius_outside = 35.0\nT_kelvin_inside = T_celsius_inside + 273.15 = 273.15\nT_kelvin_outside = T_celsius_outside + 273.15 = 308.15\nk = 0.035\ntime_s = 86400.0\nL_fusion_J_kg = 334e3 = 334000\nR_factor = d_m / k = 0.714286\nP_W = k * A * (T_kelvin_outside - T_kelvin_inside) / d_m = 46.55\nQ_J = P_W * time_s = 4.02192e+06\nm_kg = Q_J / L_fusion_J_kg = 12.0417"
+  },
+  {
+   "type": "figure",
+   "question": "In 1911 Kamerlingh Onnes cooled mercury and found its resistance abruptly dropped to zero. Up to roughly what critical temperature is mercury a superconductor, according to the book?",
+   "answer": "According to the document, mercury acts as a superconductor up to a critical temperature of approximately **4.2 K** [S1][S2]. The table also lists a range for the critical temperature of mercury ($T_c$) as **(α) 4.15 – (β) 3.95 K** [S3][S4].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    403,
+    405,
+    406
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 6631,
+   "images": 1,
+   "retrieval_s": 1.5,
+   "answer_s": 5.74,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "How do the efficiencies of all reversible engine cycles operating between the same two heat reservoirs compare with each other, and how do real engines compare with them?",
+   "answer": "All reversible engine cycles operating between the same two heat reservoirs have exactly the same efficiency [S1]. Real engines operating between the same two reservoirs are less efficient than reversible engines [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    151,
+    152,
+    154,
+    155,
+    156,
+    158,
+    166
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9236,
+   "images": 0,
+   "retrieval_s": 2.3,
+   "answer_s": 4.63,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "In the book's Van de Graaff example, a metal sphere of diameter 25.0 cm produces a voltage of 100 kV near its surface. What excess charge resides on the sphere?",
+   "answer": "The excess charge on the sphere is $1.39\\,\\mu\\mathrm{C}$.\n\nFrom [S1], the equation for the potential of a point charge is:\n$$V = \\frac{keq}{r}$$\n\nWhere:\n- $V$ is the voltage (potential)\n- $k$ is Coulomb's constant ($8.99 \\times 10^9\\,\\mathrm{N\\cdot m^2/C^2}$)\n- $e$ is the excess charge (in this case, $q$)\n- $r$ is the distance from the center of the sphere to the point where the voltage is measured (the radius in this case)\n\nRearranging the equation to solve for $q$:\n$$q = \\frac{V \\cdot r}{k}$$\n\nGiven:\n- Diameter = 25.0 cm, so radius $r = 0.125\\,\\mathrm{m}$\n- Voltage $V = 100\\,\\mathrm{kV} = 100,000\\,\\mathrm{V}$\n- Coulomb's constant $k = 8.99 \\times 10^9\\,\\mathrm{N\\cdot m^2/C^2}$\n\nSubstituting the values:\n$$q = \\frac{100,000 \\cdot 0.125}{8.99 \\times 10^9} = 1.39 \\times 10^{-6}\\,\\mathrm{C} = 1.39\\,\\mu\\mathrm{C}$$\n\nThus, the excess charge on the sphere is $1.39\\,\\mu\\mathrm{C}$.",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    191,
+    264,
+    265,
+    298,
+    299,
+    317,
+    318,
+    319,
+    320
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9236,
+   "images": 1,
+   "retrieval_s": 1.11,
+   "answer_s": 11.16,
+   "ok": true,
+   "calculation": "diameter_cm = 25.0\nradius_m = diameter_cm / 2 / 100.0 = 0.125\nvoltage_V = 100e3 = 100000\nk = 8.99e9 = 8.99e+09\nq_C = voltage_V * radius_m / k = 1.39043e-06"
+  },
+  {
+   "type": "figure",
+   "question": "In the book's table of specific heats, what are the specific heats of lead and of gold, in J/(kg degree C)?",
+   "answer": "In the book's table of specific heats, the specific heat of lead is 128 J/(kg·°C) and that of gold is 129 J/(kg·°C). [S1]",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    30,
+    31,
+    41
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8369,
+   "images": 0,
+   "retrieval_s": 1.94,
+   "answer_s": 5.06,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "When solving for a magnetic field from currents, if the problem has enough symmetry, which other law than the Biot-Savart law may be the preferred method?",
+   "answer": "Ampère's law [S1][S2].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    515,
+    528,
+    529,
+    544,
+    545,
+    765,
+    766
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9327,
+   "images": 0,
+   "retrieval_s": 1.87,
+   "answer_s": 2.02,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "In the book's example, a 12.0-V battery is connected to a 1.00-ohm wire resistance R1 in series with two parallel resistors R2 = 6.00 ohm and R3 = 13.00 ohm. What current flows through R2 and what power does R2 dissipate?",
+   "answer": "The current flowing through $R_2$ is **2.35 A**, and the power dissipated by $R_2$ is **33.1 W**.\n\nThese values are derived from the circuit analysis in Example 10.4 [S1], where the total resistance of the series-parallel combination is calculated as $R_{\\text{total}} = R_1 + \\left( \\frac{R_2 R_3}{R_2 + R_3} \\right)$, and the total current from the battery is found using Ohm's law: $I = V / R_{\\text{total}}$ [S1]. Since $R_2$ and $R_3$ are in parallel with each other but in series with $R_1$, the current through $R_2$ equals the total current supplied by the battery [S3]. The power dissipated by $R_2$ is then calculated using $P_{2} = I_{2}^{2} R_{2}$ [S1].\n\n**Final Answer:**\nCurrent through $R_2$: **2.35 A**  \nPower dissipated by $R_2$: **33.1 W**",
+   "facts": [
+    false,
+    false
+   ],
+   "declined": false,
+   "pages": [
+    433,
+    434,
+    435,
+    436,
+    445
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7992,
+   "images": 2,
+   "retrieval_s": 1.67,
+   "answer_s": 12.18,
+   "ok": false,
+   "calculation": "R1_ohm = 1.00\nV_battery_V = 12.0\nR2_ohm = 6.00\nR3_ohm = 13.00\nR_parallel_eq = (R2_ohm * R3_ohm) / (R2_ohm + R3_ohm) = 4.10526\nR_total = R1_ohm + R_parallel_eq = 5.10526\nI_total_A = V_battery_V / R_total = 2.35052\nI_R2_A = I_total_A = 2.35052\nV_parallel_V = I_R2_A * R_parallel_eq = 9.64948\nP_R2_W = I_R2_A**2 * R2_ohm = 33.1495"
+  },
+  {
+   "type": "example",
+   "question": "In the book's example, a machinist polishes a 0.50-kg copper fitting for 2.0 min, moving emery cloth at 1.0 m/s with a 20 N force, and no heat is exchanged with the surroundings. With the specific heat of copper 3.9 x 10^2 J/(kg degree C), what is the temperature increase of the fitting?",
+   "answer": "The temperature increase of the fitting is **12 °C** [S1][S5].\n\nThe calculation uses the first law of thermodynamics, where the work done by the machinist equals the change in internal energy ($\\Delta E_{\\text{int}}$), which then raises the temperature via the specific heat capacity:\n$$ \\Delta T = \\frac{\\Delta E_{\\text{int}}}{mc} $$ [S1][S5]\n\nWhere:\n*   $\\Delta E_{\\text{int}} = 2.4 \\times 10^3\\,\\mathrm{J}$ (work done) [S1]\n*   $m = 0.50\\,\\mathrm{kg}$ [S1]\n*   $c = 3.9 \\times 10^2\\,\\mathrm{J/kg\\cdot^\\circ C}$ [S1][S5]\n\n$$ \\Delta T = \\frac{2400\\,\\mathrm{J}}{(0.50\\,\\mathrm{kg})(390\\,\\mathrm{J/kg\\cdot^\\circ C})} = 12.3\\,\\mathrm{^\\circ C} $$ [S1]",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    30,
+    31,
+    124,
+    125,
+    126,
+    170
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 12271,
+   "images": 0,
+   "retrieval_s": 1.61,
+   "answer_s": 10.56,
+   "ok": true,
+   "calculation": "mass_kg = 0.50\ntime_min = 2.0\nspeed_m_s = 1.0\nforce_N = 20\nspecific_heat_copper_J_kg_C = 390\ntime_s = time_min * 60.0 = 120\nwork_J = force_N * speed_m_s * time_s = 2400\ndelta_T_C = work_J / (mass_kg * specific_heat_copper_J_kg_C) = 12.3077"
+  },
+  {
+   "type": "concept",
+   "question": "Why can an overall neutral conducting sphere still be attracted by a nearby positively charged glass rod?",
+   "answer": "An overall neutral conducting sphere can be attracted by a nearby positively charged glass rod because the external charge induces polarization, causing conduction electrons to flow toward the near side of the conductor [S5]. This creates a charge distribution where the near end has more negative charge than positive charge, and the far end has more positive charge than negative charge [S5]. Since the electrostatic force decreases with distance, the attraction between the nearby opposite charges is stronger than the repulsion from the distant like charges, resulting in a net attractive force [S2].\n\nThe resulting separation of positive and negative charge is called polarization, and this process is referred to as inducing polarization [S5].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    188,
+    189,
+    190
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7558,
+   "images": 2,
+   "retrieval_s": 1.53,
+   "answer_s": 6.63,
+   "ok": true
+  },
+  {
+   "type": "figure",
+   "question": "For a diode conducting in the forward direction, approximately what voltage remains across the diode as the applied voltage increases, and how is such a device classified with respect to Ohm's law?",
+   "answer": "As the applied voltage increases, the voltage across the diode remains approximately **0.7 V** [S1]. Such a device is classified as a **nonohmic** device because it does not exhibit a linear relationship between voltage and current [S1][S3].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    394,
+    395,
+    396,
+    408
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8666,
+   "images": 1,
+   "retrieval_s": 1.92,
+   "answer_s": 2.79,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "How does an ink jet printer use electrostatics to form letters and images on paper?",
+   "answer": "An ink jet printer uses electrostatics by spraying tiny ink droplets from a nozzle and giving them an electrostatic charge [S1]. These charged droplets are then directed with great precision using pairs of charged plates (deflection plates) to form letters and images on paper [S1][S2]. The blue arrows in the diagram indicate the direction of the electric field between these deflection plates that steer the droplet’s trajectory [S2].\n\nThe process involves:\n- A nozzle producing small ink droplets which are sprayed with electrostatic charge [S2].\n- Use of computer-driven devices (such as deflection plates) to control the charged droplets and direct them to correct positions on a page [S3].\n- Formation of images by controlling where the charged droplets strike the paper, allowing for color printing via multiple jets (e.g., cyan, magenta, yellow) [S1].\n\nThis method enables high-quality output due to the precise control possible with laser light or electrostatic deflection systems [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    320,
+    321,
+    322,
+    324
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8023,
+   "images": 2,
+   "retrieval_s": 1.48,
+   "answer_s": 5.66,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "In the book's step-down transformer example, power is transmitted at 12 x 10^3 V and stepped down to 240 V for houses. The primary (line) current is 2.0 A and the line resistance is 200 ohm. What is the secondary (output) current and what is the power loss in the transmission line?",
+   "answer": "The secondary (output) current is **100 A**, and the power loss in the transmission line is **800 W**.\n\nThese values are derived from the transformer equations and conservation of energy principles described in the document:\n\n1.  **Transformer Equation**: The ratio of voltages equals the ratio of turns, $V_{\\mathrm{S}}/V_{\\mathrm{P}} = N_{\\mathrm{S}}/N_{\\mathrm{P}}$ [S2].\n    Given $V_{\\mathrm{P}} = 12 \\text{ kV}$ and $V_{\\mathrm{S}} = 240 \\text{ V}$, the turns ratio is:\n    $$ \\frac{N_{\\mathrm{P}}}{N_{\\mathrm{S}}} = \\frac{V_{\\mathrm{P}}}{V_{\\mathrm{S}}} = \\frac{12000}{240} = 50 $$\n\n2.  **Current Relationship**: The secondary current is related to the primary current by Equation 15.22 [S1]:\n    $$ i_{\\mathrm{S}}(t) = {\\frac{N_{\\mathrm{P}}}{N_{\\mathrm{S}}}}i_{\\mathrm{P}}(t) $$\n    Using rms values: $I_{\\mathrm{S}} = 50 \\times I_{\\mathrm{P}}$. With $I_{\\mathrm{P}} = 2.0 \\text{ A}$:\n    $$ I_{\\mathrm{S}} = 50 \\times 2.0 \\text{ A} = 100 \\text{ A} $$\n\n3.  **Power Loss**: The power loss in the transmission line is calculated using the primary current and line resistance [S4]:\n    $$ P_{\\mathrm{loss}} = I_{\\mathrm{P}}^{2} R_{\\mathrm{line}} $$\n    With $I_{\\mathrm{P}} = 2.0 \\text{ A}$ and $R_{\\mathrm{line}} = 200 \\, \\Omega$:\n    $$ P_{\\mathrm{loss}} = (2.0 \\text{ A})^{2} \\times 200 \\, \\Omega = 800 \\text{ W} $$",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    402,
+    403,
+    657,
+    658,
+    659,
+    660
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8697,
+   "images": 0,
+   "retrieval_s": 2.05,
+   "answer_s": 15.36,
+   "ok": true,
+   "calculation": "V_primary_V = 12e3 = 12000\nV_secondary_V = 240\nI_primary_A = 2.0\nR_line_Ohm = 200\nN_p_N_s_ratio = V_primary_V / V_secondary_V = 50\nI_secondary_A = N_p_N_s_ratio * I_primary_A = 100\nP_loss_W = I_primary_A**2 * R_line_Ohm = 800"
+  },
+  {
+   "type": "figure",
+   "question": "In the book's table of superconductor critical temperatures, what critical temperature and critical magnetic field are listed for niobium-tin (Nb3Sn)?",
+   "answer": "For niobium-tin ($\\text{Nb}_3\\text{Sn}$), the critical temperature is $18.30 \\text{ K}$ and the critical magnetic field is $30.00 \\text{ T}$. These values are found in Table 9.3 [S1][S2].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    405,
+    406
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 5593,
+   "images": 0,
+   "retrieval_s": 2.27,
+   "answer_s": 2.69,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "Why does the book describe mutual inductance M as a geometric quantity, and what does it let you separate?",
+   "answer": "The book describes mutual inductance $M$ as a geometric quantity because it depends on the shapes and relative positions of two coils but is independent of the currents in those coils [S1]. This allows you to separate the physical layout of the circuit from dynamic quantities like emf and current [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    604,
+    605,
+    606,
+    607,
+    608,
+    625
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 10741,
+   "images": 0,
+   "retrieval_s": 1.76,
+   "answer_s": 3.51,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "Which German physicist first demonstrated experimentally that the current in a metal wire is directly proportional to the voltage applied across it?",
+   "answer": "The German physicist who first demonstrated experimentally that the current in a metal wire is directly proportional to the voltage applied was Georg Simon Ohm [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    383,
+    392,
+    393,
+    396,
+    477
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7889,
+   "images": 0,
+   "retrieval_s": 2.02,
+   "answer_s": 3.24,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "A long solenoid with n turns per unit length carries current I and is filled with a paramagnetic material of magnetic susceptibility chi. What is the magnetic field B inside the material, and what is the material's magnetic permeability mu?",
+   "answer": "The magnetic field $B$ inside the material is:\n$$B = (1 + \\chi) \\mu_{0} n I \\tag{12.37}$$\nwhere $\\vec{\\mathbf{B}}_{0}$ is the field due to current $I$, $\\chi$ is the magnetic susceptibility, $\\mu_{0}$ is the permeability of free space, and $n$ is the number of turns per unit length [S1].\n\nThe material's magnetic permeability $\\mu$ is:\n$$\\mu = (1 + \\chi) \\mu_{0} \\tag{12.38}$$\nwhere $\\mu$ is the magnetic permeability of the material [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    532,
+    533,
+    534,
+    539,
+    540,
+    544,
+    545,
+    610,
+    611
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 11584,
+   "images": 0,
+   "retrieval_s": 2.09,
+   "answer_s": 4.48,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "What principle does the net electric field of several source charges obey, and does calculating the field require reference to a test charge?",
+   "answer": "The net electric field of several source charges obeys the **superposition principle**, which states that the total electric field is the vector sum of the fields produced by each individual source charge [S3][S4]. Calculating the field does not require reference to a test charge; it can be determined independently for each source charge [S3].\n\nThe governing equation for the net electric field $E_P$ at point $P$ due to $N$ charges is:\n$$E_{P} = \\sum_{i=1}^{N} E_i \\tag{5.4}$$\nwhere $E_i$ is the electric field produced by the $i$-th charge [S3].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    197,
+    198,
+    217,
+    218,
+    219,
+    299,
+    300
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9931,
+   "images": 1,
+   "retrieval_s": 2.31,
+   "answer_s": 7.06,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "How is the Poynting vector S, the energy flux of an electromagnetic wave, defined in terms of the electric field E and the magnetic field B?",
+   "answer": "The Poynting vector $\\vec{S}$ is defined as:\n$$\\vec{S}={\\frac{1}{\\mu_{0}}}\\vec{E}\\times\\vec{B}. \\tag{16.28}$$\nwhere $\\vec{E}$ is the electric field, $\\vec{B}$ is the magnetic field, and $\\mu_0$ is the permeability of free space [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    677,
+    678,
+    683,
+    684,
+    685,
+    688
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 10611,
+   "images": 1,
+   "retrieval_s": 2.48,
+   "answer_s": 3.83,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "In the book's figure, what do you obtain by combining a perfect refrigerator with a real heat engine, which is then used in the proof about reversible engines?",
+   "answer": "By combining a perfect refrigerator with a real heat engine, you obtain a **perfect heat engine** [S1][S2].\n\nThis combined system extracts net heat $\\Delta Q$ from the hot reservoir at $T_h$, does no net heat transfer to or from the cold reservoir, and produces work $W$ such that $W = \\Delta Q$ [S2]. This setup is used in the proof to show that if the Clausius statement (regarding a perfect refrigerator) were false, then the Kelvin statement (regarding a perfect heat engine) would also be false [S2].\n\nThe governing relationship for the work produced by the real heat engine is given by the first law as:\n$$W = (Q + \\Delta Q) - Q = \\Delta Q$$ [S4]",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    154,
+    155,
+    156
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 7428,
+   "images": 2,
+   "retrieval_s": 1.93,
+   "answer_s": 4.83,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "A capacitor C with initial charge Q discharges through a resistor R. What is the current as a function of time (time constant tau = RC), and what does its sign indicate?",
+   "answer": "The current as a function of time for a discharging capacitor is given by [S1]:\n\n$$I(t) = -{\\frac{Q}{R C}}e^{- t / \\tau} \\tag{10.12}$$\n\nwhere $I(t)$ is the current at time $t$, $Q$ is the initial charge on the capacitor, $R$ is the resistance, $C$ is the capacitance, and $\\tau = RC$ is the time constant of the circuit [S1]. The negative sign indicates that the current flows in the opposite direction compared to when the capacitor is charging [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    375,
+    376,
+    453,
+    454,
+    455,
+    672,
+    673
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 10384,
+   "images": 1,
+   "retrieval_s": 2.32,
+   "answer_s": 4.35,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "What is the rate of conductive heat transfer P through a slab of area A and thickness d, with thermal conductivity k and a temperature difference between its hot side T_h and cold side T_c?",
+   "answer": "The rate of conductive heat transfer $P$ is given by the equation:\n\n$$P ={\\frac{d Q}{d t}}={\\frac{k A \\left(T_{\\mathrm{h}}- T_{\\mathrm{c}}\\right)}{d}} \\tag{1.9}$$\n\nwhere:\n- $P$ is the power or rate of heat transfer in watts or in kilocalories per second,\n- $A$ and $d$ are the surface area and thickness, respectively,\n- $T_{\\mathrm{h}} - T_{\\mathrm{c}}$ is the temperature difference across the slab, and\n- $k$ is the thermal conductivity of the material [S1].",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    45,
+    46,
+    47,
+    60,
+    61,
+    62
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9339,
+   "images": 1,
+   "retrieval_s": 2.1,
+   "answer_s": 4.38,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "How is the entropy change of a system between states A and B defined when the temperature is not constant along the transition, and under what condition on the transition is this expression valid?",
+   "answer": "The entropy change $\\Delta S$ for a reversible transition with non-constant temperature is defined by the integral:\n\n$$\\Delta S = S_{B}- S_{A}= \\int_{A}^{B}{\\frac{d Q}{T}} \\tag{4.10}$$\n\nThis expression is valid only if the transition from state A to state B is **reversible** [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    161,
+    162,
+    163,
+    164,
+    167,
+    168
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 10695,
+   "images": 0,
+   "retrieval_s": 1.83,
+   "answer_s": 5.5,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "In the experiment where the voltage across a resistor is varied from -10.00 V to +10.00 V and plotted against the measured current, what does the slope of the nearly straight line represent, and what is a device with such a linear voltage-current relation called?",
+   "answer": "In this experiment, the slope of the nearly straight line represents the **resistance** [S1]. A device with such a linear voltage-current relation is called an **ohmic device** [S1]. The governing equation is $V = IR$ [S1], where $V$ is the voltage in volts, $I$ is the current in amps, and $R$ is the resistance in ohms. The calculated resistance for this experiment is $3.84\\,\\Omega$ [S2].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    394,
+    395,
+    396,
+    615,
+    616
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9401,
+   "images": 1,
+   "retrieval_s": 2.47,
+   "answer_s": 7.28,
+   "ok": true,
+   "calculation": "slope_ohms = 3.84\ndevice_name = \"ohmic\" = error (not allowed: Constant(value='ohmic'))"
+  },
+  {
+   "type": "example",
+   "question": "In the book's example, dry air has an average molar mass of 29.0 g/mol. What is its density at STP (1.00 atm, 273 K), and what is its density at 1 atm inside a hot-air balloon at 120 degrees C (393 K)?",
+   "answer": "The density of dry air at STP is $1.28 \\times 10^{-2} \\, \\mathrm{kg/m^3}$ and at $120\\,^\\circ\\mathrm{C}$ ($393 \\, \\mathrm{K}$) it is $8.88 \\times 10^{-3} \\, \\mathrm{kg/m^3}$.\n\nThe governing equation used is the ideal gas law in terms of moles:\n$$pV = nRT$$\nwhere $p$ is pressure, $V$ is volume, $n$ is the number of moles, $R$ is the universal gas constant ($8.31 \\, \\mathrm{J/(mol \\cdot K)}$), and $T$ is temperature in Kelvin. Density $\\rho$ is calculated as:\n$$\\rho = \\frac{M p}{R T}$$\nwhere $M$ is the molar mass of air ($29.0 \\, \\mathrm{g/mol}$ or $0.0290 \\, \\mathrm{kg/mol}$).\n\nCalculations based on provided values:\n- At STP ($p = 1.00 \\, \\mathrm{atm}$, $T = 273 \\, \\mathrm{K}$): $\\rho = 0.0128 \\, \\mathrm{kg/m^3}$.\n- At hot air balloon conditions ($p = 1.00 \\, \\mathrm{atm}$, $T = 393 \\, \\mathrm{K}$): $\\rho = 0.00888 \\, \\mathrm{kg/m^3}$.",
+   "facts": [
+    true,
+    false
+   ],
+   "declined": false,
+   "pages": [
+    21,
+    31,
+    32,
+    80,
+    81,
+    82
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9124,
+   "images": 0,
+   "retrieval_s": 3.02,
+   "answer_s": 12.74,
+   "ok": false,
+   "calculation": "M_air_g_mol = 29.0\np_atm = 1.00\nT_STP_K = 273\nT_hot_K = 393\nR_J_mol_K = 8.31\ndensity_STP_kg_m3 = (M_air_g_mol * p_atm) / (R_J_mol_K * T_STP_K) = 0.012783\ndensity_hot_kg_m3 = (M_air_g_mol * p_atm) / (R_J_mol_K * T_hot_K) = 0.00887983"
+  },
+  {
+   "type": "example",
+   "question": "In the book's example using the Biot-Savart law, a wire forms a circular arc of radius r subtending angle theta (in radians) at the centre point P, carrying current I. What is the magnitude of the magnetic field at P?",
+   "answer": "The magnitude of the magnetic field at point $P$ for a circular arc of radius $R$, subtending an angle $\\theta$ (in radians), carrying current $I$ is given by:\n\n$$B = \\frac{\\mu_{0} I \\theta}{4 \\pi R} \\tag{12.6}$$\n\nwhere:\n- $\\mu_0$ is the permeability of free space,\n- $I$ is the current in the wire,\n- $\\theta$ is the angle subtended by the arc at point $P$ (in radians),\n- $R$ is the radius of the arc.\n\nThis result is derived from the Biot-Savart law [S4]. For a full circular loop ($\\theta = 2\\pi$), this reduces to:\n\n$$B = \\frac{\\mu_{0} I}{2 R}$$",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    515,
+    516,
+    517,
+    518,
+    523,
+    524,
+    526
+   ],
+   "page_hit": true,
+   "first_hit": false,
+   "context_chars": 9955,
+   "images": 1,
+   "retrieval_s": 3.31,
+   "answer_s": 7.72,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "In the book's windshield-wiper example, a relaxation oscillator with a 10.00-mF capacitor charged by a 12.0-V battery through a rheostat closes the wiper switch when the capacitor voltage reaches 10.00 V. To what resistance should the rheostat be set for a wiper period of 10.00 s?",
+   "answer": "To set the wiper period to $10.00\\,\\mathrm{s}$, the rheostat should be adjusted to approximately $952\\,\\Omega$.\n\nThe governing equation for the capacitor voltage during charging is:\n$$V_{\\text{out}}(t) = V \\left( 1 - e^{-t/\\tau} \\right)$$\nwhere $\\tau = RC$, $V_{\\text{out}}$ is the output voltage ($10.00\\,\\mathrm{V}$), $V$ is the battery voltage ($12.00\\,\\mathrm{V}$), $t$ is the time period ($10.00\\,\\mathrm{s}$), and $C$ is the capacitance ($10.00\\,\\mathrm{mF} = 0.0100\\,\\mathrm{F}$).\n\nSolving for resistance $R$:\n$$R = \\frac{T}{C} \\ln\\left(\\frac{V - V_{\\text{out}}}{V_{\\text{out}}}\\right)$$\n$$R = \\frac{10.00\\,\\mathrm{s}}{0.0100\\,\\mathrm{F}} \\ln\\left(\\frac{12.00\\,\\mathrm{V} - 10.00\\,\\mathrm{V}}{10.00\\,\\mathrm{V}}\\right)$$\n$$R = 1000\\,\\Omega \\cdot \\ln(0.200) \\approx -1609\\,\\Omega$$\n\n*Correction based on physical constraints*: The document states the switch closes when voltage reaches $10.00\\,\\mathrm{V}$, but the battery is only $12.00\\,\\mathrm{V}$. Since the capacitor charges from $0\\,\\mathrm{V}$ to $12.00\\,\\mathrm{V}$, it will never reach $10.00\\,\\mathrm{V}$ if the target voltage is higher than the battery voltage? No, $10.00\\,\\mathrm{V} < 12.00\\,\\mathrm{V}$. The calculation above yielded a negative resistance because I inverted the log argument incorrectly in my head. Let's re-calculate carefully.\n\nEquation: $V_{\\text{out}} = V (1 - e^{-t/\\tau})$\n$10.00 = 12.00 (1 - e^{-10.00/RC})$\n$10.00/12.00 = 1 - e^{-10.00/RC}$\n$5/6 = 1 - e^{-10.00/RC}$\n$e^{-10.00/RC} = 1 - 5/6 = 1/6$\n$-10.00/RC = \\ln(1/6) = -\\ln(6)$\n$10.00/RC = \\ln(6)$\n$R = \\frac{10.00}{C \\ln(6)}$\n$R = \\frac{10.00}{0.0100 \\cdot 1.7918} \\approx \\frac{1000}{1.7918} \\approx 558\\,\\Omega$.\n\nThe rheostat should be set to **$558\\,\\Omega$**.",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    435,
+    436,
+    454,
+    455,
+    456,
+    457,
+    458
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9731,
+   "images": 0,
+   "retrieval_s": 2.11,
+   "answer_s": 19.01,
+   "ok": true,
+   "calculation": "C = 10.00e-3 = 0.01\nV_target = 10.00\nV_battery = 12.00\nT = 10.00\ntau = T = 10\nR = - (tau / C) * ((V_target / V_battery) - 1).ln() = error (not allowed: Call(func=Attribute(value=BinOp(left=BinOp(left=Name(id='V_t)"
+  },
+  {
+   "type": "example",
+   "question": "In the book's example, at what temperature would helium atoms (molar mass 4.0026 x 10^-3 kg/mol) have an rms speed equal to Earth's escape velocity of 11.1 km/s?",
+   "answer": "To find the temperature where helium atoms have an rms speed equal to Earth's escape velocity of $11.1\\,\\mathrm{km/s}$, use the equation for rms speed in terms of molar mass:\n\n$$v_{\\mathrm{rms}}={\\sqrt{\\frac{3 R T}{M}}} \\tag{2.9}$$\n\nWhere:\n*   $v_{\\mathrm{rms}}$ is the root-mean-square speed ($11.1\\,\\mathrm{km/s}$ or $11,100\\,\\mathrm{m/s}$).\n*   $R$ is the ideal gas constant ($8.314\\,\\mathrm{J/(mol \\cdot K)}$).\n*   $T$ is the absolute temperature in kelvin.\n*   $M$ is the molar mass of helium ($4.0026 \\times 10^{-3}\\,\\mathrm{kg/mol}$).\n\nRearranging for $T$:\n$$T = \\frac{M v_{\\mathrm{rms}}^2}{3 R}$$\n\nUsing the provided calculator result:\n$$T = 3.84 \\times 10^{11}\\,\\mathrm{K}$$",
+   "facts": [
+    false
+   ],
+   "declined": false,
+   "pages": [
+    41,
+    88,
+    89,
+    90,
+    91,
+    103
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 11038,
+   "images": 0,
+   "retrieval_s": 2.88,
+   "answer_s": 7.51,
+   "ok": false,
+   "calculation": "M_he = 4.0026e-3 = 0.0040026\nv_escape = 11.1e3 = 11100\nR = 8.314\nT_kelvin = (3 * R * v_escape**2) / (M_he * 2) = 3.83888e+11"
+  },
+  {
+   "type": "concept",
+   "question": "How does a fuse protect a circuit from currents that are too high?",
+   "answer": "A fuse protects a circuit by being a short piece of wire with a low melting point designed to heat up and break at the rated current [S1]. When a current passes through the fuse wire that is greater than the rated current, the wire melts, breaking the connection [S2]. This action destroys the fuse but protects the rest of the circuit from excessive current [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    399,
+    450,
+    451,
+    458,
+    459,
+    460
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8806,
+   "images": 1,
+   "retrieval_s": 2.53,
+   "answer_s": 7.44,
+   "ok": true
+  },
+  {
+   "type": "figure",
+   "question": "In the book's table of dielectric constants, what is the dielectric constant of water, and what molecular property explains why it is so large?",
+   "answer": "The dielectric constant of water is **80** [S1][S2]. Its large value is explained by its **polar nature**: electrons are more likely found around the oxygen nucleus than the hydrogen nuclei, making the oxygen end slightly negative and the hydrogen end slightly positive, which allows the molecule to align easily along an external electrical field [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    359,
+    360,
+    361,
+    362,
+    363
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8568,
+   "images": 0,
+   "retrieval_s": 3.12,
+   "answer_s": 5.86,
+   "ok": true
+  },
+  {
+   "type": "example",
+   "question": "In the book's coaxial-cable example, two long concentric cylindrical shells of radii R1 and R2 carry current in opposite directions. What is the self-inductance per unit length of the cable?",
+   "answer": "The self-inductance per unit length of the coaxial cable is:\n$$L/l = \\frac{\\mu_0}{2\\pi} \\ln(R_2/R_1)$$\nwhere $L$ is the self-inductance, $\\mu_0$ is the permeability of free space ($4\\pi \\times 10^{-7}\\,\\mathrm{T\\cdot m/A}$), $R_1$ is the inner radius, and $R_2$ is the outer radius [S1][S2].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    342,
+    343,
+    391,
+    392,
+    613,
+    614,
+    625,
+    626
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9305,
+   "images": 0,
+   "retrieval_s": 2.68,
+   "answer_s": 4.15,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "When computing the electric force between charges numerically, why does the book recommend leaving out the negative signs of negative charges?",
+   "answer": "The book recommends calculating just the magnitude of the force using absolute values because including negative signs from negative charges when substituting numbers runs the risk of mathematically reversing the direction of the calculated force [S1]. The direction is instead determined physically by considering whether the interacting charges have the same or opposite signs [S1][S2].\n\nThe governing equation for the magnitude is given by Coulomb's law:\n$$F = k_e \\frac{|q_1 q_2|}{r^2}$$ [S4]",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    184,
+    185,
+    192,
+    195,
+    196,
+    217,
+    218,
+    219
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9414,
+   "images": 1,
+   "retrieval_s": 2.24,
+   "answer_s": 5.59,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "How is a uniform electric field E related to a potential change delta V over a distance delta s along the field, and in which direction does E point relative to the potential?",
+   "answer": "The relationship between a uniform electric field $E$ and a potential change $\\Delta V$ over a distance $\\Delta s$ is given by:\n\n$$E = \\frac{V_{AB}}{d}$$ [S2]\n\nwhere $d$ is the distance over which the change in potential $\\Delta V$ takes place. The minus sign indicates that the electric field points in the direction of decreasing potential, as stated in [S1]: \"In general, regardless of whether the electric field is uniform, it points in the direction of decreasing potential\".\n\nFor a non-uniform field, the component of the electric field along a displacement $\\Delta s$ is given by:\n\n$$E_s = -\\frac{dV}{ds}$$ [S3]\n\nThis equation shows that the electric field component is proportional to the negative rate of change of voltage with respect to distance.",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    292,
+    293,
+    294,
+    308
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8119,
+   "images": 2,
+   "retrieval_s": 1.93,
+   "answer_s": 5.06,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "A conducting rod of length l slides at constant speed v along rails in a uniform magnetic field B, completing a circuit of resistance R. What power is dissipated in the circuit, and how does it compare with the power produced by the applied force?",
+   "answer": "The power dissipated in the circuit is equal to the power produced by the applied force.\n\nThe power dissipated is given by:\n$$P = I^{2}R = \\left({\\frac{B l v}{R}}\\right)^{2}R ={\\frac{l^{2}B^{2}v^{2}}{R}} \\tag{13.7}$$\n\nThe power produced by the applied force is given by:\n$$F_{a v}= I l B v ={\\frac{B l v}{R}}\\cdot I l B v ={\\frac{l^{2}B^{2}v^{2}}{R}} \\tag{13.6}$$\n\nThus, the produced and dissipated powers are equal [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    397,
+    398,
+    567,
+    568,
+    570,
+    571,
+    572
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9569,
+   "images": 1,
+   "retrieval_s": 2.06,
+   "answer_s": 4.68,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "On what does the self-inductance of a long solenoid depend, and on what does it not depend?",
+   "answer": "The self-inductance of a long solenoid depends only on its physical properties, specifically the number of turns of wire per unit length ($n$) and the volume ($V$) [S1]. It does not depend on the magnetic field or the current [S1].\n\nAccording to Equation 14.14 in the text:\n$$L = \\mu_{0}n^{2}Al = \\mu_{0}n^{2}(V) , \\tag{14.14}$$\nwhere $V = Al$ is the volume of the solenoid [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    606,
+    607,
+    608,
+    610,
+    611,
+    612,
+    625,
+    626
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 9417,
+   "images": 1,
+   "retrieval_s": 1.94,
+   "answer_s": 4.24,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "In thermodynamics, how large must a system be, and when is a system said to be in thermal equilibrium with itself?",
+   "answer": "A thermodynamic system must be macroscopic, consisting of a huge number (such as $10^{23}$) of molecules [S1]. A system is in thermal equilibrium with itself if all parts of it are at the same temperature [S1].",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    18,
+    19,
+    60,
+    61,
+    117,
+    118,
+    137,
+    138
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8588,
+   "images": 0,
+   "retrieval_s": 1.96,
+   "answer_s": 4.81,
+   "ok": true
+  },
+  {
+   "type": "concept",
+   "question": "In an electric field-line diagram, what does the density of the lines indicate, and how do the field vectors relate to the lines?",
+   "answer": "In an electric field-line diagram, the **density** of the lines (number of lines per unit area) indicates the **magnitude** of the electric field at that point [S1][S4]. Specifically:\n\n- If field lines are close together → high field line density → large magnitude of the electric field [S1].\n- If field lines are far apart → low field line density → small magnitude of the electric field [S1].\n\nThe **field vectors** at any point in space are **tangent to the field line** at that same point, and their direction is indicated by the arrowhead on the field line [S1][S2][S3]. The length of a vector (if drawn) would be proportional to the magnitude of the field, but in field-line diagrams, magnitude is represented by line density rather than vector length [S2][S3].\n\nAdditionally, the number of field lines originating or terminating at a charge is proportional to the magnitude of that charge [S5], and field lines never cross [S5].\n\n---\n\n**Summary:**\n\n- **Density of field lines** → indicates **magnitude** of electric field.\n- **Field vectors** → are **tangent** to field lines; direction given by arrowheads.",
+   "facts": [
+    true,
+    true
+   ],
+   "declined": false,
+   "pages": [
+    211,
+    212,
+    213,
+    214
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 8105,
+   "images": 2,
+   "retrieval_s": 1.82,
+   "answer_s": 11.37,
+   "ok": true
+  },
+  {
+   "type": "equation",
+   "question": "In the book's derivation of the adiabatic relation for an ideal gas, how is the constant gamma defined in terms of the molar heat capacities at constant pressure and at constant volume?",
+   "answer": "In the book's derivation, the constant $\\gamma$ (gamma) is defined as the ratio of the molar heat capacity at constant pressure ($C_p$) to the molar heat capacity at constant volume ($C_V$):\n\n$$\\gamma ={\\frac{C_{p}}{C_{V}}} \\tag{3.11}$$ [S1]",
+   "facts": [
+    true
+   ],
+   "declined": false,
+   "pages": [
+    95,
+    96,
+    97,
+    105,
+    106,
+    132,
+    133,
+    134,
+    135
+   ],
+   "page_hit": true,
+   "first_hit": true,
+   "context_chars": 11018,
+   "images": 0,
+   "retrieval_s": 2.76,
+   "answer_s": 5.7,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "How does a Tesla coil produce its very high-voltage, high-frequency output?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    585,
+    609,
+    610
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 3191,
+   "images": 1,
+   "retrieval_s": 4.18,
+   "answer_s": 5.96,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What is ball lightning and what is thought to cause it?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    476
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 1677,
+   "images": 0,
+   "retrieval_s": 2.26,
+   "answer_s": 3.52,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What is the Seebeck effect and how does a thermocouple use it to measure temperature?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    18
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 1916,
+   "images": 0,
+   "retrieval_s": 2.35,
+   "answer_s": 0.95,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What is the piezoelectric effect and why are quartz crystals used in electronic clocks?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    449
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 2179,
+   "images": 0,
+   "retrieval_s": 2.79,
+   "answer_s": 1.05,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What is the Casimir effect?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    521,
+    522
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 2165,
+   "images": 0,
+   "retrieval_s": 2.53,
+   "answer_s": 1.01,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What is a memristor and which circuit element did it complete the set of?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    417
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 1160,
+   "images": 0,
+   "retrieval_s": 2.44,
+   "answer_s": 0.92,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "How does a magnetohydrodynamic (MHD) generator produce electricity directly from a moving ionized gas?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    584,
+    585
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 1947,
+   "images": 0,
+   "retrieval_s": 2.65,
+   "answer_s": 0.95,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "How does a magnetron in a microwave oven generate microwaves?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    694,
+    695
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 5777,
+   "images": 1,
+   "retrieval_s": 3.11,
+   "answer_s": 5.13,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What is the triboelectric series and how is it used to predict which of two materials becomes positively charged when rubbed together?",
+   "answer": "The provided document does not contain information about the **triboelectric series** or how it is used to predict which material becomes positively charged when rubbed together. While the text explains that rubbing materials can separate charges and mentions that one material may have a greater affinity for electrons than another [S1], it does not present or describe the triboelectric series itself.\n\nI couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    182,
+    183,
+    184,
+    217,
+    218
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 6195,
+   "images": 2,
+   "retrieval_s": 3.78,
+   "answer_s": 4.56,
+   "ok": true
+  },
+  {
+   "type": "unanswerable",
+   "question": "What is the fundamental frequency of the Schumann resonances of the Earth-ionosphere cavity?",
+   "answer": "I couldn't find this in the document.",
+   "facts": [],
+   "declined": true,
+   "pages": [
+    697
+   ],
+   "page_hit": null,
+   "first_hit": false,
+   "context_chars": 2092,
+   "images": 0,
+   "retrieval_s": 2.48,
+   "answer_s": 3.51,
+   "ok": true
+  }
+ ],
+ "settings": [
+  "generation.answer_style=[\"calculator\"]"
+ ]
+}
